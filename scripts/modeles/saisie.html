@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saisie des résultats</title>
+<style>
+/*__FONTS__*/
+:root { --serif:"Instrument Serif",Georgia,serif; --sans:"Space Grotesk","Helvetica Neue",Arial,sans-serif;
+  --paper:#f2ede3; --card:#fbf8f1; --ink:#16140f; --ink2:rgba(22,20,15,.64); --ink3:rgba(22,20,15,.4); --line:rgba(22,20,15,.13);
+  --err:#bf3b24; --ok:#3d7a55; --accent:#263f8f; --expo:cubic-bezier(.16,1,.3,1); }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.5 var(--sans); -webkit-font-smoothing:antialiased; padding-bottom:96px; }
+::selection { background:var(--accent); color:var(--paper); }
+:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:3px; }
+.wrap { max-width:760px; margin:0 auto; padding:0 18px; }
+header { padding:26px 0 8px; }
+header h1 { font:400 clamp(2rem,6vw,2.8rem)/1 var(--serif); letter-spacing:-.02em; margin:0; }
+header p { margin:6px 0 0; color:var(--ink2); font-size:14px; }
+/* choix du jour */
+/* jour */
+.jt { font:400 clamp(1.5rem,4vw,2rem)/1.1 var(--serif); margin:26px 0 4px; }
+.jt small { display:block; font:400 13px var(--sans); color:var(--ink2); margin-top:4px; letter-spacing:.02em; }
+.how { margin:14px 0 0; padding:12px 16px; border-left:2px solid var(--accent); background:color-mix(in srgb,var(--accent) 7%,transparent); font-size:14.5px; color:var(--ink2); }
+.how b { color:var(--ink); font-weight:500; }
+.bt { font:italic 400 1.2rem var(--serif); color:var(--ink2); margin:26px 0 4px; padding-bottom:6px; border-bottom:1px solid var(--ink); }
+.it { border-bottom:1px solid var(--line); }
+.row { display:grid; grid-template-columns:2.1em 1fr auto; gap:0 8px; align-items:center; min-height:46px; padding:8px 4px; cursor:pointer; user-select:none; transition:background .2s var(--expo); }
+.row:hover { background:color-mix(in srgb,var(--ink) 4%,transparent); }
+.row .n { color:var(--ink3); font-size:13px; text-align:right; }
+.row .q { font-size:15.5px; }
+.row .rep { color:var(--ok); font-weight:600; }
+.row .tag { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:transparent; min-width:64px; text-align:right; font-weight:600; }
+.it.err .row { background:color-mix(in srgb,var(--err) 11%,transparent); }
+.it.err .tag { color:var(--err); }
+.it.err .q { text-decoration:underline; text-decoration-color:var(--err); text-decoration-thickness:2px; text-underline-offset:4px; }
+.done .it:not(.err) .tag::after { content:"juste"; color:var(--ok); letter-spacing:.08em; font-weight:500; }
+.ecrit { display:none; padding:0 4px 10px 2.9em; }
+.it.err .ecrit { display:block; }
+.ecrit input { font:inherit; width:100%; max-width:380px; padding:7px 10px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--ink); }
+/* fin de journée */
+.fin { margin:34px 0 10px; padding:22px 22px 24px; background:var(--card); border:1px solid var(--line); border-radius:14px; }
+.fin h3 { font:400 1.6rem/1.1 var(--serif); margin:0 0 4px; }
+.fin p { margin:0 0 16px; color:var(--ink2); font-size:14.5px; }
+.fin .lg { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink3); margin:14px 0 8px; }
+.moods { display:flex; gap:8px; flex-wrap:wrap; }
+.moods button { font:inherit; padding:9px 16px; border-radius:99px; border:1.5px solid var(--line); background:transparent; color:var(--ink); cursor:pointer; display:flex; gap:8px; align-items:center; transition:border-color .2s var(--expo); }
+.moods button::before { content:""; width:9px; height:9px; border-radius:50%; background:var(--c); }
+.moods button:hover { border-color:var(--ink); } .moods button.on { border-color:var(--ink); background:var(--ink); color:var(--paper); }
+.fin input[type=number] { font:inherit; width:84px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:var(--paper); color:var(--ink); }
+.btn { font:500 16px var(--sans); border:0; border-radius:99px; padding:14px 28px; cursor:pointer; background:var(--ink); color:var(--paper); transition:transform .25s var(--expo), opacity .25s; }
+.btn:hover { transform:translateY(-1px); } .btn:disabled { opacity:.35; cursor:not-allowed; transform:none; }
+.btn.ghost { background:transparent; color:var(--ink); border:1.5px solid var(--line); } .btn.ghost:hover { border-color:var(--ink); }
+.btn.go { background:var(--accent); color:#fff; }
+.bilan { display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
+.bilan b { font:400 2.6rem/1 var(--serif); }
+/* barre du bas */
+.barre { position:fixed; left:0; right:0; bottom:0; background:color-mix(in srgb,var(--paper) 94%,transparent); backdrop-filter:blur(8px); border-top:1px solid var(--line); padding:12px 0; }
+.barre .wrap { display:flex; gap:14px; align-items:center; }
+.barre .info { margin-right:auto; font-size:13.5px; color:var(--ink2); }
+.msg { margin:18px 0 0; padding:12px 16px; border-radius:10px; font-size:14.5px; }
+.msg.ok { background:color-mix(in srgb,var(--ok) 14%,transparent); } .msg.ko { background:color-mix(in srgb,var(--err) 12%,transparent); }
+.opts { margin:40px 0 0; font-size:13px; color:var(--ink3); } .opts button { font:inherit; background:none; border:0; color:var(--ink3); text-decoration:underline; cursor:pointer; padding:0; }
+.cache { display:none; }
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+.wrap { max-width:640px; margin:0 auto; padding:0 18px; }
+.top { display:flex; align-items:center; gap:14px; padding:22px 0 6px; }
+.top h1 { font:400 clamp(2rem,7vw,2.6rem)/1 var(--serif); margin:0; flex:1; letter-spacing:-.02em; }
+.top h1 small { font:400 14px var(--sans); color:var(--ink3); margin-left:8px; letter-spacing:0; }
+.nav { width:40px; height:40px; border-radius:50%; border:1.5px solid var(--line); background:transparent; color:var(--ink); font-size:18px; cursor:pointer; }
+.nav:disabled { opacity:.25; cursor:default; } .nav:hover:not(:disabled) { border-color:var(--ink); }
+.hint { color:var(--ink2); font-size:15px; margin:0 0 6px; }
+.bt { font:italic 400 1.1rem var(--serif); color:var(--ink3); margin:24px 0 2px; }
+.it { border-bottom:1px solid var(--line); }
+.row { display:flex; justify-content:space-between; align-items:center; gap:12px; min-height:52px; padding:10px 6px; cursor:pointer; user-select:none; font-size:16px; transition:background .2s var(--expo); }
+.row:hover { background:color-mix(in srgb,var(--ink) 4%,transparent); }
+.row .rep { color:var(--ok); font-weight:600; }
+.row .tag { font-size:12px; letter-spacing:.12em; text-transform:uppercase; font-weight:600; color:transparent; }
+.it.err .row { background:color-mix(in srgb,var(--err) 12%,transparent); }
+.it.err .tag { color:var(--err); }
+.ecrit { display:none; padding:0 6px 10px; } .it.err .ecrit { display:block; }
+.ecrit input { font:inherit; width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--ink); }
+.btn { font:500 17px var(--sans); border:0; border-radius:99px; padding:15px 32px; cursor:pointer; background:var(--ink); color:var(--paper); width:100%; transition:transform .25s var(--expo); }
+.btn:hover { transform:translateY(-1px); } .btn.go { background:var(--accent); color:#fff; }
+.barre { position:fixed; left:0; right:0; bottom:0; background:color-mix(in srgb,var(--paper) 94%,transparent); backdrop-filter:blur(8px); border-top:1px solid var(--line); padding:12px 0; }
+.msg { margin:16px 0 0; padding:14px 16px; border-radius:10px; font-size:15px; }
+.msg.ok { background:color-mix(in srgb,var(--ok) 14%,transparent); } .msg.ko { background:color-mix(in srgb,var(--err) 12%,transparent); }
+.cache { display:none; }
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+</style></head><body>
+<div class="wrap">
+  <div class="top"><button class="nav" id="prev" type="button" aria-label="Jour précédent">‹</button><h1 id="titre"></h1><button class="nav" id="next" type="button" aria-label="Jour suivant">›</button></div>
+  <p class="hint">Touchez les erreurs de l’enfant. Le reste est compté juste.</p>
+  <div id="msgzone"></div>
+  <div id="vue"></div>
+</div>
+<div class="barre"><div class="wrap"><button class="btn" id="btnMain" type="button"></button></div></div>
+<script>
+const D = /*__DONNEES__*/null;
+const DOC = D.doc;
+const CLE = "lacunes-" + DOC.quinzaine + "-" + DOC.version_items;
+const TL = { present:"présent", imparfait:"imparfait", futur:"futur simple", conditionnel:"conditionnel", passe_compose:"passé composé", futur_proche:"futur proche", imperatif:"impératif" };
+let S = { items:{}, jours:{} };
+try { const raw = localStorage.getItem(CLE); if (raw) S = JSON.parse(raw); } catch (e) { /* stockage indisponible : saisie en mémoire */ }
+function sauver() { try { localStorage.setItem(CLE, JSON.stringify(S)); } catch (e) {} if (typeof majInfo === "function" && cur !== null) majInfo(); }
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const sj = n => S.jours[n] || (S.jours[n] = { faite:false, duree_min:null, humeur:"" });
+const itemsJour = j => j.blocs.flatMap(b => b.items);
+const nbErr = j => itemsJour(j).filter(it => (S.items[it.id] || {}).etat === "faux").length;
+
+
+function libelle(it) {
+  if (it.type === "P-DICT") return `dictée : <span class="rep">${esc(it.cible)}</span>`;
+  if (it.type === "PHONO") return `mot à écrire : <span class="rep">${esc(it.cible)}</span>`;
+  if (it.type === "P-REEC") return `transformation : <span class="rep">${esc(it.cible)}</span>`;
+  if (it.type === "C-TAB") return `${esc(it.verbe)} · ${TL[it.temps]} · ${esc(it.personne)} → <span class="rep">${esc(it.reponses[0])}</span>`;
+  let e = (it.enonce || "").replace(/\*\*/g, "");
+  e = e.includes("{}") ? e.replace("{}", "…") : e.replace("___", "…");
+  return `${esc(e)} → <span class="rep">${esc(it.reponses.join(" / "))}</span>`;
+}
+
+let cur = null;
+function jourCourant() { const j = DOC.jours.find(x => !sj(x.jour).faite); return (j || DOC.jours[DOC.jours.length-1]).jour; }
+const tousFaits = () => DOC.jours.every(j => sj(j.jour).faite);
+function rendre() {
+  const j = DOC.jours.find(x => x.jour === cur), n = itemsJour(j).length;
+  document.getElementById("titre").innerHTML = `Jour ${j.jour}<small>sur ${DOC.jours.length}</small>`;
+  document.getElementById("prev").disabled = cur <= DOC.jours[0].jour;
+  document.getElementById("next").disabled = cur >= DOC.jours[DOC.jours.length-1].jour;
+  let h = "";
+  j.blocs.forEach(b => {
+    h += `<div class="bt">${esc(b.titre)}</div>`;
+    b.items.forEach(it => {
+      const r = S.items[it.id] || {}, p = it.format === "P" && it.type !== "PHONO";
+      h += `<div class="it${r.etat === "faux" ? " err" : ""}" data-id="${it.id}"><div class="row" tabindex="0" role="button" aria-pressed="${r.etat === "faux"}"><span class="q">${libelle(it)}</span><span class="tag">${r.etat === "faux" ? "erreur" : "&nbsp;"}</span></div>` +
+        (p ? `<div class="ecrit"><input placeholder="Ce qu’il a écrit (facultatif)" data-ecrit="${it.id}" value="${esc(r.ecrit || "")}"></div>` : "") + `</div>`;
+    });
+  });
+  document.getElementById("vue").innerHTML = h;
+  majInfo();
+}
+document.addEventListener("click", e => {
+  if (e.target.closest(".ecrit")) return;
+  const row = e.target.closest(".row"); if (row) basculer(row.parentElement);
+});
+document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("row")) { e.preventDefault(); basculer(e.target.parentElement); } });
+function basculer(el) {
+  const id = el.dataset.id, r = S.items[id] || (S.items[id] = {}), faite = sj(cur).faite;
+  r.etat = r.etat === "faux" ? (faite ? "juste" : undefined) : "faux";
+  el.classList.toggle("err", r.etat === "faux");
+  el.querySelector(".tag").innerHTML = r.etat === "faux" ? "erreur" : "&nbsp;";
+  el.querySelector(".row").setAttribute("aria-pressed", r.etat === "faux");
+  sauver();
+}
+function terminer(n) {
+  itemsJour(DOC.jours.find(x => x.jour === n)).forEach(it => { const r = S.items[it.id] || (S.items[it.id] = {}); if (r.etat !== "faux") r.etat = "juste"; });
+  sj(n).faite = true; sauver();
+  const suiv = DOC.jours.find(x => !sj(x.jour).faite);
+  cur = suiv ? suiv.jour : n; rendre(); window.scrollTo({ top:0 });
+}
+document.addEventListener("input", e => { const el = e.target; if (el.dataset.ecrit) { (S.items[el.dataset.ecrit] ||= {}).ecrit = el.value.trim(); sauver(); } });
+document.getElementById("prev").onclick = () => { cur--; rendre(); window.scrollTo({ top:0 }); };
+document.getElementById("next").onclick = () => { cur++; rendre(); window.scrollTo({ top:0 }); };
+function majInfo() {
+  const b = document.getElementById("btnMain");
+  if (tousFaits()) { b.textContent = "Exporter les résultats"; b.className = "btn go"; b.dataset.act = "export"; }
+  else if (sj(cur).faite) { b.textContent = "Jour suivant"; b.className = "btn"; b.dataset.act = "suiv"; }
+  else { b.textContent = `Terminer le jour ${cur}`; b.className = "btn"; b.dataset.act = "fin"; }
+}
+document.getElementById("btnMain").onclick = e => {
+  const a = e.currentTarget.dataset.act;
+  if (a === "fin") terminer(cur);
+  else if (a === "suiv") { const s = DOC.jours.find(x => !sj(x.jour).faite && x.jour > cur) || DOC.jours.find(x => !sj(x.jour).faite); cur = s ? s.jour : cur; rendre(); window.scrollTo({ top:0 }); }
+  else exporter();
+};
+async function exporter() {
+  const out = {
+    quinzaine: DOC.quinzaine, version_items: DOC.version_items, saisi_le: new Date().toISOString().slice(0, 10),
+    jours: DOC.jours.map(j => ({ jour: j.jour, ...sj(j.jour) })),
+    items: Object.entries(S.items).filter(([, x]) => x.etat).map(([id, x]) => ({ id, etat: x.etat, ...(x.ecrit && x.etat === "faux" ? { ecrit: x.ecrit } : {}) })),
+  };
+  const txt = JSON.stringify(out, null, 1);
+  try {
+    if (window.showSaveFilePicker) {
+      const h = await window.showSaveFilePicker({ suggestedName: "resultats.json", types: [{ description: "JSON", accept: { "application/json": [".json"] } }] });
+      const w = await h.createWritable(); await w.write(txt); await w.close();
+      alerteMsg("Enregistré. Glissez « resultats.json » dans la conversation avec Claude : « analyse la quinzaine ».", true); return;
+    }
+  } catch (e) { if (e.name === "AbortError") return; }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([txt], { type: "application/json" })); a.download = "resultats.json"; a.click();
+  alerteMsg("Fichier « resultats.json » téléchargé. Glissez-le dans la conversation avec Claude : « analyse la quinzaine ».", true);
+}
+function alerteMsg(t, ok) { document.getElementById("msgzone").innerHTML = `<div class="msg ${ok ? "ok" : "ko"}" role="status">${esc(t)}</div>`; window.scrollTo({ top:0, behavior:"smooth" }); }
+cur = jourCourant(); rendre();
+window.__NB_ITEMS__ = DOC.jours.reduce((a, j) => a + itemsJour(j).length, 0);
+</script></body></html>

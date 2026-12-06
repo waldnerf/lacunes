@@ -1,0 +1,1 @@
+Ce dossier reçoit etat.json, historique.json et leitner.json après l'analyse du test de départ.

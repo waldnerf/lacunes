@@ -1,0 +1,25 @@
+import { NextResponse } from "next/server";
+import { estParent } from "@/lib/auth";
+import { getSemaine, idSemaine } from "@/lib/content";
+import { get, set } from "@/lib/store";
+
+export const dynamic = "force-dynamic";
+export async function POST(req: Request) {
+  if (!(await estParent())) return NextResponse.json({ erreur: "code requis" }, { status: 401 });
+  const body = await req.json();
+  const sem = await getSemaine();
+  const k = "res:" + idSemaine(sem);
+  const res: any = (await get(k)) ?? { items: {}, jours: {} };
+  if (body.id) { // marquer / démarquer une erreur
+    const r = (res.items[body.id] ||= {});
+    if (body.etat === undefined || body.etat === null) delete r.etat; else r.etat = body.etat;
+    if (typeof body.ecrit === "string") r.ecrit = body.ecrit;
+  }
+  if (body.terminer) { // clôture du jour : tout ce qui n'est pas une erreur est juste
+    const j = sem.jours.find((x: any) => x.jour === body.terminer);
+    j?.blocs.forEach((b: any) => b.items.forEach((it: any) => { const r = (res.items[it.id] ||= {}); if (r.etat !== "faux") r.etat = "juste"; }));
+    res.jours[body.terminer] = { ...(res.jours[body.terminer] ?? {}), faite: true };
+  }
+  await set(k, res);
+  return NextResponse.json({ ok: true });
+}

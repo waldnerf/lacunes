@@ -1,0 +1,23 @@
+{
+ "quinzaine": "Q00",
+ "version_items": "v2",
+ "version_scripts": "1.1",
+ "version_referentiel": "1.1",
+ "empreinte_items": "3dca7b418eae41a9",
+ "rendu_le": "2026-11-29T18:39:09",
+ "document": "Q00-document.pdf",
+ "pages": {
+  "Guide parent": [
+   2,
+   4
+  ],
+  "Livret de l'enfant": [
+   5,
+   20
+  ],
+  "Corrigé parent": [
+   21,
+   23
+  ]
+ }
+}

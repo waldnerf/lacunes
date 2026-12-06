@@ -1,0 +1,959 @@
+{
+  "version": "1.1",
+  "date": "2026-11-29",
+  "familles": {
+    "L": "Orthographe des mots",
+    "H": "Homophones",
+    "G": "Accords",
+    "V": "Conjugaison"
+  },
+  "competences": [
+    {
+      "code": "L-CC",
+      "famille": "L",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "c / ç",
+      "regle_enfant": "Devant a, o, u, le c fait [k]. Pour entendre [s], j'ajoute une cédille : ç.",
+      "test_substitution": "ça, ço, çu = [s] ; ca, co, cu = [k] ; ce, ci = [s] sans cédille",
+      "exemples": [
+        "un garçon",
+        "une leçon",
+        "nous commençons"
+      ],
+      "pieges": [
+        "Pas de cédille devant e et i : une puce, un cirque."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-POS"
+      ]
+    },
+    {
+      "code": "L-GGE",
+      "famille": "L",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "g / ge",
+      "regle_enfant": "Devant a, o, u, le g fait [g]. Pour entendre [j], j'ajoute un e : ge.",
+      "test_substitution": "gea, geo = [j] ; ga, go = [g] ; ge, gi = [j]",
+      "exemples": [
+        "un pigeon",
+        "nous mangeons",
+        "une girafe"
+      ],
+      "pieges": [
+        "nous mangions : pas de e devant i."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-POS"
+      ]
+    },
+    {
+      "code": "L-GGU",
+      "famille": "L",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "g / gu",
+      "regle_enfant": "Devant e et i, le g fait [j]. Pour entendre [g], j'ajoute un u : gu.",
+      "test_substitution": "gue, gui = [g] ; ge, gi = [j]",
+      "exemples": [
+        "un guerrier",
+        "une bague",
+        "une guitare"
+      ],
+      "pieges": [
+        "longue, fatigue : le u ne se prononce pas."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-POS"
+      ]
+    },
+    {
+      "code": "L-SSS",
+      "famille": "L",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "s / ss entre deux voyelles",
+      "regle_enfant": "Un seul s entre deux voyelles fait [z]. Pour entendre [s], j'écris ss.",
+      "test_substitution": "poison [z] / poisson [s]",
+      "exemples": [
+        "un oiseau",
+        "un poisson",
+        "une brosse"
+      ],
+      "pieges": [
+        "Après une consonne, un seul s suffit : une course."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-POS"
+      ]
+    },
+    {
+      "code": "L-MBP",
+      "famille": "L",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "m devant m, b, p",
+      "regle_enfant": "Devant m, b et p, j'écris m à la place de n.",
+      "test_substitution": "m, b, p : les lettres des lèvres fermées",
+      "exemples": [
+        "une jambe",
+        "une lampe",
+        "emmener"
+      ],
+      "pieges": [
+        "Exception à connaitre plus tard : bonbon."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-POS"
+      ]
+    },
+    {
+      "code": "L-EIL",
+      "famille": "L",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "-eil/-eille, -ail/-aille",
+      "regle_enfant": "Un nom masculin finit par -eil (-ail), un nom féminin par -eille (-aille).",
+      "test_substitution": "un soleil / une abeille",
+      "exemples": [
+        "un réveil",
+        "une oreille",
+        "un travail"
+      ],
+      "pieges": [
+        "un portefeuille, une feuille"
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-POS"
+      ]
+    },
+    {
+      "code": "L-MUET",
+      "famille": "L",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "lettre muette finale",
+      "regle_enfant": "Pour trouver la lettre muette à la fin d'un mot, je cherche le féminin ou un mot de la même famille.",
+      "test_substitution": "gris → grise ; galop → galoper ; un loup → une louve",
+      "exemples": [
+        "un renard (renarde)",
+        "un chat (chatte)",
+        "grand (grande)"
+      ],
+      "pieges": [
+        "Certains mots n'ont pas de famille : il faut les apprendre."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-MUET"
+      ]
+    },
+    {
+      "code": "L-DERIV",
+      "famille": "L",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "familles de mots, préfixes, suffixes",
+      "regle_enfant": "Les mots d'une même famille s'écrivent souvent pareil au début.",
+      "test_substitution": "terre, terrain, atterrir",
+      "exemples": [
+        "dent, dentiste",
+        "bras, embrasser"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "L-MUET"
+      ],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-USU"
+      ]
+    },
+    {
+      "code": "L-USU",
+      "famille": "L",
+      "niveau": "S",
+      "periode": "T1",
+      "libelle": "mots-outils invariables",
+      "regle_enfant": "Ces mots ne changent jamais. Je les apprends par cœur.",
+      "test_substitution": "liste des mots usuels",
+      "exemples": [
+        "beaucoup",
+        "toujours",
+        "aujourd'hui"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-USU"
+      ]
+    },
+    {
+      "code": "H-A",
+      "famille": "H",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "a / à",
+      "regle_enfant": "« a » est le verbe avoir : je peux dire « avait ». Sinon j'écris « à ».",
+      "test_substitution": "a → avait",
+      "exemples": [
+        "Le lion a faim.",
+        "Il va à la mer."
+      ],
+      "pieges": [
+        "« à » avant un verbe à l'infinitif : il commence à trembler."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PRA"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-HOM"
+      ]
+    },
+    {
+      "code": "H-ET",
+      "famille": "H",
+      "niveau": "S",
+      "periode": "T1",
+      "libelle": "et / est",
+      "regle_enfant": "« est » est le verbe être : je peux dire « était ». « et » veut dire « et puis ».",
+      "test_substitution": "est → était ; et → et puis",
+      "exemples": [
+        "Le chat est noir.",
+        "Le chien et le chat jouent."
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PRA"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-HOM"
+      ]
+    },
+    {
+      "code": "H-SON",
+      "famille": "H",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "son / sont",
+      "regle_enfant": "« sont » est le verbe être : je peux dire « étaient ». « son » veut dire « le sien » : je peux dire « mon ».",
+      "test_substitution": "sont → étaient ; son → mon",
+      "exemples": [
+        "Les chevaliers sont prêts.",
+        "Il range son épée."
+      ],
+      "pieges": [
+        "Sujet éloigné : les chevaux du roi sont…"
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PRA"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-HOM"
+      ]
+    },
+    {
+      "code": "H-ON",
+      "famille": "H",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "on / ont",
+      "regle_enfant": "« ont » est le verbe avoir : je peux dire « avaient ». « on » peut être remplacé par « il ».",
+      "test_substitution": "ont → avaient ; on → il",
+      "exemples": [
+        "Les soldats ont gagné.",
+        "On écoute la trompette."
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PRA"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-HOM"
+      ]
+    },
+    {
+      "code": "H-OU",
+      "famille": "H",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "ou / où",
+      "regle_enfant": "« ou » veut dire « ou bien ». « où » parle d'un lieu : il a un accent.",
+      "test_substitution": "ou → ou bien ; où → à quel endroit",
+      "exemples": [
+        "Une épée ou une lance ?",
+        "Où est le trésor ?"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-HOM"
+      ]
+    },
+    {
+      "code": "H-CES",
+      "famille": "H",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "ces / ses",
+      "regle_enfant": "« ses » = les siens. « ces » = ceux-là, que je montre.",
+      "test_substitution": "ses → les siens ; ces → ces …-là",
+      "exemples": [
+        "Il range ses billes.",
+        "Regarde ces nuages !"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-HOM"
+      ]
+    },
+    {
+      "code": "H-CE",
+      "famille": "H",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "ce / se",
+      "regle_enfant": "« se » est devant un verbe (il se lave). « ce » est devant un nom (ce chien).",
+      "test_substitution": "se + verbe ; ce + nom",
+      "exemples": [
+        "Il se cache.",
+        "Ce dragon est vert."
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-HOM"
+      ]
+    },
+    {
+      "code": "H-ER",
+      "famille": "H",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "-é / -er en finale verbale",
+      "regle_enfant": "Si je peux remplacer par « vendu », j'écris -é. Si je peux remplacer par « vendre », j'écris -er.",
+      "test_substitution": "-é → vendu ; -er → vendre",
+      "exemples": [
+        "Il a trouvé.",
+        "Il va trouver."
+      ],
+      "pieges": [
+        "Après « à », « pour », « de » : infinitif en -er."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-ID"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-TERM"
+      ]
+    },
+    {
+      "code": "G-NB",
+      "famille": "G",
+      "niveau": "S",
+      "periode": "T1",
+      "libelle": "pluriel en -s dans le groupe nominal",
+      "regle_enfant": "Au pluriel, le déterminant, le nom et l'adjectif prennent un s.",
+      "test_substitution": "les petits chiens noirs",
+      "exemples": [
+        "des maillots bleus",
+        "les grands boucliers"
+      ],
+      "pieges": [
+        "L'adjectif placé loin du nom s'accorde aussi."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-NB"
+      ]
+    },
+    {
+      "code": "G-GR",
+      "famille": "G",
+      "niveau": "S",
+      "periode": "T1",
+      "libelle": "féminin en -e de l'adjectif",
+      "regle_enfant": "Avec un nom féminin, l'adjectif prend un e.",
+      "test_substitution": "un casque lourd / une épée lourde",
+      "exemples": [
+        "une équipe forte",
+        "une tunique noire"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-GR"
+      ]
+    },
+    {
+      "code": "G-PLX",
+      "famille": "G",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "pluriels particuliers (-eau, -eu, -al)",
+      "regle_enfant": "Les mots en -eau et -eu prennent un x. Les mots en -al deviennent -aux.",
+      "test_substitution": "un bateau → des bateaux ; un cheval → des chevaux",
+      "exemples": [
+        "des gâteaux",
+        "des jeux",
+        "des animaux"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "G-NB"
+      ],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-NB"
+      ]
+    },
+    {
+      "code": "G-FEMX",
+      "famille": "G",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "féminins particuliers",
+      "regle_enfant": "-er → -ère ; -eux → -euse ; -f → -ve ; -on → -onne ; -en → -enne.",
+      "test_substitution": "fier → fière ; peureux → peureuse",
+      "exemples": [
+        "une louve sportive",
+        "une lionne"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "G-GR"
+      ],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-GR"
+      ]
+    },
+    {
+      "code": "G-SV",
+      "famille": "G",
+      "niveau": "S",
+      "periode": "T1",
+      "libelle": "accord sujet-verbe (sujet juste avant)",
+      "regle_enfant": "Je cherche le sujet avec « Qui est-ce qui ? ». S'il est au pluriel (ils), le verbe finit souvent par -nt.",
+      "test_substitution": "Qui est-ce qui … ? → ils → -nt",
+      "exemples": [
+        "Les supporters chantent.",
+        "Tu portes."
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-SV"
+      ]
+    },
+    {
+      "code": "G-SV2",
+      "famille": "G",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "accord sujet-verbe (sujet éloigné ou inversé)",
+      "regle_enfant": "Le sujet peut être loin du verbe ou après lui. Je le cherche toujours avec « Qui est-ce qui ? ».",
+      "test_substitution": "Les chevaux du roi galopent. — Dans le pré galopent les chevaux.",
+      "exemples": [
+        "Les joueurs de notre équipe portent…",
+        "Dans les tribunes chantent les supporters."
+      ],
+      "pieges": [
+        "Le mot juste avant le verbe n'est pas toujours le sujet."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "G-SV"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-SV"
+      ]
+    },
+    {
+      "code": "G-PP",
+      "famille": "G",
+      "niveau": "X",
+      "periode": "P5",
+      "libelle": "accord du participe passé avec être",
+      "regle_enfant": "Avec être, le participe s'accorde avec le sujet.",
+      "test_substitution": "elle est allée",
+      "exemples": [
+        "Elles sont arrivées."
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "G-SV2",
+        "V-PC"
+      ],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-GR",
+        "E-NB"
+      ]
+    },
+    {
+      "code": "V-ID",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "identifier le verbe et son infinitif",
+      "regle_enfant": "Le verbe change quand je change le temps (hier, demain). Son infinitif finit par -er, -ir, -re ou -oir.",
+      "test_substitution": "hier … / demain … ; « il faut … » donne l'infinitif",
+      "exemples": [
+        "Les soldats marchent → marcher"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-TERM"
+      ]
+    },
+    {
+      "code": "V-TPS",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "reconnaitre le temps d'un verbe",
+      "regle_enfant": "Je repère la terminaison ou l'auxiliaire pour trouver le temps.",
+      "test_substitution": "-ais/-ait = imparfait ; ai/as/a + -é = passé composé ; vais/vas/va + infinitif = futur proche",
+      "exemples": [
+        "ils jouaient (imparfait)",
+        "il a joué (passé composé)"
+      ],
+      "pieges": [],
+      "formats": [
+        "R"
+      ],
+      "prerequis": [
+        "V-ID"
+      ],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-TERM"
+      ]
+    },
+    {
+      "code": "V-PR1",
+      "famille": "V",
+      "niveau": "S",
+      "periode": "T1",
+      "libelle": "présent des verbes en -er",
+      "regle_enfant": "Terminaisons : e, es, e, ons, ez, ent. Avec -cer : nous commençons. Avec -ger : nous mangeons.",
+      "test_substitution": "je joue, tu joues, il joue, nous jouons, vous jouez, ils jouent",
+      "exemples": [
+        "nous lançons",
+        "tu chantes"
+      ],
+      "pieges": [
+        "Le -s à tu, le -nt à ils."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "L-CC",
+        "L-GGE"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-TERM",
+        "E-SV"
+      ]
+    },
+    {
+      "code": "V-PR2",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "présent des verbes en -ir (finir)",
+      "regle_enfant": "Terminaisons : is, is, it, issons, issez, issent.",
+      "test_substitution": "je finis, nous finissons",
+      "exemples": [
+        "ils grandissent"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PR1"
+      ],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-TERM"
+      ]
+    },
+    {
+      "code": "V-PRA",
+      "famille": "V",
+      "niveau": "S",
+      "periode": "T1",
+      "libelle": "présent de être, avoir, aller",
+      "regle_enfant": "Ces trois verbes sont à connaitre par cœur.",
+      "test_substitution": "suis/es/est/sommes/êtes/sont ; ai/as/a/avons/avez/ont ; vais/vas/va/allons/allez/vont",
+      "exemples": [
+        "nous sommes",
+        "vous avez",
+        "ils vont"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-RAD",
+        "E-TERM"
+      ]
+    },
+    {
+      "code": "V-IMP",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "imparfait",
+      "regle_enfant": "Terminaisons : ais, ais, ait, ions, iez, aient.",
+      "test_substitution": "je jouais, nous jouions, ils jouaient",
+      "exemples": [
+        "nous étions",
+        "ils avaient"
+      ],
+      "pieges": [
+        "nous mangions (pas de e devant i)."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PR1",
+        "V-PRA"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-TERM"
+      ]
+    },
+    {
+      "code": "V-FUT",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "futur simple",
+      "regle_enfant": "Infinitif + ai, as, a, ons, ez, ont.",
+      "test_substitution": "je jouerai, ils joueront",
+      "exemples": [
+        "nous serons",
+        "tu iras"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PR1"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-TERM",
+        "E-RAD"
+      ]
+    },
+    {
+      "code": "V-FPR",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "futur proche",
+      "regle_enfant": "aller au présent + infinitif.",
+      "test_substitution": "je vais jouer, ils vont nager",
+      "exemples": [
+        "Demain, nous allons visiter Rome."
+      ],
+      "pieges": [
+        "Le 2e verbe reste à l'infinitif (-er)."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PRA"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-TERM",
+        "E-HOM"
+      ]
+    },
+    {
+      "code": "V-PC",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "passé composé",
+      "regle_enfant": "avoir ou être au présent + participe passé (-é pour les verbes en -er).",
+      "test_substitution": "j'ai joué, nous avons été, il est allé",
+      "exemples": [
+        "ils ont eu",
+        "tu as parlé"
+      ],
+      "pieges": [
+        "Le participe en -é, pas -er."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PRA"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-AUX",
+        "E-TERM"
+      ]
+    },
+    {
+      "code": "V-CND",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "conditionnel présent",
+      "regle_enfant": "Infinitif + ais, ais, ait, ions, iez, aient.",
+      "test_substitution": "je jouerais",
+      "exemples": [
+        "nous serions"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-FUT",
+        "V-IMP"
+      ],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-TERM"
+      ]
+    },
+    {
+      "code": "V-IMPV",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T2",
+      "libelle": "impératif présent",
+      "regle_enfant": "Pas de sujet. Verbes en -er : pas de s à la 2e personne.",
+      "test_substitution": "chante, chantons, chantez",
+      "exemples": [
+        "va",
+        "sois"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PR1"
+      ],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-TERM"
+      ]
+    },
+    {
+      "code": "V-IRR",
+      "famille": "V",
+      "niveau": "X",
+      "periode": "P5",
+      "libelle": "verbes irréguliers fréquents",
+      "regle_enfant": "faire, dire, prendre, venir, pouvoir, vouloir, voir : à apprendre par cœur.",
+      "test_substitution": "il fait, nous disons, ils prennent",
+      "exemples": [
+        "vous faites"
+      ],
+      "pieges": [],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PRA"
+      ],
+      "frequence": 3,
+      "erreurs_typiques": [
+        "E-RAD"
+      ]
+    }
+  ]
+}

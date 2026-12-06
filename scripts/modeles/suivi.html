@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Suivi — orthographe et conjugaison</title>
+<style>
+/*__FONTS__*/
+:root {
+  --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --sans: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --paper:#f2ede3; --paper2:#e9e2d3; --ink:#16140f; --ink2:rgba(22,20,15,.64); --ink3:rgba(22,20,15,.40); --line:rgba(22,20,15,.13);
+  --rouge:#bf3b24; --orange:#c98417; --vert:#3d7a55; --acquis:#263f8f; --mesurer:#a89f8d; --accent:#263f8f;
+  --expo: cubic-bezier(.16,1,.3,1); --quart: cubic-bezier(.25,1,.5,1); --inout: cubic-bezier(.87,0,.13,1);
+}
+:root[data-theme="dark"] {
+  --paper:#13110d; --paper2:#1c1913; --ink:#efe8d8; --ink2:rgba(239,232,216,.64); --ink3:rgba(239,232,216,.38); --line:rgba(239,232,216,.14);
+  --rouge:#e2674f; --orange:#e3a23d; --vert:#63b186; --acquis:#93a7ff; --mesurer:#7b7464; --accent:#93a7ff;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper:#13110d; --paper2:#1c1913; --ink:#efe8d8; --ink2:rgba(239,232,216,.64); --ink3:rgba(239,232,216,.38); --line:rgba(239,232,216,.14);
+  --rouge:#e2674f; --orange:#e3a23d; --vert:#63b186; --acquis:#93a7ff; --mesurer:#7b7464; --accent:#93a7ff;
+} }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--sans); font-feature-settings:"tnum" 1; -webkit-font-smoothing:antialiased; text-wrap:pretty; }
+::selection { background:var(--accent); color:var(--paper); }
+:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+a { color:inherit; }
+.wrap { max-width:1240px; margin:0 auto; padding:0 clamp(18px,4vw,56px); }
+
+/* barre */
+.bar { position:sticky; top:0; z-index:5; background:color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+.bar .wrap { display:flex; align-items:center; gap:28px; height:52px; font-size:13px; letter-spacing:.02em; }
+.bar b { font:italic 400 20px/1 var(--serif); letter-spacing:0; margin-right:auto; }
+.bar a { text-decoration:none; color:var(--ink2); transition:color .3s var(--quart); }
+.bar a:hover { color:var(--ink); }
+.bar button { font:inherit; background:none; border:1px solid var(--line); color:var(--ink2); padding:5px 12px; border-radius:99px; cursor:pointer; transition:border-color .3s var(--quart), color .3s var(--quart); }
+.bar button:hover { border-color:var(--ink); color:var(--ink); }
+@media (max-width:760px) { .bar a { display:none; } }
+
+/* hero */
+.hero { padding:clamp(40px,8vw,96px) 0 clamp(36px,6vw,72px); position:relative; }
+.eyebrow { font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink2); margin:0 0 6px; }
+.numeral { display:flex; align-items:flex-start; line-height:1; margin:0 0 0 -.04em; font-weight:400; }
+.numeral .n { font:400 clamp(9rem,26vw,22rem)/.9 var(--serif); letter-spacing:-.05em; }
+.numeral .u { font:italic 400 clamp(2.6rem,8vw,6.5rem)/1 var(--serif); margin:.12em 0 0 .06em; color:var(--ink2); }
+.mask { display:block; overflow:hidden; padding:.06em 0 .1em; margin:-.06em 0 -.1em; }
+.hero .stat { display:grid; grid-template-columns:repeat(12,1fr); gap:0 24px; margin-top:clamp(20px,3vw,40px); align-items:end; }
+.hero .stat .phrase { grid-column:1 / span 7; font:400 clamp(1.7rem,3.6vw,2.9rem)/1.12 var(--serif); letter-spacing:-.015em; text-wrap:balance; margin:0; }
+.hero .stat .phrase i { color:var(--ink2); }
+.hero .stat .delta { grid-column:9 / span 4; font-size:14px; color:var(--ink2); border-top:1px solid var(--ink); padding-top:10px; }
+.hero .stat .delta strong { display:block; font:400 2.4rem/1 var(--serif); color:var(--ink); margin-bottom:4px; }
+@media (max-width:860px) { .hero .stat .phrase, .hero .stat .delta { grid-column:1 / -1; } .hero .stat .delta { margin-top:22px; } }
+.strip { display:flex; flex-wrap:wrap; gap:6px 26px; margin-top:clamp(28px,4vw,48px); }
+.strip .g { display:flex; flex-direction:column; gap:7px; }
+.strip .g span.l { font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink3); }
+.strip .sq { display:flex; gap:4px; }
+.strip i { display:block; width:clamp(14px,2.2vw,22px); height:clamp(14px,2.2vw,22px); background:var(--c); border-radius:2px; }
+.kpis { display:flex; flex-wrap:wrap; margin-top:clamp(28px,4vw,48px); border-top:1px solid var(--line); }
+.kpis div { flex:1 1 160px; padding:16px 18px 6px 0; }
+.kpis b { display:block; font:400 2.2rem/1 var(--serif); }
+.kpis span { font-size:12.5px; color:var(--ink2); }
+.note { border-left:2px solid var(--orange); padding:4px 0 4px 16px; margin:26px 0 0; max-width:62ch; color:var(--ink2); font-size:14.5px; }
+.note b { color:var(--ink); font-weight:500; }
+
+/* sections */
+section.s { display:grid; grid-template-columns:repeat(12,1fr); gap:0 24px; padding:clamp(40px,7vw,96px) 0; border-top:1px solid var(--line); }
+section.s > .lab { grid-column:1 / span 3; align-self:start; position:sticky; top:76px; }
+section.s > .lab .no { font:400 .9rem var(--sans); color:var(--ink3); letter-spacing:.14em; }
+section.s > .lab h2 { font:400 clamp(2.2rem,4vw,3.6rem)/1 var(--serif); letter-spacing:-.025em; margin:.15em 0 .3em; }
+section.s > .lab p { font-size:13.5px; color:var(--ink2); margin:0; max-width:26ch; }
+section.s > .body { grid-column:4 / -1; min-width:0; }
+section.s.wide > .lab { grid-column:1 / -1; position:static; margin-bottom:34px; display:flex; align-items:baseline; gap:6px 22px; flex-wrap:wrap; }
+section.s.wide > .lab p { max-width:46ch; }
+section.s.wide > .body { grid-column:1 / -1; }
+@media (max-width:900px) { section.s > .lab, section.s > .body { grid-column:1 / -1; position:static; } section.s > .lab { margin-bottom:26px; } }
+
+/* domaines */
+.doms { display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,4vw,56px) clamp(20px,3vw,44px); }
+.dom:nth-child(even) { transform:translateY(clamp(0px,4vw,56px)); }
+@media (max-width:760px) { .doms { grid-template-columns:1fr; } .dom:nth-child(even) { transform:none; } }
+.dom h3 { font:400 clamp(1.7rem,2.6vw,2.3rem)/1 var(--serif); margin:0; }
+.dom .big { display:flex; align-items:baseline; gap:12px; margin:8px 0 2px; }
+.dom .big b { font:400 3.4rem/1 var(--serif); letter-spacing:-.03em; }
+.dom .big span { font-size:13px; color:var(--ink2); }
+.chart { clip-path:inset(0 0 0 0); }
+.js-anim .chart { clip-path:inset(0 100% 0 0); transition:clip-path 1.1s var(--quart); }
+.js-anim .rv.on .chart, .js-anim .chart.on { clip-path:inset(0 0 0 0); }
+.chart svg { display:block; width:100%; height:auto; overflow:visible; }
+
+/* grille */
+table.led { width:100%; border-collapse:collapse; font-size:14px; }
+.led th { font-weight:400; font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink3); text-align:right; padding:0 0 10px 10px; }
+.led th:first-child { text-align:left; padding-left:0; }
+.led td { padding:0; border-top:1px solid var(--line); text-align:right; }
+.led td:first-child { text-align:left; padding:11px 10px 11px 0; font-family:var(--serif); font-size:1.28rem; line-height:1.1; letter-spacing:-.005em; }
+.led td:first-child small { display:block; font:400 11px var(--sans); color:var(--ink3); letter-spacing:.06em; margin-top:3px; }
+.led tr.fam td { border-top:1px solid var(--ink); padding:34px 0 8px; font:italic 400 1.1rem var(--serif); color:var(--ink2); }
+.led tr.fam:first-of-type td { padding-top:10px; }
+.led tr.k { cursor:pointer; }
+.led tr.k td.c { background:color-mix(in srgb, var(--c) 15%, transparent); padding:11px 10px; transition:background .3s var(--quart); font-variant-numeric:tabular-nums; }
+.led tr.k td.c::before { content:""; display:inline-block; width:8px; height:8px; background:var(--c); border-radius:1px; margin-right:7px; }
+.led tr.k:hover td.c { background:color-mix(in srgb, var(--c) 28%, transparent); }
+.led tr.k:hover td:first-child { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
+.led td.t { width:56px; padding-right:2px; }
+.tr { display:inline-block; vertical-align:middle; width:22px; height:22px; }
+.tr path { fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.tr.up { color:var(--vert); } .tr.down { color:var(--rouge); } .tr.eq { color:var(--ink3); }
+tr.det td { padding:6px 0 26px; border-top:0; text-align:left; animation:fade .7s var(--expo) both; }
+@keyframes fade { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+.dg { display:flex; flex-wrap:wrap; gap:30px 44px; align-items:flex-end; }
+.dg .bars { display:flex; gap:5px; align-items:flex-end; height:70px; }
+.dg .bars i { display:block; width:15px; background:var(--ink); opacity:.85; border-radius:2px 2px 0 0; transform-origin:bottom; animation:grow .8s var(--expo) both; }
+.dg .bars i.P { background:var(--accent); } .dg .bars i.R { opacity:.35; } .dg .bars i.C { opacity:.6; }
+@keyframes grow { from { transform:scaleY(0); } to { transform:scaleY(1); } }
+.dg .cap { font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink3); margin-top:7px; }
+.dg .tx { font-size:14px; color:var(--ink2); max-width:34ch; }
+.dg .tx b { color:var(--ink); font-weight:500; }
+.legs { display:flex; flex-wrap:wrap; gap:6px 22px; margin-top:22px; font-size:12.5px; color:var(--ink2); }
+.legs span::before { content:""; display:inline-block; width:8px; height:8px; margin-right:8px; background:var(--c); border-radius:1px; }
+
+/* vigilance */
+.two { display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,4vw,56px); }
+@media (max-width:760px) { .two { grid-template-columns:1fr; } }
+.two h3 { font:italic 400 1.3rem var(--serif); color:var(--ink2); margin:0 0 6px; border-bottom:1px solid var(--ink); padding-bottom:10px; }
+.two .it { padding:14px 0; border-bottom:1px solid var(--line); }
+.two .it b { font:400 1.35rem/1.15 var(--serif); display:block; }
+.two .it span { font-size:13px; color:var(--ink2); }
+.two .vide { padding:18px 0; color:var(--ink3); font-size:14px; }
+
+/* régularité */
+.reg { display:flex; flex-wrap:wrap; gap:32px 54px; }
+.reg .q b { display:block; font:400 3.2rem/1 var(--serif); letter-spacing:-.03em; }
+.reg .q .qq { font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink3); margin-bottom:6px; }
+.reg .moods { display:flex; gap:5px; margin-top:12px; }
+.reg .moods i { width:9px; height:9px; border-radius:50%; background:var(--c); }
+
+/* vide */
+.empty { min-height:68vh; display:flex; flex-direction:column; justify-content:center; padding:60px 0; }
+.empty .q0 { padding-bottom:.18em; font:400 clamp(8rem,28vw,24rem)/.8 var(--serif); letter-spacing:-.06em; color:transparent; -webkit-text-stroke:1.5px var(--ink); margin:0 0 24px -.04em; }
+.empty p.lead { font:400 clamp(1.7rem,3.4vw,2.7rem)/1.12 var(--serif); max-width:22ch; margin:0 0 28px; text-wrap:balance; }
+.empty ol { padding:0; margin:0; list-style:none; counter-reset:e; max-width:56ch; }
+.empty li { counter-increment:e; border-top:1px solid var(--line); padding:12px 0 12px 44px; position:relative; color:var(--ink2); }
+.empty li::before { content:counter(e,decimal-leading-zero); position:absolute; left:0; top:12px; color:var(--ink3); font-size:13px; letter-spacing:.1em; }
+.empty li b { color:var(--ink); font-weight:500; }
+
+footer { border-top:1px solid var(--line); padding:26px 0 60px; font-size:12.5px; color:var(--ink3); }
+
+/* mouvement */
+.js-anim .rv { opacity:0; transform:translateY(26px); transition:opacity .9s var(--expo), transform .9s var(--expo); transition-delay:var(--d,0s); }
+.js-anim .rv.on { opacity:1; transform:none; }
+.js-anim .dom.rv.on:nth-child(even) { transform:translateY(clamp(0px,4vw,56px)); }
+.js-anim .ld { display:block; transform:translateY(108%); animation:up 1.1s var(--expo) forwards; animation-delay:var(--d,0s); }
+@keyframes up { to { transform:none; } }
+.js-anim .strip i { transform:scale(0); animation:pop .6s var(--expo) forwards; animation-delay:var(--d,0s); }
+@keyframes pop { to { transform:none; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior:auto; }
+  .js-anim .rv, .js-anim .ld, .js-anim .strip i, .js-anim .chart, tr.det td, .dg .bars i { opacity:1 !important; transform:none !important; clip-path:none !important; animation:none !important; transition:none !important; }
+  .js-anim .dom.rv:nth-child(even) { transform:translateY(clamp(0px,4vw,56px)) !important; }
+}
+@media print {
+  .bar { display:none; } body { background:#fff; color:#000; } .js-anim .rv, .js-anim .ld, .js-anim .strip i, .js-anim .chart { opacity:1 !important; transform:none !important; clip-path:none !important; animation:none !important; }
+  section.s > .lab { position:static; } .numeral .n { font-size:9rem; }
+}
+</style></head><body>
+<div class="bar"><div class="wrap"><b>Lacunes</b><a href="#domaines">Domaines</a><a href="#competences">Compétences</a><a href="#vigilance">Vigilance</a><a href="#regularite">Régularité</a><button id="th" type="button" aria-label="Changer de thème"></button></div></div>
+<main class="wrap" id="app"></main>
+<footer><div class="wrap" id="maj"></div></footer>
+<script>
+const D = /*__DONNEES__*/null;
+const FAM = {L:"Orthographe lexicale", H:"Homophones", G:"Accords", V:"Conjugaison"};
+const FMT = {R:"Reconnaître", C:"Compléter", P:"Produire"};
+const NB = " ";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct = x => x == null ? "–" : Math.round(x*100) + NB + "%";
+const pts = d => (d >= 0 ? "+" : "−") + Math.abs(Math.round(d*100)) + NB + "pt";
+const H = (D && D.historique) || [], C = (D && D.competences) || {}, E = (D && D.etat) || {};
+const app = document.getElementById("app");
+const MOOD = {"😀":["bien","--vert"], "😐":["moyen","--orange"], "😟":["difficile","--rouge"]};
+const COL = {rouge:"--rouge", orange:"--orange", vert:"--vert", acquis:"--acquis"};
+const colv = st => "var(" + (COL[st] || "--mesurer") + ")";
+const reduit = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if ("IntersectionObserver" in window && !reduit) document.documentElement.classList.add("js-anim");
+
+// thème
+const root = document.documentElement, thBtn = document.getElementById("th");
+function themeActuel() { return root.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+function majBtn() { thBtn.textContent = themeActuel() === "dark" ? "Thème clair" : "Thème sombre"; }
+try { const t = localStorage.getItem("suivi-theme"); if (t) root.dataset.theme = t; } catch (e) {}
+thBtn.onclick = () => { const n = themeActuel() === "dark" ? "light" : "dark"; root.dataset.theme = n; try { localStorage.setItem("suivi-theme", n); } catch (e) {} majBtn(); };
+majBtn();
+
+const codes = f => Object.keys(C).filter(k => (!f || C[k].famille === f) && H.some(h => h.competences[k])).sort();
+const moy = a => { a = a.filter(x => x != null); return a.length ? a.reduce((s,x) => s+x, 0)/a.length : null; };
+const serie = (f, fm) => H.map(h => moy(codes(f).map(k => { const c = h.competences[k]; return c ? (fm === "G" ? c.global : (c.M||{})[fm]) : null; })));
+function tendance(k) {
+  const v = H.map(h => h.competences[k] ? h.competences[k].global : null).filter(x => x != null);
+  if (v.length < 2) return ["eq", "première mesure"];
+  const d = v[v.length-1] - v[v.length-2];
+  return d > .05 ? ["up", "en progrès (" + pts(d) + ")"] : d < -.05 ? ["down", "en recul (" + pts(d) + ")"] : ["eq", "stable"];
+}
+const ARROW = {up:'<path d="M5 15 L11 7 L17 15"/>', down:'<path d="M5 7 L11 15 L17 7"/>', eq:'<path d="M4 11 H18"/>'};
+const arrow = t => `<svg class="tr ${t[0]}" viewBox="0 0 22 22" role="img" aria-label="${esc(t[1])}"><title>${esc(t[1])}</title>${ARROW[t[0]]}</svg>`;
+
+function courbe(f) {
+  const W = 560, Ht = 210, L = 34, R = 46, T = 14, B = 28, n = H.length;
+  const x = i => n === 1 ? L + (W-L-R)/2 : L + i*(W-L-R)/(n-1);
+  const y = v => T + (1-v)*(Ht-T-B);
+  let s = `<svg viewBox="0 0 ${W} ${Ht}" role="img" aria-label="Évolution : ${esc(FAM[f])}">`;
+  s += `<rect x="${L}" y="${y(1)}" width="${W-L-R}" height="${y(.85)-y(1)}" fill="var(--vert)" opacity=".10"/>`;
+  [0,.5,1].forEach(g => { s += `<line x1="${L}" x2="${W-R}" y1="${y(g)}" y2="${y(g)}" stroke="var(--line)"/><text x="${L-8}" y="${y(g)+4}" font-size="10.5" fill="var(--ink3)" text-anchor="end">${g*100}</text>`; });
+  H.forEach((h,i) => { s += `<text x="${x(i)}" y="${Ht-6}" font-size="11" fill="var(--ink3)" text-anchor="middle">${esc(h.quinzaine)}</text>`; });
+  const sty = {R:'stroke="var(--ink3)" stroke-width="1.5" stroke-dasharray="1.5 4" stroke-linecap="round"', C:'stroke="var(--ink2)" stroke-width="1.5" stroke-dasharray="6 4"', P:'stroke="var(--accent)" stroke-width="2"', G:'stroke="var(--ink)" stroke-width="3"'};
+  const fins = [];
+  ["R","C","P","G"].forEach(fm => {
+    const v = serie(f, fm); let d = "", last = -1;
+    v.forEach((val,i) => { if (val == null) return; d += (d ? "L" : "M") + x(i).toFixed(1) + " " + y(val).toFixed(1); last = i; });
+    if (d) s += `<path d="${d}" fill="none" ${sty[fm]}/>`;
+    v.forEach((val,i) => { if (val == null) return; s += `<circle cx="${x(i)}" cy="${y(val)}" r="${fm==="G"?4.5:2.6}" fill="${fm==="G"?"var(--ink)":fm==="P"?"var(--accent)":"var(--paper)"}" stroke="${fm==="G"?"var(--paper)":fm==="P"?"var(--accent)":fm==="C"?"var(--ink2)":"var(--ink3)"}" stroke-width="${fm==="G"?2:1.4}"><title>${esc(H[i].quinzaine)} · ${fm==="G"?"global":FMT[fm]} : ${pct(val)}</title></circle>`; });
+    if (last >= 0) fins.push({fm, x:x(last)+10, y:y(v[last])+4});
+  });
+  fins.sort((a,b) => a.y - b.y);
+  for (let i = 1; i < fins.length; i++) if (fins[i].y - fins[i-1].y < 13) fins[i].y = fins[i-1].y + 13;
+  fins.forEach(o => { s += `<text x="${o.x}" y="${o.y}" font-size="11" font-weight="${o.fm==="G"?600:500}" fill="${o.fm==="P"?"var(--accent)":o.fm==="G"?"var(--ink)":"var(--ink2)"}">${o.fm==="G"?"global":o.fm}</text>`; });
+  return s + "</svg>";
+}
+
+function detail(k) {
+  const e = E[k] || {};
+  let s = `<div class="dg">`;
+  ["R","C","P"].forEach(fm => {
+    if (!H.some(h => h.competences[k] && (h.competences[k].M||{})[fm] != null)) return;
+    s += `<div><div class="bars" role="img" aria-label="${FMT[fm]}">` + H.map((h,i) => { const v = h.competences[k] ? (h.competences[k].M||{})[fm] : null;
+      return `<i class="${fm}" style="height:${v == null ? 2 : Math.max(3, v*66)}px;animation-delay:${i*70}ms" title="${esc(h.quinzaine)} : ${pct(v)}"></i>`; }).join("") + `</div><div class="cap">${FMT[fm]}</div></div>`;
+  });
+  s += `<div class="tx">${e.profil ? "<b>Profil&nbsp;:</b> " + esc(e.profil) + "<br>" : ""}${e.quinzaines_rouge ? "<b>À consolider depuis</b> " + e.quinzaines_rouge + " quinzaine" + (e.quinzaines_rouge > 1 ? "s" : "") + "<br>" : ""}${e.erreurs && Object.keys(e.erreurs).length ? "<b>Erreurs&nbsp;:</b> " + Object.entries(e.erreurs).map(([a,b]) => esc(a) + " ×" + b).join(", ") : ""}</div></div>`;
+  return s;
+}
+
+function grille() {
+  let s = `<table class="led"><thead><tr><th scope="col">Compétence</th>${H.map(h => `<th scope="col">${esc(h.quinzaine)}</th>`).join("")}<th scope="col"><span class="sr" style="position:absolute;left:-9999px">Tendance</span></th></tr></thead><tbody>`;
+  Object.keys(FAM).forEach(f => {
+    const ks = codes(f); if (!ks.length) return;
+    s += `<tr class="fam"><td colspan="${H.length+2}">${esc(FAM[f])}</td></tr>`;
+    ks.forEach(k => {
+      s += `<tr class="k" data-k="${esc(k)}" tabindex="0" role="button" aria-expanded="false"><td>${esc(C[k].libelle)}<small>${esc(k)}</small></td>` +
+        H.map(h => { const c = h.competences[k]; return c ? `<td class="c" style="--c:${colv(c.statut)}" title="${esc(c.statut)}">${pct(c.global)}</td>` : "<td class='c'>–</td>"; }).join("") +
+        `<td class="t">${arrow(tendance(k))}</td></tr>`;
+    });
+  });
+  return s + "</tbody></table>";
+}
+
+function compter(el, vers, dur) {
+  if (reduit) { el.textContent = vers; return; }
+  const t0 = performance.now();
+  (function p(t) { const k = Math.min(1, (t - t0)/dur), e = 1 - Math.pow(1-k, 4); el.textContent = Math.round(vers*e); if (k < 1) requestAnimationFrame(p); })(t0);
+}
+
+function rendre() {
+  document.getElementById("maj").textContent = D && D.maj ? "Mis à jour le " + D.maj.split("-").reverse().join("/") + " · Fichier local, aucune donnée ne quitte cet ordinateur." : "Fichier local, aucune donnée ne quitte cet ordinateur.";
+  if (!H.length) {
+    app.innerHTML = `<div class="empty"><div class="q0 mask"><span class="ld">Q00</span></div>
+      <p class="lead rv">Le suivi commence avec le test de départ.</p>
+      <ol class="rv" style="--d:.15s"><li><b>Imprimer</b> le livret et faire les 7 séances de la semaine.</li>
+      <li><b>Cocher</b> chaque réponse dans <i>saisie.html</i>, puis exporter <i>resultats.json</i>.</li>
+      <li><b>Demander</b> à Claude d’analyser le test de départ : cette page se remplit toute seule.</li></ol></div>`;
+    anim(); return;
+  }
+  const der = H[H.length-1], ks = codes(), st = k => (der.competences[k] || {}).statut;
+  const nb = s => ks.filter(k => st(k) === s).length;
+  const sol = nb("vert") + nb("acquis"), enc = nb("orange"), con = nb("rouge");
+  const glob = moy(ks.map(k => der.competences[k].global));
+  const prevK = H.length > 1 ? H[H.length-2] : null;
+  const gPrev = prevK ? moy(ks.map(k => prevK.competences[k] ? prevK.competences[k].global : null)) : null;
+  const reg = H.reduce((a,h) => [a[0] + (h.regularite ? h.regularite.seances_faites : 0), a[1] + (h.regularite ? h.regularite.sur : 0)], [0,0]);
+  const gPct = Math.round(glob*100);
+
+  let h = `<section class="hero"><p class="eyebrow mask"><span class="ld">Maîtrise globale · ${esc(der.quinzaine)}</span></p>
+    <h1 class="numeral" style="margin-top:0"><span class="mask"><span class="ld n" id="gn" style="--d:.1s">0</span></span><span class="u mask"><span class="ld" style="--d:.35s">%</span></span></h1>
+    <div class="stat"><p class="phrase mask"><span class="ld" style="--d:.45s">${sol} solide${sol>1?"s":""}, ${enc} en cours,<br><i>${con} à consolider.</i></span></p>
+    <div class="delta rv" style="--d:.7s"><strong>${gPrev == null ? "Point de départ" : pts(glob - gPrev)}</strong>${gPrev == null ? "Première mesure : ce chiffre sert de référence pour la suite." : "depuis " + esc(prevK.quinzaine) + ", sur " + ks.length + " compétences."}</div></div>
+    <div class="strip" aria-label="État des compétences">` +
+    Object.keys(FAM).map((f, gi) => { const kk = codes(f); return kk.length ? `<div class="g"><div class="sq">${kk.map((k,i) => `<i style="--c:${colv(st(k))};--d:${.7 + (gi*7+i)*.03}s" title="${esc(C[k].libelle)} : ${pct(der.competences[k].global)}"></i>`).join("")}</div><span class="l">${esc(FAM[f])}</span></div>` : ""; }).join("") + `</div>
+    <div class="kpis rv" style="--d:.9s"><div><b>${H.length}</b><span>quinzaine${H.length>1?"s":""} mesurée${H.length>1?"s":""}</span></div><div><b>${reg[1] ? Math.round(100*reg[0]/reg[1]) + NB + "%" : "–"}</b><span>de séances faites (${reg[0]} sur ${reg[1]})</span></div><div><b>${nb("acquis")}</b><span>compétence${nb("acquis")>1?"s":""} acquise${nb("acquis")>1?"s":""}</span></div><div><b>${D.leitner || 0}</b><span>mot${(D.leitner||0)>1?"s":""} en boîte Leitner</span></div></div>` +
+    (D.alertes || []).map(a => `<p class="note rv"><b>À noter.</b> ${esc(a)}</p>`).join("") + `</section>`;
+
+  h += `<section class="s wide" id="domaines"><div class="lab rv"><span class="no">01</span><h2>Domaines</h2><p>Maîtrise globale de chaque famille, et les trois façons de la mesurer.</p></div><div class="body"><div class="doms">` +
+    Object.keys(FAM).map((f, i) => { const kk = codes(f); if (!kk.length) return "";
+      const g = serie(f, "G"), l = g[g.length-1], p = g.length > 1 ? g[g.length-2] : null;
+      return `<div class="dom rv" style="--d:${i*.08}s"><h3>${esc(FAM[f])}</h3><div class="big"><b>${pct(l)}</b><span>${kk.length} compétence${kk.length>1?"s":""}${p != null && l != null ? " · " + pts(l - p) : ""}</span></div><div class="chart">${courbe(f)}</div></div>`; }).join("") +
+    `</div><div class="legs rv"><span style="--c:var(--ink)">Global</span><span style="--c:var(--accent)">Produire (écrire sans aide)</span><span style="--c:var(--ink2)">Compléter</span><span style="--c:var(--ink3)">Reconnaître</span></div></div></section>`;
+
+  h += `<section class="s" id="competences"><div class="lab rv"><span class="no">02</span><h2>Compétences</h2><p>Une ligne par compétence. Touchez une ligne pour le détail.</p></div><div class="body rv">${grille()}
+    <div class="legs"><span style="--c:var(--rouge)">moins de 60${NB}%</span><span style="--c:var(--orange)">60 à 85${NB}%</span><span style="--c:var(--vert)">85${NB}% et plus</span><span style="--c:var(--acquis)">acquis</span></div></div></section>`;
+
+  const surv = ks.filter(k => (E[k] && E[k].quinzaines_rouge >= 2) || (st(k) === "rouge" && tendance(k)[0] === "down"));
+  const prog = ks.filter(k => tendance(k)[0] === "up").sort((a,b) => der.competences[b].global - der.competences[a].global);
+  h += `<section class="s" id="vigilance"><div class="lab rv"><span class="no">03</span><h2>Vigilance</h2><p>Ce qui résiste, et ce qui avance.</p></div><div class="body rv"><div class="two"><div><h3>À consolider</h3>` +
+    (surv.length ? surv.map(k => `<div class="it"><b>${esc(C[k].libelle)}</b><span>${E[k] && E[k].quinzaines_rouge ? "sous 60" + NB + "% depuis " + E[k].quinzaines_rouge + " quinzaine" + (E[k].quinzaines_rouge>1?"s":"") : "en recul"} · ${esc(k)}</span></div>`).join("") : `<div class="vide">Rien de particulier pour l’instant.</div>`) +
+    `</div><div><h3>En progrès</h3>` + (prog.length ? prog.slice(0,7).map(k => `<div class="it"><b>${esc(C[k].libelle)}</b><span>${esc(tendance(k)[1])} · ${esc(k)}</span></div>`).join("") : `<div class="vide">Les progrès apparaissent dès la deuxième mesure.</div>`) + `</div></div></div></section>`;
+
+  h += `<section class="s" id="regularite"><div class="lab rv"><span class="no">04</span><h2>Régularité</h2><p>Séances faites et humeur, quinzaine par quinzaine.</p></div><div class="body rv"><div class="reg">` +
+    H.map(x => { const r = x.regularite || {seances_faites:0, sur:0};
+      return `<div class="q"><div class="qq">${esc(x.quinzaine)}</div><b>${r.seances_faites}<span style="color:var(--ink3)">/${r.sur}</span></b><div class="moods">${(x.humeurs || []).filter(Boolean).map(m => { const t = MOOD[m] || ["–","--mesurer"]; return `<i style="--c:var(${t[1]})" title="${esc(t[0])}"></i>`; }).join("")}</div></div>`; }).join("") +
+    `</div><div class="legs"><span style="--c:var(--vert)">bien</span><span style="--c:var(--orange)">moyen</span><span style="--c:var(--rouge)">difficile</span></div></div></section>`;
+  app.innerHTML = h;
+  compter(document.getElementById("gn"), gPct, 1100);
+
+  document.querySelectorAll("tr.k").forEach(tr => {
+    const bascule = () => {
+      const nx = tr.nextElementSibling;
+      if (nx && nx.classList.contains("det")) { nx.remove(); tr.setAttribute("aria-expanded", "false"); return; }
+      const d = document.createElement("tr"); d.className = "det"; d.innerHTML = `<td colspan="${H.length+2}">${detail(tr.dataset.k)}</td>`; tr.after(d); tr.setAttribute("aria-expanded", "true");
+    };
+    tr.onclick = bascule; tr.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); bascule(); } };
+  });
+  anim();
+}
+function anim() {
+  const els = document.querySelectorAll(".rv");
+  if (!document.documentElement.classList.contains("js-anim")) { els.forEach(e => e.classList.add("on")); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }), {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+  els.forEach(e => io.observe(e));
+}
+rendre();
+</script></body></html>
