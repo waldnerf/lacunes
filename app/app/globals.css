@@ -112,3 +112,13 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .bilan-sem .prog { margin:8px 0 0; height:4px; }
 .aujourdhui .prog.petit { margin:14px 0 6px; height:3px; } .aujourdhui .cnt { margin:0; font-size:13px; color:var(--g4); }
 .jr em { font-style:normal; font-size:11px; color:var(--g4); } .mini { width:100%; max-width:52px; height:2px; background:var(--g2); } .mini span { display:block; height:100%; background:var(--fg); }
+
+/* liste des activités d'un jour */
+.acts { display:grid; gap:8px; margin:16px 0 0; }
+.act { display:grid; grid-template-columns:32px 1fr auto; gap:14px; align-items:center; text-align:left; font:inherit; font-family:var(--sans); color:inherit; background:var(--bg); border:1px solid var(--g2); border-radius:8px; padding:14px; cursor:pointer; }
+.act:hover, .act.next { border-color:var(--fg); }
+.act i { font-style:normal; font-weight:500; font-size:14px; width:32px; height:32px; border:1px solid var(--g2); border-radius:var(--r); display:grid; place-items:center; }
+.act.ok i { background:var(--fg); border-color:var(--fg); color:var(--bg); }
+.act-t b { display:block; font-weight:600; font-size:16px; } .act-t > span { display:block; font-size:13px; color:var(--g4); } .act-t .mini { max-width:none; margin-top:6px; }
+.act-go { font-size:13px; color:var(--g4); }
+.lecture .top h1 small { display:block; margin:2px 0 0; }

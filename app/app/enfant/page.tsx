@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getSemaine, idSemaine, jourDuJour } from "@/lib/content";
-import { nbEtapes, etatJour } from "@/lib/enfant";
+import { blocsJour, etatJour } from "@/lib/enfant";
+import Accueil from "../Accueil";
 import { get } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -15,10 +16,9 @@ export default async function Tableau() {
 
   // par jour : exercices faits / total
   const J = sem.jours.map((j: any) => {
-    const total = nbEtapes(sem, j.jour);
-    const e = etatJour(prog[j.jour], total);
+    const e = etatJour(prog[j.jour], blocsJour(sem, j.jour));
     const fin = e.fin || !!res.jours?.[j.jour]?.faite;
-    return { ...j, total, fait: fin ? total : e.fait, fin };
+    return { ...j, total: e.total, fait: fin ? e.total : e.fait, fin };
   });
   const totalSem = J.reduce((a: number, j: any) => a + j.total, 0);
   const faitSem = J.reduce((a: number, j: any) => a + j.fait, 0);
@@ -31,7 +31,7 @@ export default async function Tableau() {
 
   return (
     <main className="wrap">
-      <div className="top"><Link className="nav" href="/" aria-label="Accueil">‹</Link><h1>Mes exercices</h1></div>
+      <div className="top"><h1>Mes exercices</h1><Accueil /></div>
 
       <div className="bilan-sem">
         <div><b>Semaine</b><span>{faitSem} / {totalSem} exercices · {nbJours} jour{nbJours > 1 ? "s" : ""} sur {J.length}</span></div>

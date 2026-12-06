@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import Accueil from "../Accueil";
 
 const TYPE: Record<string, string> = { PHONO: "mots dictés", "P-DICT": "dictée", "R-QCM": "choix", "R-ID": "trouver le verbe", "C-TROU": "à compléter", "C-TAB": "conjugaison", "P-REEC": "transformer" };
 
@@ -72,7 +73,7 @@ export default function Encodage() {
     return (
       <>
         <main className="wrap">
-          <div className="top"><a className="nav" href="/" aria-label="Accueil">‹</a><h1>Semaine<small>{data.titre}</small></h1></div>
+          <div className="top"><h1>Semaine<small>{data.titre}</small></h1><Accueil /></div>
           <p className="sub">Touchez un jour pour corriger.</p>
           {msg && <div className={"msg " + (msg.ok ? "ok" : "ko")} role="status">{msg.t}</div>}
           <div className="jours-liste">
@@ -105,7 +106,7 @@ export default function Encodage() {
   return (
     <>
       <main className="wrap">
-        <div className="top"><button className="nav" aria-label="Retour à la semaine" onClick={() => { setCur(null); window.scrollTo({ top: 0 }); }}>‹</button><h1>Jour {cur}<small>{nbErr(jour)} erreur{nbErr(jour) > 1 ? "s" : ""}</small></h1></div>
+        <div className="top"><button className="nav" aria-label="Retour à la semaine" onClick={() => { setCur(null); window.scrollTo({ top: 0 }); }}>‹</button><h1>Jour {cur}<small>{nbErr(jour)} erreur{nbErr(jour) > 1 ? "s" : ""}</small></h1><Accueil /></div>
         <p className="hint">Touchez ce qui est <b>faux</b> sur la feuille de l’enfant. Le reste est compté juste.</p>
         {(jour.consignes_parent ?? []).length > 0 && <details className="imp" style={{ margin: "0 0 4px" }}><summary>Consignes pour l’adulte</summary>{jour.consignes_parent.map((c: string, i: number) => <p key={i} style={{ margin: "6px 0" }}>{c}</p>)}</details>}
         {jour.blocs.map((b: any) => (

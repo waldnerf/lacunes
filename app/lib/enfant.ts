@@ -39,14 +39,20 @@ export function vueEnfant(sem: any, n: number) {
   return { semaine: sem.semaine ?? sem.quinzaine, titre: sem.titre, jour: j.jour, nbJours: sem.jours.length, titreJour: j.titre, blocs };
 }
 
-// Nombre d'écrans (un exercice = un écran) d'un jour, identique au découpage de la vue enfant
-export function nbEtapes(sem: any, n: number): number {
-  const v = vueEnfant(sem, n);
-  return v.blocs.reduce((a: number, b: any) => a + (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.lignes.length), 0);
+const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.lignes.length);
+
+// Activités (parties) d'un jour avec leur nombre d'écrans
+export function blocsJour(sem: any, n: number): { id: string; titre: string; total: number }[] {
+  return vueEnfant(sem, n).blocs.map((b: any) => ({ id: b.id, titre: b.titre, total: totalBloc(b) }));
 }
-// Progression enregistrée pour un jour : { fait: écrans terminés, fin: jour terminé }
-export function etatJour(p: any, total: number) {
-  if (!p) return { fait: 0, fin: false };
-  if (typeof p === "string") return { fait: total, fin: true }; // ancien format
-  return p.fin ? { fait: total, fin: true } : { fait: Math.min(p.fait ?? 0, total), fin: false };
+export const nbEtapes = (sem: any, n: number) => blocsJour(sem, n).reduce((a, b) => a + b.total, 0);
+
+// Progression enregistrée pour un jour : écrans terminés par activité
+export function etatJour(p: any, blocs: { id: string; total: number }[]) {
+  const total = blocs.reduce((a, b) => a + b.total, 0);
+  const tout = p ? typeof p === "string" || !!p.fin : false;
+  const par: Record<string, number> = {};
+  blocs.forEach(b => { par[b.id] = tout ? b.total : Math.min(p?.blocs?.[b.id] ?? 0, b.total); });
+  const fait = Object.values(par).reduce((a, x) => a + x, 0);
+  return { par, fait, total, fin: !!tout || (total > 0 && fait === total) };
 }
