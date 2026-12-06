@@ -10,6 +10,7 @@ export async function GET() {
   if (!(await estParent())) return NextResponse.json({ erreur: "code requis" }, { status: 401 });
   const sem = await getSemaine();
   const res = (await get("res:" + idSemaine(sem))) ?? { items: {}, jours: {} };
+  const enf = (await get("enf:" + idSemaine(sem))) ?? {};
   const jours = sem.jours.map((j: any) => ({
     ...j,
     blocs: j.blocs.map((b: any) => ({
@@ -17,5 +18,5 @@ export async function GET() {
       items: b.items.map((it: any) => it.type === "R-QCM" ? { ...it, lettre: LETTRES[ordreOptions(it).indexOf(it.reponses[0])] } : it),
     })),
   }));
-  return NextResponse.json({ semaine: { id: idSemaine(sem), titre: sem.titre, type: sem.type, date_debut: sem.date_debut, jours }, res });
+  return NextResponse.json({ semaine: { id: idSemaine(sem), titre: sem.titre, type: sem.type, date_debut: sem.date_debut, jours }, res, enf });
 }

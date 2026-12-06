@@ -25,7 +25,7 @@ export function vueEnfant(sem: any, n: number) {
       case "P-REEC":
         return { ...base, mode: "phrases", phrases: b.phrases.map((p: any) => ({ id: p.id, consigne: p.consigne, enonce: p.enonce })) };
       case "C-TAB":
-        return { ...base, mode: "tab", lignes: b.items.map((it: any) => ({ id: it.id, verbe: it.verbe, temps: it.temps, personne: it.personne })) };
+        return { ...base, mode: "tab", lignes: b.items.map((it: any) => ({ id: it.id, verbe: it.verbe, temps: it.temps, personne: it.personne === "je" && /^[aeéèêiouh]/i.test(it.reponses[0]) ? "j’" : it.personne })) };
       case "C-TROU":
         return { ...base, mode: "trou", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce, aide: it.aide ?? null })) };
       case "R-ID":

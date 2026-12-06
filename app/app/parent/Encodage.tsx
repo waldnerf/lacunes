@@ -17,12 +17,13 @@ function Libelle({ it }: { it: any }) {
 export default function Encodage() {
   const [data, setData] = useState<any>(null);
   const [res, setRes] = useState<any>({ items: {}, jours: {} });
+  const [enf, setEnf] = useState<any>({});
   const [cur, setCur] = useState<number | null>(null);
   const [msg, setMsg] = useState<{ ok: boolean; t: string } | null>(null);
 
   useEffect(() => {
     fetch("/api/parent/jour").then(r => r.json()).then(d => {
-      setData(d.semaine); setRes(d.res);
+      setData(d.semaine); setRes(d.res); setEnf(d.enf ?? {});
       const j = d.semaine.jours.find((x: any) => !d.res.jours[x.jour]?.faite);
       setCur((j ?? d.semaine.jours[d.semaine.jours.length - 1]).jour);
     });
@@ -70,7 +71,7 @@ export default function Encodage() {
           <h1>Jour {cur}<small>sur {data.jours.length}</small></h1>
           <button className="nav" aria-label="Jour suivant" disabled={cur >= data.jours.length} onClick={() => setCur(cur + 1)} style={{ background: "none", cursor: "pointer" }}>›</button>
         </div>
-        <p className="hint">{jour.titre}. Touchez les erreurs de l’enfant : le reste est compté juste.</p>
+        <p className="hint">{jour.titre}. Touchez les erreurs de l’enfant : le reste est compté juste.{enf[cur] && " L’enfant a indiqué avoir fini."}</p>
         {msg && <div className={"msg " + (msg.ok ? "ok" : "ko")} role="status">{msg.t}</div>}
         {(jour.consignes_parent ?? []).length > 0 && <div className="dicte"><small>Pour l’adulte</small>{jour.consignes_parent.map((c: string, i: number) => <div key={i}>{c}</div>)}</div>}
         {jour.blocs.map((b: any) => (
