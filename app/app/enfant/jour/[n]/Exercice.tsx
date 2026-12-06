@@ -22,12 +22,15 @@ function etapes(blocs: any[]) {
   return out;
 }
 
-export default function Exercice({ v, fait }: { v: any; fait: boolean }) {
+export default function Exercice({ v, fait, start }: { v: any; fait: boolean; start: number }) {
   const E = etapes(v.blocs);
   const r = useRouter();
-  const [i, setI] = useState(0);
+  const [i, setI] = useState(start);
   const [occ, setOcc] = useState(false);
-  const s = E[i], dernier = i === E.length - 1, nouvellePartie = i === 0 || E[i - 1].partie !== s.partie;
+  const s = E[i];
+  const dePartie = E.filter(x => x.partie === s.partie);
+  const rang = dePartie.indexOf(s) + 1; // position dans l'activité en cours
+  const dernier = i === E.length - 1, nouvellePartie = i === 0 || E[i - 1].partie !== s.partie;
 
   useEffect(() => {
     const k = (e: KeyboardEvent) => { if (e.key === "ArrowRight") setI(x => Math.min(x + 1, E.length - 1)); if (e.key === "ArrowLeft") setI(x => Math.max(x - 1, 0)); };
@@ -35,6 +38,10 @@ export default function Exercice({ v, fait }: { v: any; fait: boolean }) {
   }, [E.length]);
   useEffect(() => { window.scrollTo({ top: 0 }); }, [i]);
 
+  function suivant() {
+    setI(i + 1);
+    if (!fait) fetch("/api/enfant/progres", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jour: v.jour, fait: i + 1 }) });
+  }
   async function fin() {
     setOcc(true);
     if (!fait) await fetch("/api/enfant/fini", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jour: v.jour }) });
@@ -46,9 +53,9 @@ export default function Exercice({ v, fait }: { v: any; fait: boolean }) {
       <main className="wrap">
         <div className="top">
           <button className="nav" onClick={() => r.push("/enfant")} aria-label="Retour à mes jours">‹</button>
-          <div className="suivi-ex"><b>Jour {v.jour}</b><span>{i + 1} / {E.length}</span></div>
+          <div className="suivi-ex"><b>Jour {v.jour}</b><span>{rang} / {dePartie.length}</span></div>
         </div>
-        <div className="prog"><span style={{ width: `${(100 * (i + 1)) / E.length}%` }} /></div>
+        <div className="prog"><span style={{ width: `${(100 * rang) / dePartie.length}%` }} /></div>
 
         <div className="partie"><b>{s.partie}</b>{s.titre}</div>
         <p className={"consigne" + (nouvellePartie ? " grand" : "")}>{s.consigne}</p>
@@ -64,7 +71,7 @@ export default function Exercice({ v, fait }: { v: any; fait: boolean }) {
       <div className="barre"><div className="wrap bar2">
         <button className="btn ghost petit" disabled={i === 0} onClick={() => setI(i - 1)}>Précédent</button>
         {dernier ? <button className="btn go" disabled={occ} onClick={fin}>{fait ? "Retour" : "J’ai fini"}</button>
-          : <button className="btn go" onClick={() => setI(i + 1)}>Suivant</button>}
+          : <button className="btn go" onClick={suivant}>Suivant</button>}
       </div></div>
     </div>
   );

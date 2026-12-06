@@ -38,3 +38,15 @@ export function vueEnfant(sem: any, n: number) {
   });
   return { semaine: sem.semaine ?? sem.quinzaine, titre: sem.titre, jour: j.jour, nbJours: sem.jours.length, titreJour: j.titre, blocs };
 }
+
+// Nombre d'écrans (un exercice = un écran) d'un jour, identique au découpage de la vue enfant
+export function nbEtapes(sem: any, n: number): number {
+  const v = vueEnfant(sem, n);
+  return v.blocs.reduce((a: number, b: any) => a + (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.lignes.length), 0);
+}
+// Progression enregistrée pour un jour : { fait: écrans terminés, fin: jour terminé }
+export function etatJour(p: any, total: number) {
+  if (!p) return { fait: 0, fin: false };
+  if (typeof p === "string") return { fait: total, fin: true }; // ancien format
+  return p.fin ? { fait: total, fin: true } : { fait: Math.min(p.fait ?? 0, total), fin: false };
+}

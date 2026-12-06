@@ -106,3 +106,9 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .ecrit-l { display:flex; gap:8px; align-items:center; margin:6px 0; font-size:13px; color:var(--g4); } .ecrit-l input { flex:1; font:inherit; height:34px; padding:0 10px; border:1px solid var(--g2); border-radius:var(--r); background:var(--bg); }
 .reec { margin:10px 0; padding:12px; border:1px solid var(--g2); border-radius:8px; } .reec p { margin:0 0 6px; font-size:15px; }
 @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+
+/* progression enfant */
+.bilan-sem { margin:10px 0 18px; } .bilan-sem > div:first-child { display:flex; justify-content:space-between; align-items:baseline; gap:12px; font-size:14px; } .bilan-sem b { font-weight:600; } .bilan-sem span { color:var(--g4); }
+.bilan-sem .prog { margin:8px 0 0; height:4px; }
+.aujourdhui .prog.petit { margin:14px 0 6px; height:3px; } .aujourdhui .cnt { margin:0; font-size:13px; color:var(--g4); }
+.jr em { font-style:normal; font-size:11px; color:var(--g4); } .mini { width:100%; max-width:52px; height:2px; background:var(--g2); } .mini span { display:block; height:100%; background:var(--fg); }

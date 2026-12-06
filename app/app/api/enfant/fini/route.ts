@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getSemaine, idSemaine } from "@/lib/content";
+import { nbEtapes } from "@/lib/enfant";
 import { get, set } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -10,7 +11,7 @@ export async function POST(req: Request) {
   if (!Number.isInteger(jour) || jour < 1 || jour > sem.jours.length) return NextResponse.json({ ok: false }, { status: 400 });
   const k = "enf:" + idSemaine(sem);
   const p: any = (await get(k)) ?? {};
-  p[jour] = new Date().toISOString();
+  p[jour] = { fait: nbEtapes(sem, jour), fin: new Date().toISOString() };
   await set(k, p);
   return NextResponse.json({ ok: true });
 }
