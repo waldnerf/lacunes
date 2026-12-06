@@ -62,13 +62,13 @@
        "competence": "V-PRA",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Les athlètes {} prêts.",
+       "enonce": "Tu {} un ballon.",
        "options": [
-        "est",
-        "sont"
+        "as",
+        "a"
        ],
        "reponses": [
-        "sont"
+        "as"
        ],
        "justification": "",
        "theme": "sport",
@@ -101,11 +101,11 @@
        "competence": "V-PC",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "être",
+       "verbe": "avoir",
        "temps": "passe_compose",
-       "personne": "nous",
+       "personne": "ils",
        "reponses": [
-        "avons été"
+        "ont eu"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -140,31 +140,45 @@
        "id": "Q00-J1-B2-04"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "gagner",
+       "verbe": "aller",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "gagnent"
+        "vont"
        ],
        "theme": "mix",
        "id": "Q00-J1-B2-05",
        "difficulte": 2
       },
       {
-       "competence": "V-PC",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "trouver",
-       "temps": "passe_compose",
-       "personne": "je",
+       "verbe": "siffler",
+       "temps": "present",
+       "personne": "elles",
        "reponses": [
-        "ai trouvé"
+        "sifflent"
        ],
        "theme": "mix",
        "id": "Q00-J1-B2-06",
+       "difficulte": 2
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "regarder",
+       "temps": "present",
+       "personne": "tu",
+       "reponses": [
+        "regardes"
+       ],
+       "theme": "mix",
+       "id": "Q00-J1-B2-07",
        "difficulte": 2
       }
      ],
@@ -882,35 +896,18 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Tu {} au football en Belgique.",
+       "enonce": "Je {} la balle.",
        "options": [
-        "joue",
-        "joues"
+        "lance",
+        "lances"
        ],
        "reponses": [
-        "joues"
-       ],
-       "justification": "",
-       "theme": "pays",
-       "difficulte": 2,
-       "id": "Q00-J2-B1-02"
-      },
-      {
-       "competence": "V-PRA",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Tu {} un ballon.",
-       "options": [
-        "as",
-        "a"
-       ],
-       "reponses": [
-        "as"
+        "lance"
        ],
        "justification": "",
        "theme": "sport",
        "difficulte": 2,
-       "id": "Q00-J2-B1-03"
+       "id": "Q00-J2-B1-02"
       }
      ],
      "id": "B1"
@@ -998,11 +995,11 @@
        "competence": "V-FPR",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "regarder",
+       "verbe": "gagner",
        "temps": "futur_proche",
-       "personne": "je",
+       "personne": "ils",
        "reponses": [
-        "vais regarder"
+        "vont gagner"
        ],
        "theme": "mix",
        "id": "Q00-J2-B3-03",
@@ -1012,39 +1009,39 @@
        "competence": "V-PC",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "gagner",
+       "verbe": "regarder",
        "temps": "passe_compose",
-       "personne": "nous",
+       "personne": "tu",
        "reponses": [
-        "avons gagné"
+        "as regardé"
        ],
        "theme": "mix",
        "id": "Q00-J2-B3-04",
        "difficulte": 2
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-IMP",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "aller",
-       "temps": "present",
+       "verbe": "grimper",
+       "temps": "imparfait",
        "personne": "ils",
        "reponses": [
-        "vont"
+        "grimpaient"
        ],
        "theme": "mix",
        "id": "Q00-J2-B3-05",
        "difficulte": 2
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-IMP",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "grimper",
-       "temps": "present",
+       "verbe": "gagner",
+       "temps": "imparfait",
        "personne": "tu",
        "reponses": [
-        "grimpes"
+        "gagnais"
        ],
        "theme": "mix",
        "id": "Q00-J2-B3-06",
@@ -1686,11 +1683,11 @@
        "competence": "V-PC",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "manger",
+       "verbe": "être",
        "temps": "passe_compose",
-       "personne": "je",
+       "personne": "nous",
        "reponses": [
-        "ai mangé"
+        "avons été"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -1728,39 +1725,39 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "jouer",
+       "verbe": "gagner",
        "temps": "present",
-       "personne": "je",
+       "personne": "ils",
        "reponses": [
-        "joue"
+        "gagnent"
        ],
        "theme": "mix",
        "id": "Q00-J3-B2-04",
        "difficulte": 2
       },
       {
-       "competence": "V-IMP",
+       "competence": "V-PC",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "grimper",
-       "temps": "imparfait",
-       "personne": "ils",
+       "verbe": "trouver",
+       "temps": "passe_compose",
+       "personne": "je",
        "reponses": [
-        "grimpaient"
+        "ai trouvé"
        ],
        "theme": "mix",
        "id": "Q00-J3-B2-05",
        "difficulte": 2
       },
       {
-       "competence": "V-IMP",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "gagner",
-       "temps": "imparfait",
-       "personne": "tu",
+       "verbe": "chanter",
+       "temps": "present",
+       "personne": "nous",
        "reponses": [
-        "gagnais"
+        "chantons"
        ],
        "theme": "mix",
        "id": "Q00-J3-B2-06",
@@ -2408,13 +2405,13 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Nous {} des pâtes à Rome.",
+       "enonce": "Tu {} au football en Belgique.",
        "options": [
-        "mangons",
-        "mangeons"
+        "joue",
+        "joues"
        ],
        "reponses": [
-        "mangeons"
+        "joues"
        ],
        "justification": "",
        "theme": "pays",
@@ -2529,29 +2526,29 @@
        "competence": "V-FPR",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "chanter",
+       "verbe": "regarder",
        "temps": "futur_proche",
-       "personne": "elles",
+       "personne": "je",
        "reponses": [
-        "vont chanter"
+        "vais regarder"
        ],
        "theme": "mix",
-       "difficulte": 2,
-       "id": "Q00-J4-B3-02"
+       "id": "Q00-J4-B3-02",
+       "difficulte": 2
       },
       {
        "competence": "V-PC",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "aller",
+       "verbe": "gagner",
        "temps": "passe_compose",
-       "personne": "il",
+       "personne": "nous",
        "reponses": [
-        "est allé"
+        "avons gagné"
        ],
        "theme": "mix",
-       "difficulte": 2,
-       "id": "Q00-J4-B3-03"
+       "id": "Q00-J4-B3-03",
+       "difficulte": 2
       },
       {
        "competence": "V-PRA",
@@ -2568,14 +2565,14 @@
        "difficulte": 2
       },
       {
-       "competence": "V-PC",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "marquer",
-       "temps": "passe_compose",
-       "personne": "elles",
+       "verbe": "regarder",
+       "temps": "present",
+       "personne": "vous",
        "reponses": [
-        "ont marqué"
+        "regardez"
        ],
        "theme": "mix",
        "id": "Q00-J4-B3-05",
@@ -2585,11 +2582,11 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "commencer",
+       "verbe": "danser",
        "temps": "present",
-       "personne": "nous",
+       "personne": "ils",
        "reponses": [
-        "commençons"
+        "dansent"
        ],
        "theme": "mix",
        "id": "Q00-J4-B3-06",
@@ -3287,39 +3284,39 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "danser",
+       "verbe": "jouer",
        "temps": "present",
-       "personne": "vous",
+       "personne": "je",
        "reponses": [
-        "dansez"
+        "joue"
        ],
        "theme": "mix",
-       "difficulte": 2,
-       "id": "Q00-J5-B3-03"
+       "id": "Q00-J5-B3-03",
+       "difficulte": 2
       },
       {
-       "competence": "V-FPR",
+       "competence": "V-IMP",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "marquer",
-       "temps": "futur_proche",
-       "personne": "il",
+       "verbe": "regarder",
+       "temps": "imparfait",
+       "personne": "nous",
        "reponses": [
-        "va marquer"
+        "regardions"
        ],
        "theme": "mix",
        "id": "Q00-J5-B3-04",
        "difficulte": 2
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-IMP",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "nager",
-       "temps": "present",
-       "personne": "nous",
+       "verbe": "être",
+       "temps": "imparfait",
+       "personne": "tu",
        "reponses": [
-        "nageons"
+        "étais"
        ],
        "theme": "mix",
        "id": "Q00-J5-B3-05",
@@ -3329,11 +3326,11 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "regarder",
+       "verbe": "trouver",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "regardez"
+        "trouvez"
        ],
        "theme": "mix",
        "id": "Q00-J5-B3-06",
@@ -4029,11 +4026,11 @@
        "competence": "V-FPR",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "nager",
+       "verbe": "chanter",
        "temps": "futur_proche",
-       "personne": "tu",
+       "personne": "elles",
        "reponses": [
-        "vas nager"
+        "vont chanter"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -4043,11 +4040,11 @@
        "competence": "V-PC",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "avoir",
+       "verbe": "aller",
        "temps": "passe_compose",
-       "personne": "ils",
+       "personne": "il",
        "reponses": [
-        "ont eu"
+        "est allé"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -4068,31 +4065,17 @@
        "difficulte": 2
       },
       {
-       "competence": "V-IMP",
+       "competence": "V-PC",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "regarder",
-       "temps": "imparfait",
-       "personne": "nous",
+       "verbe": "marquer",
+       "temps": "passe_compose",
+       "personne": "elles",
        "reponses": [
-        "regardions"
+        "ont marqué"
        ],
        "theme": "mix",
        "id": "Q00-J6-B3-04",
-       "difficulte": 2
-      },
-      {
-       "competence": "V-PRA",
-       "format": "C",
-       "type": "C-TAB",
-       "verbe": "être",
-       "temps": "present",
-       "personne": "vous",
-       "reponses": [
-        "êtes"
-       ],
-       "theme": "mix",
-       "id": "Q00-J6-B3-05",
        "difficulte": 2
       },
       {
@@ -4104,6 +4087,20 @@
        "personne": "il",
        "reponses": [
         "marque"
+       ],
+       "theme": "mix",
+       "id": "Q00-J6-B3-05",
+       "difficulte": 2
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "parler",
+       "temps": "present",
+       "personne": "je",
+       "reponses": [
+        "parle"
        ],
        "theme": "mix",
        "id": "Q00-J6-B3-06",
@@ -4660,16 +4657,16 @@
        "id": "Q00-J7-B1-01"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Je {} la balle.",
+       "enonce": "Les athlètes {} prêts.",
        "options": [
-        "lance",
-        "lances"
+        "est",
+        "sont"
        ],
        "reponses": [
-        "lance"
+        "sont"
        ],
        "justification": "",
        "theme": "sport",
@@ -4702,11 +4699,11 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "lancer",
+       "verbe": "danser",
        "temps": "present",
-       "personne": "nous",
+       "personne": "vous",
        "reponses": [
-        "lançons"
+        "dansez"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -4716,25 +4713,25 @@
        "competence": "V-FPR",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "gagner",
+       "verbe": "marquer",
        "temps": "futur_proche",
-       "personne": "ils",
+       "personne": "il",
        "reponses": [
-        "vont gagner"
+        "va marquer"
        ],
        "theme": "mix",
        "id": "Q00-J7-B2-03",
        "difficulte": 2
       },
       {
-       "competence": "V-PC",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "regarder",
-       "temps": "passe_compose",
+       "verbe": "grimper",
+       "temps": "present",
        "personne": "tu",
        "reponses": [
-        "as regardé"
+        "grimpes"
        ],
        "theme": "mix",
        "id": "Q00-J7-B2-04",
@@ -4744,11 +4741,11 @@
        "competence": "V-IMP",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "manger",
+       "verbe": "avoir",
        "temps": "imparfait",
        "personne": "nous",
        "reponses": [
-        "mangions"
+        "avions"
        ],
        "theme": "mix",
        "id": "Q00-J7-B2-05",
@@ -4758,11 +4755,11 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "siffler",
+       "verbe": "écouter",
        "temps": "present",
        "personne": "elles",
        "reponses": [
-        "sifflent"
+        "écoutent"
        ],
        "theme": "mix",
        "id": "Q00-J7-B2-06",
