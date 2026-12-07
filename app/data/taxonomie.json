@@ -1,0 +1,383 @@
+{
+ "version": "1.0",
+ "note": "Hiérarchie de notation (branche > thème > sous-thème). Une feuille porte des compétences ; V.PRES.CG et V.PRES.INST sont affectées par l'étiquetage des items (scripts/noeuds.py). Le statut « vu en classe » vient de referentiel/perimetre.json. Le champ « via » indique les compétences dont dépend le statut « vu en classe » d'une feuille affinée.",
+ "noeuds": [
+  {
+   "id": "V",
+   "parent": null,
+   "nom": "Conjugaison"
+  },
+  {
+   "id": "V.PRES",
+   "parent": "V",
+   "nom": "Le présent"
+  },
+  {
+   "id": "V.PRES.ER",
+   "parent": "V.PRES",
+   "nom": "Verbes en -er (radical stable)",
+   "competences": [
+    "V-PR1"
+   ],
+   "aide": "jouer, chanter, regarder…"
+  },
+  {
+   "id": "V.PRES.CG",
+   "parent": "V.PRES",
+   "nom": "Verbes en -cer et -ger",
+   "aide": "nous commençons, nous mangeons",
+   "via": [
+    "V-PR1"
+   ]
+  },
+  {
+   "id": "V.PRES.INST",
+   "parent": "V.PRES",
+   "nom": "Verbes en -er dont le radical change",
+   "aide": "appeler, jeter, acheter, lever, préférer, nettoyer…",
+   "via": [
+    "V-PR1"
+   ]
+  },
+  {
+   "id": "V.PRES.AUX",
+   "parent": "V.PRES",
+   "nom": "Être, avoir, aller",
+   "competences": [
+    "V-PRA"
+   ]
+  },
+  {
+   "id": "V.PRES.IR",
+   "parent": "V.PRES",
+   "nom": "Verbes en -ir (finir)",
+   "competences": [
+    "V-PR2"
+   ]
+  },
+  {
+   "id": "V.ID",
+   "parent": "V",
+   "nom": "Reconnaître le verbe et l’infinitif",
+   "competences": [
+    "V-ID"
+   ]
+  },
+  {
+   "id": "V.TPS",
+   "parent": "V",
+   "nom": "Reconnaître le temps",
+   "competences": [
+    "V-TPS"
+   ]
+  },
+  {
+   "id": "V.PASSE",
+   "parent": "V",
+   "nom": "Les temps du passé"
+  },
+  {
+   "id": "V.IMP",
+   "parent": "V.PASSE",
+   "nom": "Imparfait",
+   "competences": [
+    "V-IMP"
+   ]
+  },
+  {
+   "id": "V.PC",
+   "parent": "V.PASSE",
+   "nom": "Passé composé",
+   "competences": [
+    "V-PC"
+   ]
+  },
+  {
+   "id": "V.FUTUR",
+   "parent": "V",
+   "nom": "Les temps du futur"
+  },
+  {
+   "id": "V.FPR",
+   "parent": "V.FUTUR",
+   "nom": "Futur proche",
+   "competences": [
+    "V-FPR"
+   ]
+  },
+  {
+   "id": "V.FUT",
+   "parent": "V.FUTUR",
+   "nom": "Futur simple",
+   "competences": [
+    "V-FUT"
+   ]
+  },
+  {
+   "id": "V.CND",
+   "parent": "V.FUTUR",
+   "nom": "Conditionnel présent",
+   "competences": [
+    "V-CND"
+   ]
+  },
+  {
+   "id": "V.IMPV",
+   "parent": "V",
+   "nom": "Impératif présent",
+   "competences": [
+    "V-IMPV"
+   ]
+  },
+  {
+   "id": "H",
+   "parent": null,
+   "nom": "Homophones"
+  },
+  {
+   "id": "H.PM",
+   "parent": "H",
+   "nom": "Petits mots"
+  },
+  {
+   "id": "H.A",
+   "parent": "H.PM",
+   "nom": "a / à",
+   "competences": [
+    "H-A"
+   ]
+  },
+  {
+   "id": "H.OU",
+   "parent": "H.PM",
+   "nom": "ou / où",
+   "competences": [
+    "H-OU"
+   ]
+  },
+  {
+   "id": "H.CES",
+   "parent": "H.PM",
+   "nom": "ces / ses",
+   "competences": [
+    "H-CES"
+   ]
+  },
+  {
+   "id": "H.CE",
+   "parent": "H.PM",
+   "nom": "ce / se",
+   "competences": [
+    "H-CE"
+   ]
+  },
+  {
+   "id": "H.VB",
+   "parent": "H",
+   "nom": "Verbe ou autre mot"
+  },
+  {
+   "id": "H.ET",
+   "parent": "H.VB",
+   "nom": "et / est",
+   "competences": [
+    "H-ET"
+   ]
+  },
+  {
+   "id": "H.SON",
+   "parent": "H.VB",
+   "nom": "son / sont",
+   "competences": [
+    "H-SON"
+   ]
+  },
+  {
+   "id": "H.ON",
+   "parent": "H.VB",
+   "nom": "on / ont",
+   "competences": [
+    "H-ON"
+   ]
+  },
+  {
+   "id": "H.ER",
+   "parent": "H.VB",
+   "nom": "-é / -er / -ez en fin de verbe",
+   "competences": [
+    "H-ER"
+   ]
+  },
+  {
+   "id": "G",
+   "parent": null,
+   "nom": "Accords"
+  },
+  {
+   "id": "G.GN",
+   "parent": "G",
+   "nom": "Dans le groupe nominal"
+  },
+  {
+   "id": "G.NB",
+   "parent": "G.GN",
+   "nom": "Pluriel en -s",
+   "competences": [
+    "G-NB"
+   ]
+  },
+  {
+   "id": "G.GR",
+   "parent": "G.GN",
+   "nom": "Féminin de l’adjectif",
+   "competences": [
+    "G-GR"
+   ]
+  },
+  {
+   "id": "G.PLX",
+   "parent": "G.GN",
+   "nom": "Pluriels particuliers (-eau, -al…)",
+   "competences": [
+    "G-PLX"
+   ]
+  },
+  {
+   "id": "G.FEMX",
+   "parent": "G.GN",
+   "nom": "Féminins particuliers",
+   "competences": [
+    "G-FEMX"
+   ]
+  },
+  {
+   "id": "G.SVB",
+   "parent": "G",
+   "nom": "Sujet et verbe"
+  },
+  {
+   "id": "G.SV",
+   "parent": "G.SVB",
+   "nom": "Sujet juste avant le verbe",
+   "competences": [
+    "G-SV"
+   ]
+  },
+  {
+   "id": "G.SV2",
+   "parent": "G.SVB",
+   "nom": "Sujet éloigné ou inversé",
+   "competences": [
+    "G-SV2"
+   ]
+  },
+  {
+   "id": "G.PP",
+   "parent": "G",
+   "nom": "Participe passé avec être",
+   "competences": [
+    "G-PP"
+   ]
+  },
+  {
+   "id": "L",
+   "parent": null,
+   "nom": "Orthographe des mots"
+  },
+  {
+   "id": "L.POS",
+   "parent": "L",
+   "nom": "Règles de position"
+  },
+  {
+   "id": "L.CC",
+   "parent": "L.POS",
+   "nom": "c / ç",
+   "competences": [
+    "L-CC"
+   ]
+  },
+  {
+   "id": "L.GGE",
+   "parent": "L.POS",
+   "nom": "g / ge",
+   "competences": [
+    "L-GGE"
+   ]
+  },
+  {
+   "id": "L.GGU",
+   "parent": "L.POS",
+   "nom": "g / gu",
+   "competences": [
+    "L-GGU"
+   ]
+  },
+  {
+   "id": "L.SSS",
+   "parent": "L.POS",
+   "nom": "s / ss entre deux voyelles",
+   "competences": [
+    "L-SSS"
+   ]
+  },
+  {
+   "id": "L.MBP",
+   "parent": "L.POS",
+   "nom": "m devant m, b, p",
+   "competences": [
+    "L-MBP"
+   ]
+  },
+  {
+   "id": "L.MOTS",
+   "parent": "L",
+   "nom": "Mots à connaître"
+  },
+  {
+   "id": "L.USU",
+   "parent": "L.MOTS",
+   "nom": "Mots-outils fréquents",
+   "competences": [
+    "L-USU"
+   ]
+  },
+  {
+   "id": "L.MUET",
+   "parent": "L.MOTS",
+   "nom": "Lettre muette finale",
+   "competences": [
+    "L-MUET"
+   ]
+  },
+  {
+   "id": "L.EIL",
+   "parent": "L.MOTS",
+   "nom": "-eil / -eille, -ail / -aille",
+   "competences": [
+    "L-EIL"
+   ]
+  },
+  {
+   "id": "L.DERIV",
+   "parent": "L.MOTS",
+   "nom": "Familles de mots, préfixes, suffixes",
+   "competences": [
+    "L-DERIV"
+   ]
+  },
+  {
+   "id": "S",
+   "parent": null,
+   "nom": "Écrire ce qu’on entend"
+  },
+  {
+   "id": "S.PHONO",
+   "parent": "S",
+   "nom": "Mots entendus",
+   "competences": [
+    "PHONO"
+   ]
+  }
+ ]
+}

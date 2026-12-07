@@ -158,3 +158,16 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .fmt { display:flex; gap:16px; flex-wrap:wrap; font-size:13px; color:var(--g4); margin:12px 0 0; } .fmt b { color:var(--fg); font-weight:500; }
 .liste { list-style:none; padding:0; margin:0; } .liste li { display:grid; grid-template-columns:1fr auto auto; gap:10px; padding:10px 0; border-top:1px solid var(--g2); font-size:15px; } .liste li:first-child { border-top:0; } .liste b { font-weight:600; }
 .vide { font-size:13px; color:var(--g4); margin:8px 0; }
+
+/* bilan : exploration par niveaux */
+.fil { font-size:13px; color:var(--g4); margin:4px 0 12px; display:flex; flex-wrap:wrap; } .fil button { font:inherit; color:var(--fg); background:none; border:0; padding:0 2px; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+.score small { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--g4); }
+.nds { display:flex; flex-direction:column; gap:8px; }
+.nd { display:grid; grid-template-columns:1fr auto; gap:6px 12px; align-items:center; text-align:left; font:inherit; font-family:var(--sans); color:var(--fg); background:var(--bg); border:1px solid var(--g2); border-radius:8px; padding:14px; cursor:pointer; }
+.nd:hover { border-color:var(--fg); } .nd-t b { display:block; font-weight:600; font-size:16px; } .nd-t em { font-style:normal; font-size:12px; color:var(--g4); } .nd-p { font-size:22px; font-weight:600; } .nd-b { grid-column:1 / -1; } .nd .tag { grid-column:1 / -1; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--g4); }
+.nd.lacune { border-color:var(--fg); box-shadow:inset 3px 0 0 var(--fg); } .nd.lacune .tag, .nd.fort .tag { color:var(--fg); font-weight:600; }
+.liste li button { font:inherit; color:var(--fg); background:none; border:0; text-align:left; padding:0; cursor:pointer; display:flex; flex-direction:column; } .liste li button em { margin:2px 0 0; } .liste li.gris { color:var(--g4); }
+.ligne.fixe { cursor:default; grid-template-columns:34px 1fr auto; }
+.analyse { border:1px solid var(--g2); border-radius:8px; padding:12px 14px; margin:16px 0 0; } .analyse small { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--g4); } .analyse p { margin:8px 0 0; font-size:15px; line-height:1.5; } .analyse .alerte { font-weight:600; }
+
+.score .fmt b { font-size:inherit; line-height:inherit; letter-spacing:0; font-weight:500; }

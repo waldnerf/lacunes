@@ -42,6 +42,22 @@ IRR = {
     },
 }
 
+# Verbes en -er à radical instable : présent seulement (périmètre 4e primaire). Formes écrites à la main.
+_INST = {
+    "appeler": ["appelle", "appelles", "appelle", "appelons", "appelez", "appellent"],
+    "jeter": ["jette", "jettes", "jette", "jetons", "jetez", "jettent"],
+    "acheter": ["achète", "achètes", "achète", "achetons", "achetez", "achètent"],
+    "lever": ["lève", "lèves", "lève", "levons", "levez", "lèvent"],
+    "préférer": ["préfère", "préfères", "préfère", "préférons", "préférez", "préfèrent"],
+    "répéter": ["répète", "répètes", "répète", "répétons", "répétez", "répètent"],
+    "nettoyer": ["nettoie", "nettoies", "nettoie", "nettoyons", "nettoyez", "nettoient"],
+    "envoyer": ["envoie", "envoies", "envoie", "envoyons", "envoyez", "envoient"],
+    "employer": ["emploie", "emploies", "emploie", "employons", "employez", "emploient"],
+    "protéger": ["protège", "protèges", "protège", "protégeons", "protégez", "protègent"],
+}
+for _v, _f in _INST.items():
+    IRR[_v] = {"present": _f, "pp": _v[:-2] + "é", "aux": "avoir"}
+
 VERBES_ETRE = {"aller", "arriver", "entrer", "rester", "tomber", "monter", "passer_", "partir", "venir"}
 
 

@@ -1,0 +1,12 @@
+{
+  "semaine": "Q00",
+  "genere_le": "2026-12-14",
+  "resume": "Bon départ en conjugaison du présent : les verbes en -er réguliers sont acquis. Les verbes dont le radical change (appeler, acheter) et les homophones et / est sont à retravailler en priorité.",
+  "noeuds": {
+    "V.PRES.INST": { "commentaire": "Il oublie la double consonne (appelle) ou l'accent (achète) : la règle du radical qui change n'est pas encore automatique.", "profil": "FORMES", "action": "Cartes de formes, 5 minutes par jour, avec je / tu / il / ils." },
+    "H.ET": { "commentaire": "Confond et / est dans les phrases où le sujet est un nom.", "profil": "REGLE", "action": "Substitution par « était »." }
+  },
+  "erreurs": [ { "code": "E-HOM", "libelle": "homophone confondu", "part": 0.35 }, { "code": "E-RAD", "libelle": "radical verbal", "part": 0.25 } ],
+  "plan": { "focus": ["V.PRES.INST", "H.ET"], "maintien": ["V.PRES.ER"], "notes": "présent uniquement, tant que l'imparfait n'est pas vu en classe" },
+  "alertes": []
+}

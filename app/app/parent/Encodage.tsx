@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import Accueil from "../Accueil";
 import Bilan from "./Bilan";
+import { Phrase } from "./Phrase";
 
 const TYPE: Record<string, string> = { PHONO: "mots dictés", "P-DICT": "dictée", "R-QCM": "choix", "R-ID": "trouver le verbe", "C-TROU": "à compléter", "C-TAB": "conjugaison", "P-REEC": "transformer" };
 
@@ -23,36 +24,19 @@ function segments(texte: string, items: any[]) {
 
 
 
-// Phrase complète avec la bonne réponse en évidence
-const esc = (x: string) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-function gras(t: string, k: string) {
-  return t.split(/(\*\*[^*]+\*\*)/g).map((x, i) => x.startsWith("**") ? <b key={k + i}>{x.slice(2, -2)}</b> : <span key={k + i}>{x}</span>);
-}
-function Phrase({ it }: { it: any }) {
-  const rep: string = it.type === "PHONO" ? it.cible : it.reponses?.[0] ?? it.cible ?? "";
-  if (it.type === "PHONO") return <mark>{rep}</mark>;
-  if (it.type === "C-TAB") return <><span>{it.personne === "je" && /^[aeéèêiouh]/i.test(rep) ? "j’" : it.personne} </span><mark>{rep}</mark> {it.verbe ? <small>{it.verbe}, {it.temps?.replace("_", " ")}</small> : null}</>;
-  const t: string = it.enonce ?? "";
-  const m = /\{\}|___/.exec(t);
-  if (m) return <>{gras(t.slice(0, m.index), "a")}<mark>{rep}</mark>{gras(t.slice(m.index + m[0].length), "b")}</>;
-  const c = t.replace(/\*\*/g, "");
-  const w = new RegExp("(?<![\\p{L}])" + esc(rep) + "(?![\\p{L}])", "u").exec(c);
-  if (w) return <>{c.slice(0, w.index)}<mark>{rep}</mark>{c.slice(w.index + rep.length)}</>;
-  return <>{gras(t, "c")} <span className="fl">→</span> <mark>{rep}</mark></>;
-}
-
 export default function Encodage({ init, enfant = false }: { init: { jour: number; bloc: string } | null; enfant?: boolean }) {
   const [data, setData] = useState<any>(null);
   const [res, setRes] = useState<any>({ items: {}, jours: {}, blocs: {} });
   const [enf, setEnf] = useState<any>({});
   const [comps, setComps] = useState<any>(null);
+  const [ext, setExt] = useState<any>({});
   const [onglet, setOnglet] = useState<"corriger" | "bilan">("corriger");
   const [cur, setCur] = useState<number | null>(init?.jour ?? null); // null = vue d'ensemble
   const [focus, setFocus] = useState<string | null>(init?.bloc ?? null); // une seule activité à corriger (lien depuis l'enfant)
   const [msg, setMsg] = useState<{ ok: boolean; t: string } | null>(null);
 
   const [erreur, setErreur] = useState<string | null>(null);
-  useEffect(() => { fetch(enfant ? `/api/enfant/correction?jour=${init?.jour}&bloc=${init?.bloc}` : "/api/parent/jour").then(async r => { const d = await r.json(); if (!r.ok) { setErreur(d.erreur ?? "erreur"); return; } setData(d.semaine); setRes(d.res); setEnf(d.enf ?? {}); setComps(d.comps ?? null); }); }, []);
+  useEffect(() => { fetch(enfant ? `/api/enfant/correction?jour=${init?.jour}&bloc=${init?.bloc}` : "/api/parent/jour").then(async r => { const d = await r.json(); if (!r.ok) { setErreur(d.erreur ?? "erreur"); return; } setData(d.semaine); setRes(d.res); setEnf(d.enf ?? {}); setComps(d.comps ?? null); setExt({ taxo: d.taxo, perimetre: d.perimetre, noeuds: d.noeuds ?? {}, analyse: d.analyse ?? null }); }); }, []);
   if (erreur) return <main className="wrap"><p className="sub" style={{ marginTop: 40 }}>{enfant ? "Termine d’abord cette activité pour pouvoir la corriger." : "Accès refusé."}</p><a className="btn ghost" style={{ display: "flex", alignItems: "center", justifyContent: "center" }} href={enfant ? `/enfant/jour/${init?.jour}` : "/parent"}>Retour</a></main>;
   if (!data) return <main className="wrap"><p className="sub" style={{ marginTop: 40 }}>Chargement…</p></main>;
 
@@ -105,7 +89,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
         <main className="wrap">
           <div className="top"><h1>Semaine<small>{data.titre}</small></h1><Accueil /></div>
           {!enfant && comps && <div className="onglets"><button className={onglet === "corriger" ? "on" : ""} onClick={() => setOnglet("corriger")}>Corriger</button><button className={onglet === "bilan" ? "on" : ""} onClick={() => setOnglet("bilan")}>Bilan</button></div>}
-          {onglet === "bilan" && comps ? <Bilan data={data} res={res} comps={comps} /> : <>
+          {onglet === "bilan" && comps ? <Bilan data={data} res={res} comps={comps} taxo={ext.taxo} perimetre={ext.perimetre} noeuds={ext.noeuds} analyse={ext.analyse} /> : <>
           <p className="sub">Touchez un jour pour corriger.</p>
           {msg && <div className={"msg " + (msg.ok ? "ok" : "ko")} role="status">{msg.t}</div>}
           <div className="jours-liste">
@@ -122,6 +106,10 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
               );
             })}
           </div>
+          <details className="imp"><summary>Importer l’analyse de la semaine (Claude)</summary>
+            <p>Fichier analyse.json produit par le skill grade-learning-progress.</p>
+            <input type="file" accept="application/json" onChange={async e => { const f = e.target.files?.[0]; if (!f) return; try { const r = await fetch("/api/parent/analyse", { method: "POST", headers: { "content-type": "application/json" }, body: await f.text() }); const j = await r.json(); setMsg(j.ok ? { ok: true, t: "Analyse importée : elle s’affiche dans l’onglet Bilan. Rechargez la page." } : { ok: false, t: "Import refusé : " + (j.erreurs ?? [j.erreur]).join(" ; ") }); } catch { setMsg({ ok: false, t: "Fichier illisible." }); } }} />
+          </details>
           <details className="imp"><summary>Importer la semaine suivante</summary>
             <p>Fichier produit par Claude (items.json).</p>
             <input type="file" accept="application/json" onChange={e => importer(e.target.files?.[0])} />

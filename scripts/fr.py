@@ -646,6 +646,18 @@ def corps_cartes(cartes):
             f'<section class="page"><h2 style="margin:0 0 3mm">Cartes Leitner — verso</h2><div class="grille">{verso}</div></section>')
 
 
+def css_polices():
+    """@font-face en base64 (Instrument Serif, Space Grotesk) : pages HTML autonomes, hors ligne."""
+    import base64
+    def police(nom, famille, style, poids):
+        b = base64.b64encode(open(os.path.join(ICI, "modeles", "fonts", nom), "rb").read()).decode()
+        return (f'@font-face {{ font-family:"{famille}"; font-style:{style}; font-weight:{poids}; font-display:swap; '
+                f'src:url(data:font/woff2;base64,{b}) format("woff2"); }}\n')
+    return (police("instrument-serif-latin-400-normal.woff2", "Instrument Serif", "normal", "400")
+            + police("instrument-serif-latin-400-italic.woff2", "Instrument Serif", "italic", "400")
+            + police("space-grotesk-latin-wght-normal.woff2", "Space Grotesk", "normal", "300 700"))
+
+
 def saisie_html(doc, comps):
     modele = open(os.path.join(ICI, "modeles", "saisie.html"), encoding="utf-8").read()
     act = sorted(actives(comps))
@@ -656,7 +668,7 @@ def saisie_html(doc, comps):
         "poids_format": POIDS_FORMAT,
         "jours_bilan": [j["jour"] for j in doc["jours"]] if doc["type"] == "diagnostic" else [14],
     }
-    return modele.replace("/*__DONNEES__*/null", json.dumps(donnees, ensure_ascii=False))
+    return modele.replace("/*__FONTS__*/", css_polices()).replace("/*__DONNEES__*/null", json.dumps(donnees, ensure_ascii=False))
 
 
 # ----------------------------------------------------------------------------- ANALYSE
@@ -1073,14 +1085,7 @@ def suivi_html():
         "leitner": len(lt.get("entrees", [])),
     }
     modele = open(os.path.join(ICI, "modeles", "suivi.html"), encoding="utf-8").read()
-    import base64
-    def police(nom, famille, style, poids):
-        b = base64.b64encode(open(os.path.join(ICI, "modeles", "fonts", nom), "rb").read()).decode()
-        return (f'@font-face {{ font-family:"{famille}"; font-style:{style}; font-weight:{poids}; font-display:swap; '
-                f'src:url(data:font/woff2;base64,{b}) format("woff2"); }}\n')
-    css = (police("instrument-serif-latin-400-normal.woff2", "Instrument Serif", "normal", "400")
-           + police("instrument-serif-latin-400-italic.woff2", "Instrument Serif", "italic", "400")
-           + police("space-grotesk-latin-wght-normal.woff2", "Space Grotesk", "normal", "300 700"))
+    css = css_polices()
     out = os.path.join(RACINE, "suivi.html")
     with open(out, "w", encoding="utf-8") as f:
         f.write(modele.replace("/*__FONTS__*/", css).replace("/*__DONNEES__*/null", json.dumps(donnees, ensure_ascii=False)))

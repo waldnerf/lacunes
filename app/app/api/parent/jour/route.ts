@@ -3,7 +3,7 @@ import { estParent } from "@/lib/auth";
 import { getSemaine, idSemaine } from "@/lib/content";
 import { get } from "@/lib/store";
 import { ordreOptions, LETTRES } from "@/lib/enfant";
-import { readFileSync } from "fs";
+import { readFileSync, existsSync } from "fs";
 import { join } from "path";
 
 export const dynamic = "force-dynamic";
@@ -21,6 +21,10 @@ export async function GET() {
       items: b.items.map((it: any) => it.type === "R-QCM" ? { ...it, lettre: LETTRES[ordreOptions(it).indexOf(it.reponses[0])] } : it),
     })),
   }));
-  const comps = JSON.parse(readFileSync(join(process.cwd(), "data", "competences.json"), "utf8"));
-  return NextResponse.json({ comps, semaine: { id: idSemaine(sem), titre: sem.titre, type: sem.type, date_debut: sem.date_debut, jours }, res, enf });
+  const lire = (f: string) => JSON.parse(readFileSync(join(process.cwd(), "data", f), "utf8"));
+  const comps = lire("competences.json"), taxo = lire("taxonomie.json").noeuds, perimetre = lire("perimetre.json");
+  const fn = join("semaines", idSemaine(sem) + ".noeuds.json");
+  const noeuds = existsSync(join(process.cwd(), "data", fn)) ? lire(fn) : {};
+  const analyse = (await get("analyse:" + idSemaine(sem))) ?? null;
+  return NextResponse.json({ comps, taxo, perimetre, noeuds, analyse, semaine: { id: idSemaine(sem), titre: sem.titre, type: sem.type, date_debut: sem.date_debut, jours }, res, enf });
 }

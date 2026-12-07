@@ -388,7 +388,8 @@ for j in DOC["jours"]:
             if it["type"] == "P-REEC":
                 it["reponses"] = [it["cible"]]
 
-os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
-with open(SORTIE, "w", encoding="utf-8") as f:
-    json.dump(DOC, f, ensure_ascii=False, indent=1)
-print("items :", sum(len(b["items"]) for j in DOC["jours"] for b in j["blocs"]))
+if __name__ == "__main__":
+    os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
+    with open(SORTIE, "w", encoding="utf-8") as f:
+        json.dump(DOC, f, ensure_ascii=False, indent=1)
+    print("items :", sum(len(b["items"]) for j in DOC["jours"] for b in j["blocs"]))

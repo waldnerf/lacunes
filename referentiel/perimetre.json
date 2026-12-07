@@ -3,7 +3,12 @@
     "T1"
   ],
   "forcees_actives": [],
-  "verrouillees": [],
-  "maj_le": "2026-11-29",
-  "note": "T1 = matière avant Noël (répartition par défaut, à confirmer avec le cahier de leçons)."
+  "verrouillees": [
+    "V-IMP",
+    "V-PC",
+    "V-FPR",
+    "V-TPS"
+  ],
+  "maj_le": "2026-12-06",
+  "note": "T1 = matière avant Noël. Conjugaison : seulement le présent (tous les radicaux : stables, -cer/-ger, instables, être/avoir/aller). Imparfait, passé composé, futur proche et reconnaissance du temps verrouillés le 2026-12-06."
 }
