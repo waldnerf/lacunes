@@ -1,0 +1,190 @@
+{
+ "familles": {
+  "L": "Orthographe des mots",
+  "H": "Homophones",
+  "G": "Accords",
+  "V": "Conjugaison"
+ },
+ "competences": {
+  "L-CC": {
+   "famille": "L",
+   "libelle": "c / ç",
+   "periode": "T1"
+  },
+  "L-GGE": {
+   "famille": "L",
+   "libelle": "g / ge",
+   "periode": "T1"
+  },
+  "L-GGU": {
+   "famille": "L",
+   "libelle": "g / gu",
+   "periode": "T1"
+  },
+  "L-SSS": {
+   "famille": "L",
+   "libelle": "s / ss entre deux voyelles",
+   "periode": "T1"
+  },
+  "L-MBP": {
+   "famille": "L",
+   "libelle": "m devant m, b, p",
+   "periode": "T1"
+  },
+  "L-EIL": {
+   "famille": "L",
+   "libelle": "-eil/-eille, -ail/-aille",
+   "periode": "T2"
+  },
+  "L-MUET": {
+   "famille": "L",
+   "libelle": "lettre muette finale",
+   "periode": "T1"
+  },
+  "L-DERIV": {
+   "famille": "L",
+   "libelle": "familles de mots, préfixes, suffixes",
+   "periode": "T2"
+  },
+  "L-USU": {
+   "famille": "L",
+   "libelle": "mots-outils invariables",
+   "periode": "T1"
+  },
+  "H-A": {
+   "famille": "H",
+   "libelle": "a / à",
+   "periode": "T1"
+  },
+  "H-ET": {
+   "famille": "H",
+   "libelle": "et / est",
+   "periode": "T1"
+  },
+  "H-SON": {
+   "famille": "H",
+   "libelle": "son / sont",
+   "periode": "T1"
+  },
+  "H-ON": {
+   "famille": "H",
+   "libelle": "on / ont",
+   "periode": "T1"
+  },
+  "H-OU": {
+   "famille": "H",
+   "libelle": "ou / où",
+   "periode": "T1"
+  },
+  "H-CES": {
+   "famille": "H",
+   "libelle": "ces / ses",
+   "periode": "T2"
+  },
+  "H-CE": {
+   "famille": "H",
+   "libelle": "ce / se",
+   "periode": "T2"
+  },
+  "H-ER": {
+   "famille": "H",
+   "libelle": "-é / -er en finale verbale",
+   "periode": "T1"
+  },
+  "G-NB": {
+   "famille": "G",
+   "libelle": "pluriel en -s dans le groupe nominal",
+   "periode": "T1"
+  },
+  "G-GR": {
+   "famille": "G",
+   "libelle": "féminin en -e de l'adjectif",
+   "periode": "T1"
+  },
+  "G-PLX": {
+   "famille": "G",
+   "libelle": "pluriels particuliers (-eau, -eu, -al)",
+   "periode": "T2"
+  },
+  "G-FEMX": {
+   "famille": "G",
+   "libelle": "féminins particuliers",
+   "periode": "T2"
+  },
+  "G-SV": {
+   "famille": "G",
+   "libelle": "accord sujet-verbe (sujet juste avant)",
+   "periode": "T1"
+  },
+  "G-SV2": {
+   "famille": "G",
+   "libelle": "accord sujet-verbe (sujet éloigné ou inversé)",
+   "periode": "T1"
+  },
+  "G-PP": {
+   "famille": "G",
+   "libelle": "accord du participe passé avec être",
+   "periode": "P5"
+  },
+  "V-ID": {
+   "famille": "V",
+   "libelle": "identifier le verbe et son infinitif",
+   "periode": "T1"
+  },
+  "V-TPS": {
+   "famille": "V",
+   "libelle": "reconnaitre le temps d'un verbe",
+   "periode": "T1"
+  },
+  "V-PR1": {
+   "famille": "V",
+   "libelle": "présent des verbes en -er",
+   "periode": "T1"
+  },
+  "V-PR2": {
+   "famille": "V",
+   "libelle": "présent des verbes en -ir (finir)",
+   "periode": "T2"
+  },
+  "V-PRA": {
+   "famille": "V",
+   "libelle": "présent de être, avoir, aller",
+   "periode": "T1"
+  },
+  "V-IMP": {
+   "famille": "V",
+   "libelle": "imparfait",
+   "periode": "T1"
+  },
+  "V-FUT": {
+   "famille": "V",
+   "libelle": "futur simple",
+   "periode": "T2"
+  },
+  "V-FPR": {
+   "famille": "V",
+   "libelle": "futur proche",
+   "periode": "T1"
+  },
+  "V-PC": {
+   "famille": "V",
+   "libelle": "passé composé",
+   "periode": "T1"
+  },
+  "V-CND": {
+   "famille": "V",
+   "libelle": "conditionnel présent",
+   "periode": "T2"
+  },
+  "V-IMPV": {
+   "famille": "V",
+   "libelle": "impératif présent",
+   "periode": "T2"
+  },
+  "V-IRR": {
+   "famille": "V",
+   "libelle": "verbes irréguliers fréquents",
+   "periode": "P5"
+  }
+ }
+}

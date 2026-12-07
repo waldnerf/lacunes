@@ -20,6 +20,7 @@ function etapes(b: any) {
     { ...base, kind: "dictee", phase: "tout2", n: b.nbPhrases + 2, total: b.nbPhrases + 2, titreEcran: "Relis-toi : écoute le texte en entier", aide: "Corrige ta feuille si besoin." },
   ];
   if (b.mode === "phrases") return b.phrases.map((p: any, i: number) => ({ ...base, kind: "phrase", n: i + 1, total: b.phrases.length, consigneItem: p.consigne, enonce: p.enonce }));
+  if (b.mode === "tab6") return b.lignes.map((l: any, i: number) => ({ ...base, kind: "tab6", n: i + 1, total: b.lignes.length, ...l }));
   if (b.mode === "tab") return b.lignes.map((l: any, i: number) => ({ ...base, kind: "tab", n: i + 1, total: b.lignes.length, ...l }));
   return b.lignes.map((l: any, i: number) => ({ ...base, kind: b.mode, n: i + 1, total: b.lignes.length, ...l }));
 }
@@ -146,6 +147,8 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
         {s.kind === "ecoute" && <div className="carte"><p className="phrase">{s.resume}</p>{s.nb && <div className="boxes">{Array.from({ length: s.nb }, (_, k) => <span key={k}>{k + 1}</span>)}</div>}</div>}
         {s.kind === "phrase" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><i className="cs">{s.consigneItem}</i><br />{s.enonce}</p></div>}
         {s.kind === "tab" && <div className="carte"><span className="num">{s.n}</span><p className="phrase verbe"><b>{s.verbe}</b></p><p className="temps"><span>{TEMPS[s.temps]}</span></p><p className="phrase">{s.personne} <span className="trou" /></p></div>}
+        {s.kind === "tab6" && <div className="carte"><span className="num">{s.n}</span><p className="phrase verbe"><b>{s.verbe}</b></p><p className="temps"><span>{TEMPS[s.temps]}</span></p>
+          <div className="serie6">{s.personnes.map((p: string, k: number) => <p key={k} className="phrase">{p} <span className="trou" /></p>)}</div></div>}
         {s.kind === "trou" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p>{s.aide && <p className="aide2">{s.aide}</p>}</div>}
         {s.kind === "texte" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p></div>}
         {s.kind === "qcm" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p>

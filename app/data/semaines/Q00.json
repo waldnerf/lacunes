@@ -1819,78 +1819,323 @@
     },
     {
      "type": "C-TAB",
-     "titre": "Conjugaison : écris la forme",
-     "consigne": "Conjugue le verbe au temps demandé.",
+     "titre": "Conjugaison : écris tout le verbe",
+     "consigne": "Conjugue le verbe au présent, de « je » à « ils ».",
      "items": [
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "gagner",
+       "verbe": "être",
        "temps": "present",
-       "personne": "ils",
+       "personne": "je",
        "reponses": [
-        "gagnent"
+        "suis"
        ],
-       "theme": "mix",
-       "id": "Q00-J3-B2-01",
-       "difficulte": 2
+       "theme": "sport",
+       "groupe": "être",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-01"
       },
       {
        "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "avoir",
+       "verbe": "être",
+       "temps": "present",
+       "personne": "tu",
+       "reponses": [
+        "es"
+       ],
+       "theme": "sport",
+       "groupe": "être",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-02"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "être",
+       "temps": "present",
+       "personne": "il",
+       "reponses": [
+        "est"
+       ],
+       "theme": "sport",
+       "groupe": "être",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-03"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "être",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "avons"
+        "sommes"
        ],
-       "theme": "mix",
-       "id": "Q00-J3-B2-02",
-       "difficulte": 2
+       "theme": "sport",
+       "groupe": "être",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-04"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "trouver",
+       "verbe": "être",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "trouvez"
+        "êtes"
        ],
-       "theme": "mix",
-       "id": "Q00-J3-B2-03",
-       "difficulte": 2
+       "theme": "sport",
+       "groupe": "être",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-05"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "être",
+       "temps": "present",
+       "personne": "ils",
+       "reponses": [
+        "sont"
+       ],
+       "theme": "sport",
+       "groupe": "être",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-06"
       },
       {
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "placer",
+       "verbe": "jouer",
        "temps": "present",
-       "personne": "nous",
+       "personne": "je",
        "reponses": [
-        "plaçons"
+        "joue"
        ],
-       "theme": "mix",
-       "id": "Q00-J3-B2-04",
-       "difficulte": 2
+       "theme": "sport",
+       "groupe": "jouer",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-07"
       },
       {
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "voyager",
+       "verbe": "jouer",
+       "temps": "present",
+       "personne": "tu",
+       "reponses": [
+        "joues"
+       ],
+       "theme": "sport",
+       "groupe": "jouer",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-08"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "jouer",
+       "temps": "present",
+       "personne": "il",
+       "reponses": [
+        "joue"
+       ],
+       "theme": "sport",
+       "groupe": "jouer",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-09"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "jouer",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "voyageons"
+        "jouons"
        ],
-       "theme": "mix",
-       "id": "Q00-J3-B2-05",
-       "difficulte": 2
+       "theme": "sport",
+       "groupe": "jouer",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-10"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "jouer",
+       "temps": "present",
+       "personne": "vous",
+       "reponses": [
+        "jouez"
+       ],
+       "theme": "sport",
+       "groupe": "jouer",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-11"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "jouer",
+       "temps": "present",
+       "personne": "ils",
+       "reponses": [
+        "jouent"
+       ],
+       "theme": "sport",
+       "groupe": "jouer",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-12"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "manger",
+       "temps": "present",
+       "personne": "je",
+       "reponses": [
+        "mange"
+       ],
+       "theme": "sport",
+       "groupe": "manger",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-13"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "manger",
+       "temps": "present",
+       "personne": "tu",
+       "reponses": [
+        "manges"
+       ],
+       "theme": "sport",
+       "groupe": "manger",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-14"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "manger",
+       "temps": "present",
+       "personne": "il",
+       "reponses": [
+        "mange"
+       ],
+       "theme": "sport",
+       "groupe": "manger",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-15"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "manger",
+       "temps": "present",
+       "personne": "nous",
+       "reponses": [
+        "mangeons"
+       ],
+       "theme": "sport",
+       "groupe": "manger",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-16"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "manger",
+       "temps": "present",
+       "personne": "vous",
+       "reponses": [
+        "mangez"
+       ],
+       "theme": "sport",
+       "groupe": "manger",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-17"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "manger",
+       "temps": "present",
+       "personne": "ils",
+       "reponses": [
+        "mangent"
+       ],
+       "theme": "sport",
+       "groupe": "manger",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-18"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "je",
+       "reponses": [
+        "achète"
+       ],
+       "theme": "sport",
+       "groupe": "acheter",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-19"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "tu",
+       "reponses": [
+        "achètes"
+       ],
+       "theme": "sport",
+       "groupe": "acheter",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-20"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "il",
+       "reponses": [
+        "achète"
+       ],
+       "theme": "sport",
+       "groupe": "acheter",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-21"
       },
       {
        "competence": "V-PR1",
@@ -1902,23 +2147,40 @@
        "reponses": [
         "achetons"
        ],
-       "theme": "mix",
-       "id": "Q00-J3-B2-06",
-       "difficulte": 2
+       "theme": "sport",
+       "groupe": "acheter",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-22"
       },
       {
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "répéter",
+       "verbe": "acheter",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "répétez"
+        "achetez"
        ],
-       "theme": "mix",
-       "id": "Q00-J3-B2-07",
-       "difficulte": 2
+       "theme": "sport",
+       "groupe": "acheter",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-23"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "ils",
+       "reponses": [
+        "achètent"
+       ],
+       "theme": "sport",
+       "groupe": "acheter",
+       "difficulte": 2,
+       "id": "Q00-J3-B2-24"
       }
      ],
      "id": "B2"

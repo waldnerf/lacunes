@@ -3,6 +3,8 @@ import { estParent } from "@/lib/auth";
 import { getSemaine, idSemaine } from "@/lib/content";
 import { get } from "@/lib/store";
 import { ordreOptions, LETTRES } from "@/lib/enfant";
+import { readFileSync } from "fs";
+import { join } from "path";
 
 export const dynamic = "force-dynamic";
 // Vue PARENT (protégée) : contenu complet avec réponses + résultats saisis
@@ -19,5 +21,6 @@ export async function GET() {
       items: b.items.map((it: any) => it.type === "R-QCM" ? { ...it, lettre: LETTRES[ordreOptions(it).indexOf(it.reponses[0])] } : it),
     })),
   }));
-  return NextResponse.json({ semaine: { id: idSemaine(sem), titre: sem.titre, type: sem.type, date_debut: sem.date_debut, jours }, res, enf });
+  const comps = JSON.parse(readFileSync(join(process.cwd(), "data", "competences.json"), "utf8"));
+  return NextResponse.json({ comps, semaine: { id: idSemaine(sem), titre: sem.titre, type: sem.type, date_debut: sem.date_debut, jours }, res, enf });
 }

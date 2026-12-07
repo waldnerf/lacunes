@@ -29,6 +29,15 @@ export function vueEnfant(sem: any, n: number) {
       case "P-REEC":
         return { ...base, mode: "phrases", phrases: b.phrases.map((p: any) => ({ id: p.id, consigne: p.consigne, enonce: p.enonce })) };
       case "C-TAB":
+        if (b.items.some((it: any) => it.groupe)) { // série complète d'un verbe, de je à ils : un écran par verbe
+          const g: any[] = [];
+          b.items.forEach((it: any) => {
+            let x = g.find(y => y.verbe === it.verbe && y.temps === it.temps);
+            if (!x) { x = { id: it.id, verbe: it.verbe, temps: it.temps, personnes: [] }; g.push(x); }
+            x.personnes.push(it.personne === "je" && /^[aeéèêiouh]/i.test(it.reponses[0]) ? "j’" : it.personne);
+          });
+          return { ...base, mode: "tab6", lignes: g };
+        }
         return { ...base, mode: "tab", lignes: b.items.map((it: any) => ({ id: it.id, verbe: it.verbe, temps: it.temps, personne: it.personne === "je" && /^[aeéèêiouh]/i.test(it.reponses[0]) ? "j’" : it.personne })) };
       case "C-TROU":
         return { ...base, mode: "trou", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce, aide: it.aide ?? null })) };
