@@ -9,7 +9,7 @@ export async function POST(req: Request) {
   const body = await req.json();
   const sem = await getSemaine();
   const k = "res:" + idSemaine(sem);
-  const res: any = (await get(k)) ?? { items: {}, jours: {} };
+  const res: any = (await get(k)) ?? { items: {}, jours: {}, blocs: {} };
   if (body.id) { // marquer / démarquer une erreur
     const r = (res.items[body.id] ||= {});
     if (body.etat === undefined || body.etat === null) delete r.etat; else r.etat = body.etat;
@@ -19,6 +19,16 @@ export async function POST(req: Request) {
     const j = sem.jours.find((x: any) => x.jour === body.terminer);
     j?.blocs.forEach((b: any) => b.items.forEach((it: any) => { const r = (res.items[it.id] ||= {}); if (r.etat !== "faux") r.etat = "juste"; }));
     res.jours[body.terminer] = { ...(res.jours[body.terminer] ?? {}), faite: true };
+  }
+  if (body.valider) { // validation d'une activité : ce qui n'est pas une erreur est juste
+    const { jour, bloc } = body.valider;
+    const j = sem.jours.find((x: any) => x.jour === jour);
+    const b = j?.blocs.find((x: any) => x.id === bloc);
+    if (j && b) {
+      b.items.forEach((it: any) => { const r = (res.items[it.id] ||= {}); if (r.etat !== "faux") r.etat = "juste"; });
+      (res.blocs ||= {})[jour + ":" + bloc] = true;
+      if (j.blocs.every((x: any) => res.blocs[jour + ":" + x.id])) res.jours[jour] = { ...(res.jours[jour] ?? {}), faite: true };
+    }
   }
   await set(k, res);
   return NextResponse.json({ ok: true });

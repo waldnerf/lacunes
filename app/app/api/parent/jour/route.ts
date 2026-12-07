@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export async function GET() {
   if (!(await estParent())) return NextResponse.json({ erreur: "code requis" }, { status: 401 });
   const sem = await getSemaine();
-  const res = (await get("res:" + idSemaine(sem))) ?? { items: {}, jours: {} };
+  const res = (await get("res:" + idSemaine(sem))) ?? { items: {}, jours: {}, blocs: {} };
   const brut: any = (await get("enf:" + idSemaine(sem))) ?? {};
   const enf: any = {}; Object.entries(brut).forEach(([n, v]: any) => { if (typeof v === "string" || v?.fin) enf[n] = true; });
   const jours = sem.jours.map((j: any) => ({

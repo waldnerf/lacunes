@@ -27,36 +27,50 @@ function reponse(it: any): string {
   return it.reponses.join(" / ");
 }
 
-export default function Encodage() {
+export default function Encodage({ init, enfant = false }: { init: { jour: number; bloc: string } | null; enfant?: boolean }) {
   const [data, setData] = useState<any>(null);
-  const [res, setRes] = useState<any>({ items: {}, jours: {} });
+  const [res, setRes] = useState<any>({ items: {}, jours: {}, blocs: {} });
   const [enf, setEnf] = useState<any>({});
-  const [cur, setCur] = useState<number | null>(null); // null = vue d'ensemble
+  const [cur, setCur] = useState<number | null>(init?.jour ?? null); // null = vue d'ensemble
+  const [focus, setFocus] = useState<string | null>(init?.bloc ?? null); // une seule activité à corriger (lien depuis l'enfant)
   const [msg, setMsg] = useState<{ ok: boolean; t: string } | null>(null);
 
-  useEffect(() => { fetch("/api/parent/jour").then(r => r.json()).then(d => { setData(d.semaine); setRes(d.res); setEnf(d.enf ?? {}); }); }, []);
+  const [erreur, setErreur] = useState<string | null>(null);
+  useEffect(() => { fetch(enfant ? `/api/enfant/correction?jour=${init?.jour}&bloc=${init?.bloc}` : "/api/parent/jour").then(async r => { const d = await r.json(); if (!r.ok) { setErreur(d.erreur ?? "erreur"); return; } setData(d.semaine); setRes(d.res); setEnf(d.enf ?? {}); }); }, []);
+  if (erreur) return <main className="wrap"><p className="sub" style={{ marginTop: 40 }}>{enfant ? "Termine d’abord cette activité pour pouvoir la corriger." : "Accès refusé."}</p><a className="btn ghost" style={{ display: "flex", alignItems: "center", justifyContent: "center" }} href={enfant ? `/enfant/jour/${init?.jour}` : "/parent"}>Retour</a></main>;
   if (!data) return <main className="wrap"><p className="sub" style={{ marginTop: 40 }}>Chargement…</p></main>;
 
   const faite = (n: number) => !!res.jours[n]?.faite;
+  const valide = (n: number, b: string) => !!res.blocs?.[n + ":" + b] || faite(n);
   const ids = (j: any) => j.blocs.flatMap((b: any) => b.items.map((it: any) => it.id));
   const nbErr = (j: any) => ids(j).filter((id: string) => res.items[id]?.etat === "faux").length;
   const nbTot = (j: any) => ids(j).length;
   const tous = data.jours.every((j: any) => faite(j.jour));
-  const post = (b: any) => fetch("/api/parent/resultat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(b) });
+  const post = (b: any) => fetch(enfant ? "/api/enfant/correction" : "/api/parent/resultat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(enfant ? { ...b, jour: init?.jour, bloc: init?.bloc } : b) });
 
-  function basculer(id: string, n: number) {
+  function basculer(id: string, n: number, bid: string) {
     const r = res.items[id] ?? {};
-    const etat = r.etat === "faux" ? (faite(n) ? "juste" : null) : "faux";
+    const etat = r.etat === "faux" ? (valide(n, bid) ? "juste" : null) : "faux";
     setRes((s: any) => ({ ...s, items: { ...s.items, [id]: { ...r, etat: etat ?? undefined } } }));
     post({ id, etat });
   }
   function ecrit(id: string, v: string) { setRes((s: any) => ({ ...s, items: { ...s.items, [id]: { ...s.items[id], ecrit: v } } })); post({ id, etat: "faux", ecrit: v }); }
+  async function valider(j: any, b: any) {
+    await post({ valider: { jour: j.jour, bloc: b.id } });
+    const items = { ...res.items };
+    b.items.forEach((it: any) => { if (items[it.id]?.etat !== "faux") items[it.id] = { ...items[it.id], etat: "juste" }; });
+    const blocs = { ...(res.blocs ?? {}), [j.jour + ":" + b.id]: true };
+    const toutBon = j.blocs.every((x: any) => blocs[j.jour + ":" + x.id]);
+    setRes({ ...res, items, blocs, jours: toutBon ? { ...res.jours, [j.jour]: { faite: true } } : res.jours });
+    window.scrollTo({ top: 0 });
+  }
   async function terminer(j: any) {
     await post({ terminer: j.jour });
     const items = { ...res.items };
     ids(j).forEach((id: string) => { if (items[id]?.etat !== "faux") items[id] = { ...items[id], etat: "juste" }; });
-    setRes({ items, jours: { ...res.jours, [j.jour]: { faite: true } } });
-    setCur(null); window.scrollTo({ top: 0 });
+    const blocs = { ...(res.blocs ?? {}) }; j.blocs.forEach((x: any) => { blocs[j.jour + ":" + x.id] = true; });
+    setRes({ items, blocs, jours: { ...res.jours, [j.jour]: { faite: true } } });
+    setFocus(null); setCur(null); window.scrollTo({ top: 0 });
   }
   async function importer(f: File | undefined) {
     if (!f) return;
@@ -80,10 +94,10 @@ export default function Encodage() {
             {data.jours.map((j: any) => {
               const f = faite(j.jour), e = nbErr(j);
               return (
-                <button key={j.jour} className={"jcard" + (f ? " ok" : "") + (prochain?.jour === j.jour ? " next" : "")} onClick={() => { setCur(j.jour); window.scrollTo({ top: 0 }); }}>
+                <button key={j.jour} className={"jcard" + (f ? " ok" : "") + (prochain?.jour === j.jour ? " next" : "")} onClick={() => { setFocus(null); setCur(j.jour); window.scrollTo({ top: 0 }); }}>
                   <i>{f ? "✓" : j.jour}</i>
                   <span className="jc-t"><b>{j.titre}</b>
-                    <span className="jc-p">{j.blocs.map((b: any) => <em key={b.id}>{b.titre} <u>{b.items.length}</u></em>)}</span>
+                    <span className="jc-p">{j.blocs.map((b: any) => <em key={b.id}>{valide(j.jour, b.id) ? "✓ " : ""}{b.titre} <u>{b.items.length}</u></em>)}</span>
                   </span>
                   <span className="jc-s">{f ? `${nbErr(j)} erreur${nbErr(j) > 1 ? "s" : ""}` : enf[j.jour] ? "fini par l’enfant" : ""}</span>
                 </button>
@@ -103,21 +117,25 @@ export default function Encodage() {
   /* ---------- CORRECTION D'UN JOUR ---------- */
   const jour = data.jours.find((x: any) => x.jour === cur);
   const fin = faite(cur);
+  const affiche = focus ? jour.blocs.filter((b: any) => b.id === focus) : jour.blocs;
+  const retour = () => { if (enfant) { window.location.href = `/enfant/jour/${cur}`; return; } setFocus(null); setCur(null); window.scrollTo({ top: 0 }); };
+  const blocFocus = focus ? jour.blocs.find((b: any) => b.id === focus) : null;
+  const errBloc = (b: any) => b.items.filter((it: any) => res.items[it.id]?.etat === "faux").length;
   return (
     <>
       <main className="wrap">
-        <div className="top"><button className="nav" aria-label="Retour à la semaine" onClick={() => { setCur(null); window.scrollTo({ top: 0 }); }}>‹</button><h1>Jour {cur}<small>{nbErr(jour)} erreur{nbErr(jour) > 1 ? "s" : ""}</small></h1><Accueil /></div>
-        <p className="hint">Touchez ce qui est <b>faux</b> sur la feuille de l’enfant. Le reste est compté juste.</p>
+        <div className="top"><button className="nav" aria-label="Retour à la semaine" onClick={retour}>‹</button><h1>Jour {cur}<small>{blocFocus ? blocFocus.titre : `${nbErr(jour)} erreur${nbErr(jour) > 1 ? "s" : ""}`}</small></h1><Accueil /></div>
+        <p className="hint">{enfant ? <>Compare avec ta feuille. Touche ce qui est <b>faux</b>. Le reste est compté juste.</> : <>Touchez ce qui est <b>faux</b> sur la feuille de l’enfant. Le reste est compté juste.</>}</p>
         {(jour.consignes_parent ?? []).length > 0 && <details className="imp" style={{ margin: "0 0 4px" }}><summary>Consignes pour l’adulte</summary>{jour.consignes_parent.map((c: string, i: number) => <p key={i} style={{ margin: "6px 0" }}>{c}</p>)}</details>}
-        {jour.blocs.map((b: any) => (
+        {affiche.map((b: any) => (
           <section key={b.id}>
-            <div className="bt">{b.titre}<small>{TYPE[b.type]}</small></div>
+            <div className="bt">{b.titre}<small>{valide(cur, b.id) ? "✓ corrigé · " : ""}{errBloc(b)} erreur{errBloc(b) > 1 ? "s" : ""} · {TYPE[b.type]}</small></div>
             {b.consigne_parent && <p className="hint">{b.consigne_parent}</p>}
             {b.type === "P-DICT" ? (
               <>
                 <p className="dictee">
                   {segments(b.texte, b.items).map((s: any, k: number) => s.it
-                    ? <button key={k} type="button" className={"mot" + (res.items[s.it.id]?.etat === "faux" ? " err" : "")} aria-pressed={res.items[s.it.id]?.etat === "faux"} onClick={() => basculer(s.it.id, cur)}>{s.t}</button>
+                    ? <button key={k} type="button" className={"mot" + (res.items[s.it.id]?.etat === "faux" ? " err" : "")} aria-pressed={res.items[s.it.id]?.etat === "faux"} onClick={() => basculer(s.it.id, cur, b.id)}>{s.t}</button>
                     : <span key={k}>{s.t}</span>)}
                 </p>
                 {b.items.filter((it: any) => res.items[it.id]?.etat === "faux").map((it: any) => (
@@ -129,7 +147,7 @@ export default function Encodage() {
                 <div className="reec" key={p.id}>
                   <p><b>{i + 1}.</b> {p.reponse}</p>
                   <div className="chips">{b.items.filter((it: any) => it.phrase === p.id).map((it: any) => (
-                    <button key={it.id} className={"chip" + (res.items[it.id]?.etat === "faux" ? " err" : "")} onClick={() => basculer(it.id, cur)}>{it.cible}</button>
+                    <button key={it.id} className={"chip" + (res.items[it.id]?.etat === "faux" ? " err" : "")} onClick={() => basculer(it.id, cur, b.id)}>{it.cible}</button>
                   ))}</div>
                   {b.items.filter((it: any) => it.phrase === p.id && res.items[it.id]?.etat === "faux").map((it: any) => (
                     <div className="ecrit-l" key={it.id}><span>{it.cible} →</span><input placeholder="il a écrit (facultatif)" defaultValue={res.items[it.id]?.ecrit ?? ""} onBlur={e => ecrit(it.id, e.target.value.trim())} /></div>
@@ -141,18 +159,21 @@ export default function Encodage() {
                 {b.items.map((it: any, i: number) => {
                   const rep = reponse(it);
                   return (
-                    <button key={it.id} type="button" className={"chip" + (rep.length > 16 ? " long" : "") + (res.items[it.id]?.etat === "faux" ? " err" : "")} aria-pressed={res.items[it.id]?.etat === "faux"} onClick={() => basculer(it.id, cur)}>
+                    <button key={it.id} type="button" className={"chip" + (rep.length > 16 ? " long" : "") + (res.items[it.id]?.etat === "faux" ? " err" : "")} aria-pressed={res.items[it.id]?.etat === "faux"} onClick={() => basculer(it.id, cur, b.id)}>
                       <i>{i + 1}</i>{rep}
                     </button>
                   );
                 })}
               </div>
             )}
+            {!focus && !valide(cur, b.id) && <button className="btn ghost" style={{ marginTop: 12 }} onClick={() => valider(jour, b)}>Valider cette activité{errBloc(b) ? ` (${errBloc(b)} erreur${errBloc(b) > 1 ? "s" : ""})` : " : tout est juste"}</button>}
           </section>
         ))}
+        {focus && !enfant && <p className="hint" style={{ marginTop: 16 }}><button className="nav" style={{ width: "auto", padding: "0 12px" }} onClick={() => setFocus(null)}>Voir tout le jour {cur}</button></p>}
       </main>
       <div className="barre"><div className="wrap">
-        {fin ? <button className="btn ghost" onClick={() => { setCur(null); window.scrollTo({ top: 0 }); }}>Retour à la semaine</button>
+        {fin || (blocFocus && valide(cur, blocFocus.id)) ? <button className="btn ghost" onClick={retour}>{enfant ? "Retour à mes activités" : "Retour à la semaine"}</button>
+          : blocFocus ? <button className="btn go" onClick={() => valider(jour, blocFocus)}>Valider : {blocFocus.titre}</button>
           : <button className="btn go" onClick={() => terminer(jour)}>Terminer le jour {cur}</button>}
       </div></div>
     </>

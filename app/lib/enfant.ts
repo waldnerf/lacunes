@@ -7,6 +7,9 @@ export function ordreOptions(it: any): string[] {
 }
 export const LETTRES = "abcdefgh";
 
+// Découpe d'une dictée en phrases (lecture audio)
+export const phrasesDictee = (t: string): string[] => t.split(/(?<=[.!?…])\s+/).map(x => x.trim()).filter(Boolean);
+
 const CONSIGNE_ENFANT: Record<string, string> = {
   "R-QCM": "Écris sur ta feuille la lettre de la bonne réponse.",
   "R-ID": "Recopie sur ta feuille le verbe conjugué de chaque phrase.",
@@ -21,6 +24,7 @@ export function vueEnfant(sem: any, n: number) {
       case "PHONO":
         return { ...base, mode: "ecoute", resume: `Écoute l'adulte et écris les ${b.items.length} mots, numérotés de 1 à ${b.items.length}.`, nb: b.items.length };
       case "P-DICT":
+        if (b.audio === true) return { ...base, mode: "dictee", nbPhrases: phrasesDictee(b.texte).length, consigne: "Prends ta feuille et ton crayon. Écoute, puis écris ce que tu entends." };
         return { ...base, mode: "ecoute", resume: `Écoute la dictée et écris-la sur ta feuille (environ ${b.lignes ?? 8} lignes).` };
       case "P-REEC":
         return { ...base, mode: "phrases", phrases: b.phrases.map((p: any) => ({ id: p.id, consigne: p.consigne, enonce: p.enonce })) };
@@ -39,7 +43,7 @@ export function vueEnfant(sem: any, n: number) {
   return { semaine: sem.semaine ?? sem.quinzaine, titre: sem.titre, jour: j.jour, nbJours: sem.jours.length, titreJour: j.titre, blocs };
 }
 
-const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.lignes.length);
+const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.mode === "dictee" ? b.nbPhrases + 2 : b.lignes.length);
 
 // Activités (parties) d'un jour avec leur nombre d'écrans
 export function blocsJour(sem: any, n: number): { id: string; titre: string; total: number }[] {
