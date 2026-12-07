@@ -122,3 +122,15 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .act-t b { display:block; font-weight:600; font-size:16px; } .act-t > span { display:block; font-size:13px; color:var(--g4); } .act-t .mini { max-width:none; margin-top:6px; }
 .act-go { font-size:13px; color:var(--g4); }
 .lecture .top h1 small { display:block; margin:2px 0 0; }
+
+/* correction : activités corrigées et raccourcis */
+.act-w { display:flex; flex-direction:column; gap:6px; }
+.act.corr { border-color:var(--fg); box-shadow:inset 3px 0 0 var(--fg); }
+.act.corr i { font-size:12px; letter-spacing:-2px; }
+.corr-link { align-self:flex-end; font-size:13px; font-weight:500; color:var(--fg); text-decoration:underline; text-underline-offset:3px; padding:2px 4px; }
+.corr-ligne { display:flex; justify-content:space-between; margin-top:10px; font-size:13px; color:var(--g4); } .corr-ligne b { color:var(--fg); font-weight:500; }
+.acorr { border:1px solid var(--fg); border-radius:8px; padding:12px 14px; margin:14px 0; display:flex; flex-direction:column; gap:4px; }
+.acorr small { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--g4); }
+.acorr a { display:flex; justify-content:space-between; gap:12px; padding:8px 0; border-top:1px solid var(--g2); text-decoration:none; color:var(--fg); font-size:15px; } .acorr a:first-of-type { border-top:0; }
+.acorr a em { font-style:normal; font-weight:500; white-space:nowrap; } .acorr p { margin:4px 0 0; font-size:12px; color:var(--g4); }
+.jr.corr i { box-shadow:0 0 0 2px var(--bg), 0 0 0 3px var(--fg); }

@@ -24,7 +24,7 @@ function etapes(b: any) {
   return b.lignes.map((l: any, i: number) => ({ ...base, kind: b.mode, n: i + 1, total: b.lignes.length, ...l }));
 }
 
-export default function Exercice({ v, par }: { v: any; par: Record<string, number> }) {
+export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<string, number>; corr?: Record<string, { corrige: boolean; erreurs: number }> }) {
   const r = useRouter();
   const [prog, setProg] = useState<Record<string, number>>(par);
   const [actif, setActif] = useState<string | null>(null); // activité ouverte (null = liste)
@@ -87,12 +87,16 @@ export default function Exercice({ v, par }: { v: any; par: Record<string, numbe
           <div className="acts">
             {v.blocs.map((b: any) => {
               const t = totalDe(b), f = Math.min(prog[b.id] ?? 0, t), fini = f >= t;
+              const c = corr[b.id], corrige = fini && !!c?.corrige;
               return (
-                <button key={b.id} className={"act" + (fini ? " ok" : "") + (b === suivante ? " next" : "")} onClick={() => ouvrir(b)}>
-                  <i>{fini ? "✓" : b.num}</i>
-                  <span className="act-t"><b>{b.titre}</b><span>{f} / {t} exercices</span><span className="mini"><span style={{ width: `${(100 * f) / t}%` }} /></span></span>
-                  <span className="act-go">{fini ? "Revoir" : f > 0 ? "Continuer" : "Ouvrir"} →</span>
-                </button>
+                <div key={b.id} className="act-w">
+                  <button className={"act" + (fini ? " ok" : "") + (corrige ? " corr" : "") + (b === suivante ? " next" : "")} onClick={() => ouvrir(b)}>
+                    <i>{corrige ? "✓✓" : fini ? "✓" : b.num}</i>
+                    <span className="act-t"><b>{b.titre}</b><span>{corrige ? `Corrigé · ${c.erreurs} erreur${c.erreurs > 1 ? "s" : ""}` : `${f} / ${t} exercices`}</span><span className="mini"><span style={{ width: `${(100 * f) / t}%` }} /></span></span>
+                    <span className="act-go">{fini ? "Revoir" : f > 0 ? "Continuer" : "Ouvrir"} →</span>
+                  </button>
+                  {fini && !corrige && <a className="corr-link" href={`/enfant/jour/${v.jour}/corriger/${b.id}`}>Corriger ma feuille →</a>}
+                </div>
               );
             })}
           </div>

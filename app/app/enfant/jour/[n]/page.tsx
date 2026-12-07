@@ -15,5 +15,9 @@ export default async function Jour({ params }: { params: Promise<{ n: string }> 
   const res: any = (await get("res:" + idSemaine(sem))) ?? { jours: {} };
   const e = etatJour(prog[n], blocsJour(sem, n));
   const parentFait = !!res.jours?.[n]?.faite;
-  return <Exercice v={v} par={parentFait ? Object.fromEntries(blocsJour(sem, n).map(b => [b.id, b.total])) : e.par} />;
+  const j = sem.jours.find((x: any) => x.jour === n);
+  // état de correction par activité : { corrige, erreurs }
+  const corr: Record<string, { corrige: boolean; erreurs: number }> = {};
+  j.blocs.forEach((b: any) => { corr[b.id] = { corrige: parentFait || !!res.blocs?.[n + ":" + b.id], erreurs: b.items.filter((it: any) => res.items?.[it.id]?.etat === "faux").length }; });
+  return <Exercice v={v} corr={corr} par={parentFait ? Object.fromEntries(blocsJour(sem, n).map(b => [b.id, b.total])) : e.par} />;
 }

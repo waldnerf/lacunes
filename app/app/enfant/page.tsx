@@ -15,10 +15,19 @@ export default async function Tableau() {
   const auj = jourDuJour(sem);
 
   // par jour : exercices faits / total
+  const aCorriger: { jour: number; id: string; titre: string }[] = [];
+  let nbCorrigees = 0, nbActivites = 0;
   const J = sem.jours.map((j: any) => {
-    const e = etatJour(prog[j.jour], blocsJour(sem, j.jour));
+    const bl = blocsJour(sem, j.jour), e = etatJour(prog[j.jour], bl);
     const fin = e.fin || !!res.jours?.[j.jour]?.faite;
-    return { ...j, total: e.total, fait: fin ? e.total : e.fait, fin };
+    const corrige = (b: any) => !!res.jours?.[j.jour]?.faite || !!res.blocs?.[j.jour + ":" + b.id];
+    bl.forEach(b => {
+      nbActivites++;
+      const fait = fin || (e.par[b.id] ?? 0) >= b.total;
+      if (fait && corrige(b)) nbCorrigees++;
+      else if (fait) aCorriger.push({ jour: j.jour, id: b.id, titre: b.titre });
+    });
+    return { ...j, total: e.total, fait: fin ? e.total : e.fait, fin, corr: bl.length > 0 && bl.every(corrige) };
   });
   const totalSem = J.reduce((a: number, j: any) => a + j.total, 0);
   const faitSem = J.reduce((a: number, j: any) => a + j.fait, 0);
@@ -36,7 +45,15 @@ export default async function Tableau() {
       <div className="bilan-sem">
         <div><b>Semaine</b><span>{faitSem} / {totalSem} exercices · {nbJours} jour{nbJours > 1 ? "s" : ""} sur {J.length}</span></div>
         <div className="prog"><span style={{ width: pc(faitSem, totalSem) }} /></div>
+        <div className="corr-ligne"><span>Activités corrigées</span><b>{nbCorrigees} / {nbActivites}</b></div>
       </div>
+      {aCorriger.length > 0 && (
+        <div className="acorr">
+          <small>À corriger ({aCorriger.length})</small>
+          {aCorriger.slice(0, 4).map(a => <Link key={a.jour + a.id} href={`/enfant/jour/${a.jour}/corriger/${a.id}`}><span>Jour {a.jour} · {a.titre}</span><em>Corriger →</em></Link>)}
+          {aCorriger.length > 4 && <p>et {aCorriger.length - 4} autre{aCorriger.length - 4 > 1 ? "s" : ""}, dans chaque jour</p>}
+        </div>
+      )}
 
       {prochain ? (
         <Link href={`/enfant/jour/${prochain.jour}`} className="aujourdhui">
@@ -56,10 +73,10 @@ export default async function Tableau() {
         {J.map((j: any) => {
           const futur = j.jour > auj, cur = prochain && j.jour === prochain.jour;
           return (
-            <Link key={j.jour} href={`/enfant/jour/${j.jour}`} className={"jr" + (j.fin ? " ok" : "") + (futur ? " futur" : "") + (cur ? " cur" : "")} aria-label={`Jour ${j.jour} : ${j.fait} sur ${j.total}`}>
+            <Link key={j.jour} href={`/enfant/jour/${j.jour}`} className={"jr" + (j.fin ? " ok" : "") + (j.corr ? " corr" : "") + (futur ? " futur" : "") + (cur ? " cur" : "")} aria-label={`Jour ${j.jour} : ${j.fait} sur ${j.total}`}>
               <i>{j.fin ? "✓" : j.jour}</i>
               <span>{nom(j.jour).slice(0, 3)}</span>
-              <em>{j.fait}/{j.total}</em>
+              <em>{j.corr ? "corrigé" : `${j.fait}/${j.total}`}</em>
               <div className="mini"><span style={{ width: pc(j.fait, j.total) }} /></div>
             </Link>
           );
