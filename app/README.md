@@ -1,4 +1,4 @@
-# Lacunes — app Vercel (v0.1)
+# Faucon — app Vercel (v0.1)
 
 Un seul élève, pas de comptes. Trois routes :
 - `/enfant` : consignes et énoncés du jour (aucune réponse, aucun texte de dictée envoyé au navigateur). L'enfant écrit sur papier.

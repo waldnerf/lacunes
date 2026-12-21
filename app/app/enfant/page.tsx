@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getSemaine, idSemaine, jourDuJour } from "@/lib/content";
 import { blocsJour, etatJour } from "@/lib/enfant";
 import Accueil from "../Accueil";
+import Rang from "./Rang";
 import { get } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -41,6 +42,8 @@ export default async function Tableau() {
   return (
     <main className="wrap">
       <div className="top"><h1>Mes exercices</h1><Accueil /></div>
+
+      <Rang />
 
       <div className="bilan-sem">
         <div><b>Semaine</b><span>{faitSem} / {totalSem} exercices · {nbJours} jour{nbJours > 1 ? "s" : ""} sur {J.length}</span></div>

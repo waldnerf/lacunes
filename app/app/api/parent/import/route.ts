@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { estParent } from "@/lib/auth";
 import { idSemaine } from "@/lib/content";
-import { set } from "@/lib/store";
+import { get, set } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 // Import d'une semaine générée par le run Claude (items.json) : contrôle de schéma, puis activation
@@ -21,5 +21,6 @@ export async function POST(req: Request) {
   if (erreurs.length) return NextResponse.json({ ok: false, erreurs: erreurs.slice(0, 10) }, { status: 400 });
   await set("semaine:" + idSemaine(s), s);
   await set("courant", idSemaine(s));
+  await set("semaines", [...new Set([...((await get<string[]>("semaines")) ?? []), idSemaine(s)])]);
   return NextResponse.json({ ok: true, semaine: idSemaine(s), items: ids.size });
 }

@@ -171,3 +171,17 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .analyse { border:1px solid var(--g2); border-radius:8px; padding:12px 14px; margin:16px 0 0; } .analyse small { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--g4); } .analyse p { margin:8px 0 0; font-size:15px; line-height:1.5; } .analyse .alerte { font-weight:600; }
 
 .score .fmt b { font-size:inherit; line-height:inherit; letter-spacing:0; font-weight:500; }
+
+/* rangs : les rapaces */
+.rang { border:1px solid var(--g2); border-radius:var(--r); padding:12px; margin:12px 0; display:grid; grid-template-columns:96px minmax(0,1fr); column-gap:14px; align-items:center; }
+.rang-moi { width:96px; height:96px; object-fit:contain; }
+.rang small { display:block; color:var(--g4); font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+.rang b { display:block; font-size:22px; margin-bottom:6px; }
+.rang p { color:var(--g4); font-size:13px; margin:6px 0 0; }
+.rang ol { grid-column:1/-1; }
+.rang ol { list-style:none; margin:10px 0 0; padding:0; text-align:center; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px; }
+.rang li img { display:block; width:100%; height:36px; object-fit:contain; }
+.rang li span { display:block; font-size:11px; }
+.rang li.cur span { font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+.rang li.a-venir { opacity:.25; }
+.logo { display:block; width:140px; height:auto; margin:24px auto 0; }
