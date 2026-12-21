@@ -25,3 +25,6 @@ Résultat : ✅ OK — 0 erreur(s), 5 avertissement(s)
 ## Révision v2.1 — 2026-11-29
 - Règle « aucun mot inventé » : test des sons refait avec 8 mots réels (pirate, melon, volcan, navire, tortue, fourmi, cobra, radis). Nouveau contrôle A-12 (bloquant) : ✅ OK.
 - Corrigé parent compact (réponses seules, colonnes) : 3 pages au lieu de 15 ; document de 23 pages (livret p. 5–20, corrigé p. 21–23). Rendu vérifié page par page : ✅ OK.
+## Analyse — 2026-12-21 11:52
+Items saisis : 347 ; manquants (séances) : 0 ; alertes : 0 ; nouveaux mots Leitner : 3
+

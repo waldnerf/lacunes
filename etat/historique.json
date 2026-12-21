@@ -1,0 +1,215 @@
+[
+ {
+  "quinzaine": "Q00",
+  "date": "2026-12-21",
+  "competences": {
+   "G-FEMX": {
+    "global": null,
+    "statut": "a_mesurer",
+    "M": {}
+   },
+   "G-GR": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "G-NB": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "G-SV": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "G-SV2": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "H-A": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "H-ER": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "H-ET": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "H-ON": {
+    "global": 0.95,
+    "statut": "vert",
+    "M": {
+     "R": 0.75,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "H-OU": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "H-SON": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "L-CC": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "L-GGE": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "L-GGU": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "L-MBP": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "L-MUET": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "L-SSS": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "L-USU": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0,
+     "P": 1.0
+    }
+   },
+   "V-ID": {
+    "global": 1.0,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 1.0
+    }
+   },
+   "V-PR1": {
+    "global": 0.98,
+    "statut": "vert",
+    "M": {
+     "R": 0.957,
+     "C": 0.963,
+     "P": 1.0
+    }
+   },
+   "V-PR2": {
+    "global": null,
+    "statut": "a_mesurer",
+    "M": {}
+   },
+   "V-PR3": {
+    "global": null,
+    "statut": "a_mesurer",
+    "M": {}
+   },
+   "V-PRA": {
+    "global": 0.985,
+    "statut": "vert",
+    "M": {
+     "R": 1.0,
+     "C": 0.95,
+     "P": 1.0
+    }
+   }
+  },
+  "regularite": {
+   "seances_faites": 7,
+   "sur": 7
+  },
+  "humeurs": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ }
+]

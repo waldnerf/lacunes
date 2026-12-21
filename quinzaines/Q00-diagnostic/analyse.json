@@ -1,0 +1,20 @@
+{
+  "semaine": "Q00",
+  "genere_le": "2026-12-21",
+  "resume": "Semaine très réussie : 342 exercices justes sur 347 (98,6 %), les 7 jours sont faits. Aucun domaine n'est en difficulté : accords, homophones, orthographe des mots et sons entendus sont à 100 % ou presque. Les 5 erreurs concernent les verbes en -er dont le radical change (achetons, jettent, répètes), la forme « ont » du verbe avoir et le choix on / ont. Ce test n'a pas porté sur ce que la classe vient de voir (verbes en -ir, en -dre, pronominaux, féminin particulier) : c'est la suite à travailler.",
+  "noeuds": {
+    "V.PRES.INST": { "commentaire": "33 réussites sur 36. Les erreurs sont sur « nous achetons » (choix entre achetons, achètons, achettons), « ils jettent » et « tu répètes » : l'accent ou la double consonne du radical ne sont pas encore automatiques.", "action": "5 minutes par jour : dire à voix haute la série du verbe (je lève, tu lèves, nous levons, ils lèvent) puis l'écrire, avec acheter, jeter, répéter." },
+    "V.PRES.AUX": { "commentaire": "35 réussites sur 36 : une seule erreur, sur « ils ont » (avoir). Rien d'inquiétant, à surveiller.", "action": "Réciter ai, as, a, avons, avez, ont une fois par jour." },
+    "H.ON": { "commentaire": "11 réussites sur 12 : une seule erreur, dans « On regarde les dauphins » (choix entre on et ont).", "action": "Rappel de l'astuce : on peut dire « il » pour on, et « avaient » pour ont." }
+  },
+  "erreurs": [
+    { "code": "E-RAD", "libelle": "radical verbal", "part": 0.8 },
+    { "code": "E-HOM", "libelle": "homophone confondu", "part": 0.2 }
+  ],
+  "plan": {
+    "focus": ["V.PRES.INST", "V.PRES.AUX", "H.ON"],
+    "maintien": ["V.PRES.ER", "V.PRES.CG", "G.NB", "G.GR", "G.SV", "L.MBP"],
+    "notes": "Passer vite à la matière vue en classe : séries de conjugaison (-ir, -dre, pronominaux), pluriel, féminin et masculin (semaine Q01)."
+  },
+  "alertes": []
+}

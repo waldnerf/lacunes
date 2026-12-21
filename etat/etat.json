@@ -1,0 +1,567 @@
+{
+ "version_referentiel": "1.1",
+ "competences": {
+  "G-FEMX": {
+   "M": {},
+   "N": {},
+   "age": {
+    "R": 1,
+    "C": 1,
+    "P": 1
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 0,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global_": null,
+   "statut": "a_mesurer",
+   "profil": null,
+   "global": null
+  },
+  "G-GR": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 3.0,
+    "C": 3.0,
+    "P": 6.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "G-NB": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 3.0,
+    "C": 3.0,
+    "P": 10.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "G-SV": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 3.0,
+    "C": 3.0,
+    "P": 5.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "G-SV2": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 3.0,
+    "C": 3.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "H-A": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "H-ER": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 5.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "H-ET": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 5.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "H-ON": {
+   "M": {
+    "R": 0.75,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 0.95,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "H-OU": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "H-SON": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "L-CC": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "L-GGE": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "L-GGU": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "L-MBP": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "L-MUET": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "L-SSS": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 4.0,
+    "P": 4.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "L-USU": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0,
+    "P": 1.0
+   },
+   "N": {
+    "R": 3.0,
+    "C": 3.0,
+    "P": 11.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "V-ID": {
+   "M": {
+    "R": 1.0,
+    "C": 1.0
+   },
+   "N": {
+    "R": 4.0,
+    "C": 5.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 1.0,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "V-PR1": {
+   "M": {
+    "R": 0.957,
+    "C": 0.963,
+    "P": 1.0
+   },
+   "N": {
+    "R": 23.0,
+    "C": 54.0,
+    "P": 5.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 0.98,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  },
+  "V-PR2": {
+   "M": {},
+   "N": {},
+   "age": {
+    "R": 1,
+    "C": 1,
+    "P": 1
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 0,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global_": null,
+   "statut": "a_mesurer",
+   "profil": null,
+   "global": null
+  },
+  "V-PR3": {
+   "M": {},
+   "N": {},
+   "age": {
+    "R": 1,
+    "C": 1,
+    "P": 1
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 0,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global_": null,
+   "statut": "a_mesurer",
+   "profil": null,
+   "global": null
+  },
+  "V-PRA": {
+   "M": {
+    "R": 1.0,
+    "C": 0.95,
+    "P": 1.0
+   },
+   "N": {
+    "R": 11.0,
+    "C": 20.0,
+    "P": 5.0
+   },
+   "age": {
+    "R": 0,
+    "C": 0,
+    "P": 0
+   },
+   "quinzaines_rouge": 0,
+   "verts_consecutifs": 1,
+   "acquis_le": null,
+   "prochaine_revue": null,
+   "global": 0.985,
+   "statut": "vert",
+   "profil": "MAINTIEN",
+   "erreurs": {}
+  }
+ },
+ "alertes": [],
+ "phono": {
+  "score": 8,
+  "sur": 8
+ },
+ "ephon_hist": [
+  0
+ ],
+ "regularite": {
+  "seances_faites": 7,
+  "sur": 7
+ },
+ "derniere_quinzaine": "Q00",
+ "maj_le": "2026-12-21"
+}
