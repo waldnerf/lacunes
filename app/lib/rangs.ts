@@ -13,9 +13,13 @@ export const RANGS = [
   { id: "condor", nom: "Condor", seuil: 1500 },
 ];
 
-export async function reussites(): Promise<number> {
+export async function idsSemaines(): Promise<string[]> {
   const fichiers = (await fs.readdir(path.join(process.cwd(), "data", "semaines"))).filter(f => /^[^.]+\.json$/.test(f)).map(f => f.slice(0, -5));
-  const ids = new Set([...fichiers, ...((await get<string[]>("semaines")) ?? []), await courantId()]);
+  return [...new Set([...fichiers, ...((await get<string[]>("semaines")) ?? []), await courantId()])];
+}
+
+export async function reussites(): Promise<number> {
+  const ids = new Set(await idsSemaines());
   let n = 0;
   ids.delete("Q00");
   for (const id of ids) {

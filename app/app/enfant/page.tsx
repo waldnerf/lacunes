@@ -44,6 +44,7 @@ export default async function Tableau() {
       <div className="top"><h1>Mes exercices</h1><Accueil /></div>
 
       <Rang />
+      <Link className="btn ghost" href="/suivi">Voir tous mes progrès</Link>
 
       <div className="bilan-sem">
         <div><b>Semaine</b><span>{faitSem} / {totalSem} exercices · {nbJours} jour{nbJours > 1 ? "s" : ""} sur {J.length}</span></div>

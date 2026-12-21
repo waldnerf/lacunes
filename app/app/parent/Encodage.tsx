@@ -90,7 +90,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
           <div className="top"><h1>Semaine<small>{data.titre}</small></h1><Accueil /></div>
           {!enfant && comps && <div className="onglets"><button className={onglet === "corriger" ? "on" : ""} onClick={() => setOnglet("corriger")}>Corriger</button><button className={onglet === "bilan" ? "on" : ""} onClick={() => setOnglet("bilan")}>Bilan</button></div>}
           {onglet === "bilan" && comps ? <Bilan data={data} res={res} comps={comps} taxo={ext.taxo} perimetre={ext.perimetre} noeuds={ext.noeuds} analyse={ext.analyse} /> : <>
-          <p className="sub">Touchez un jour pour corriger.</p>
+          <p className="sub">Touchez un jour pour corriger. <a href="/suivi">Voir le suivi de toutes les semaines</a></p>
           {msg && <div className={"msg " + (msg.ok ? "ok" : "ko")} role="status">{msg.t}</div>}
           <div className="jours-liste">
             {data.jours.map((j: any) => {

@@ -3,7 +3,7 @@
 Un seul élève, pas de comptes. Trois routes :
 - `/enfant` : consignes et énoncés du jour (aucune réponse, aucun texte de dictée envoyé au navigateur). L'enfant écrit sur papier.
 - `/parent` (code d'accès) : corrigé du jour, encodage des erreurs (on touche seulement les erreurs), « Terminer le jour », export `resultats.json` (même schéma que l'ancien saisie.html, lu tel quel par `fr.py analyser`), import de la semaine suivante.
-- `/suivi` : à venir (phase 4).
+- `/suivi` : progrès de toutes les semaines (activité, réussite, domaines) ; les analyses n’apparaissent qu’avec le code parent.
 
 ## Déploiement
 1. Créer un dépôt GitHub privé, y pousser ce dossier.
