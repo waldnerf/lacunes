@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "date": "2026-11-29",
+  "date": "2026-12-21",
   "familles": {
     "L": "Orthographe des mots",
     "H": "Homophones",
@@ -737,6 +737,36 @@
       "frequence": 2,
       "erreurs_typiques": [
         "E-TERM"
+      ]
+    },
+    {
+      "code": "V-PR3",
+      "famille": "V",
+      "niveau": "A",
+      "periode": "T1",
+      "libelle": "présent des verbes en -dre, de courir et des verbes pronominaux",
+      "regle_enfant": "-dre : je prends, nous prenons, ils prennent ; j'entends, ils entendent (le d reste). Pronominal : un pronom toujours devant le verbe (me, te, se, nous, vous, se).",
+      "test_substitution": "je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent ; je me lave, tu te laves, il se lave",
+      "exemples": [
+        "ils apprennent",
+        "ils répondent",
+        "je me lève"
+      ],
+      "pieges": [
+        "apprendre : on perd le d et on double le n à ils ; répondre : le d reste partout."
+      ],
+      "formats": [
+        "R",
+        "C",
+        "P"
+      ],
+      "prerequis": [
+        "V-PR1"
+      ],
+      "frequence": 2,
+      "erreurs_typiques": [
+        "E-TERM",
+        "E-RAD"
       ]
     },
     {

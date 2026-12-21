@@ -97,7 +97,8 @@
     "essuyer",
     "ennuyer",
     "protéger",
-    "céder"
+    "céder",
+    "appuyer"
   ],
   "IR": [
     "finir",
@@ -222,5 +223,28 @@
     "vendent",
     "perd",
     "perdent"
+  ],
+  "DRE": [
+    "prendre",
+    "apprendre",
+    "comprendre",
+    "entendre",
+    "répondre",
+    "attendre",
+    "descendre",
+    "vendre",
+    "perdre",
+    "rendre"
+  ],
+  "PRON": [
+    "se laver",
+    "se lever",
+    "s'habiller",
+    "se coucher",
+    "se réveiller",
+    "se dépêcher"
+  ],
+  "IRR3": [
+    "courir"
   ]
 }

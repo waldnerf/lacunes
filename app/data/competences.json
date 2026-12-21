@@ -185,6 +185,11 @@
    "famille": "V",
    "libelle": "verbes irréguliers fréquents",
    "periode": "P5"
+  },
+  "V-PR3": {
+   "famille": "V",
+   "libelle": "présent des verbes en -dre, courir, pronominaux",
+   "periode": "T1"
   }
  }
 }

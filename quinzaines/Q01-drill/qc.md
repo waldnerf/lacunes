@@ -1,0 +1,126 @@
+## Porte A — 2026-12-21 11:40
+Résultat : ❌ ÉCHEC — 3 erreur(s), 36 avertissement(s)
+
+- ❌ A-7 jour 4 : durée estimée 22 min hors de [11;21]
+- ❌ A-7 jour 5 : durée estimée 25 min hors de [11;21]
+- ❌ A-8 Q01-J5-B2-10 : même énoncé que Q01-J2-B2-04
+- ⚠️ A-10 pyspellchecker absent : contrôle dictionnaire sauté
+- ⚠️ A-11 Q01-J3-B1-01 : « prends » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-02 : « prends » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-03 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-04 : « prenons » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-05 : « prenez » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-06 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-15 : « entend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-18 : « entendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-21 : « répond » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-24 : « répondent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-03 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-06 : « entendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-09 : « descend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-11 : « prenez » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-03 : « attendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-05 : « vend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-06 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P1 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P1 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P2 : « entend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P2 : « entendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P3 : « répond » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P3 : « répondent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-19 : « cours » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-20 : « cours » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-21 : « court » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-24 : « courent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B2-04 : « cours » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B2-08 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B3-03 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-01 : « entend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-03 : « attend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-05 : « vendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-06 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B3-03 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+
+## Porte A — 2026-12-21 11:40
+Résultat : ❌ ÉCHEC — 3 erreur(s), 36 avertissement(s)
+
+- ❌ A-7 jour 4 : durée estimée 22 min hors de [11;21]
+- ❌ A-7 jour 5 : durée estimée 25 min hors de [11;21]
+- ❌ A-8 Q01-J5-B2-10 : même énoncé que Q01-J2-B2-04
+- ⚠️ A-10 pyspellchecker absent : contrôle dictionnaire sauté
+- ⚠️ A-11 Q01-J3-B1-01 : « prends » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-02 : « prends » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-03 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-04 : « prenons » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-05 : « prenez » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-06 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-15 : « entend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-18 : « entendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-21 : « répond » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-24 : « répondent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-03 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-06 : « entendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-09 : « descend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-11 : « prenez » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-03 : « attendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-05 : « vend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-06 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P1 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P1 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P2 : « entend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P2 : « entendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P3 : « répond » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P3 : « répondent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-19 : « cours » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-20 : « cours » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-21 : « court » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-24 : « courent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B2-04 : « cours » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B2-08 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B3-03 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-01 : « entend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-03 : « attend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-05 : « vendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-06 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B3-03 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+
+## Porte A — 2026-12-21 11:40
+Résultat : ✅ OK — 0 erreur(s), 36 avertissement(s)
+
+- ⚠️ A-10 pyspellchecker absent : contrôle dictionnaire sauté
+- ⚠️ A-11 Q01-J3-B1-01 : « prends » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-02 : « prends » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-03 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-04 : « prenons » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-05 : « prenez » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-06 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-15 : « entend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-18 : « entendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-21 : « répond » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B1-24 : « répondent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-03 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-06 : « entendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-09 : « descend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B2-11 : « prenez » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-03 : « attendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-05 : « vend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-06 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P1 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P1 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P2 : « entend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P2 : « entendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P3 : « répond » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 J3-B6-P3 : « répondent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-19 : « cours » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-20 : « cours » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-21 : « court » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B1-24 : « courent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B2-04 : « cours » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B2-08 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B3-03 : « prend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-01 : « entend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-03 : « attend » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-05 : « vendent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J3-B3-06 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+- ⚠️ A-11 Q01-J5-B3-03 : « prennent » ressemble à un verbe irrégulier (V-IRR verrouillée) — vérifier
+

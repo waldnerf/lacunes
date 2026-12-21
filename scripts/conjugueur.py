@@ -58,6 +58,21 @@ _INST = {
 for _v, _f in _INST.items():
     IRR[_v] = {"present": _f, "pp": _v[:-2] + "é", "aux": "avoir"}
 
+# Verbes en -yer (y -> i devant un e muet) : présent seulement
+for _v in ("appuyer", "essuyer", "ennuyer"):
+    _r = _v[:-3]
+    IRR[_v] = {"present": [_r + "ie", _r + "ies", _r + "ie", _r + "yons", _r + "yez", _r + "ient"], "pp": _v[:-2] + "é", "aux": "avoir"}
+
+# Verbes en -dre (présent seulement). prendre et ses dérivés : double n à la 3e personne du pluriel.
+for _v in ("prendre", "apprendre", "comprendre"):
+    _r = _v[:-5]
+    IRR[_v] = {"present": [_r + "ends", _r + "ends", _r + "end", _r + "enons", _r + "enez", _r + "ennent"], "pp": _r + "is", "aux": "avoir"}
+for _v in ("entendre", "répondre", "attendre", "descendre", "vendre", "perdre", "rendre"):
+    _r = _v[:-2]
+    IRR[_v] = {"present": [_r + "s", _r + "s", _r, _r + "ons", _r + "ez", _r + "ent"], "pp": _r + "u", "aux": "avoir"}
+# 3e groupe en -ir
+IRR["courir"] = {"present": ["cours", "cours", "court", "courons", "courez", "courent"], "pp": "couru", "aux": "avoir"}
+
 VERBES_ETRE = {"aller", "arriver", "entrer", "rester", "tomber", "monter", "passer_", "partir", "venir"}
 
 
@@ -109,7 +124,26 @@ def _simple_ir(inf, temps):
     raise ValueError(temps)
 
 
+PRON_REFL = ["me", "te", "se", "nous", "vous", "se"]
+
+
+def _pronominal(inf, temps):
+    """se laver, s'habiller : le pronom fait partie de la forme."""
+    base = inf[3:] if inf.startswith("se ") else inf[2:]
+    out = []
+    for p, f in zip(PRON_REFL, conjugue(base, temps)):
+        if f is None:
+            out.append(None)
+        elif p in ("me", "te", "se") and f[0] in "aeéèêiouyh":
+            out.append(p[0] + "\u2019" + f)
+        else:
+            out.append(p + " " + f)
+    return out
+
+
 def groupe(inf):
+    if inf.startswith(("se ", "s'")):
+        return "pron"
     if inf in IRR:
         return "aux"
     if inf.endswith("er"):
@@ -120,6 +154,8 @@ def groupe(inf):
 
 
 def participe(inf):
+    if inf.startswith(("se ", "s'")):
+        return participe(inf[3:] if inf.startswith("se ") else inf[2:])
     if inf in IRR:
         return IRR[inf]["pp"]
     return inf[:-2] + ("é" if groupe(inf) == "er" else "i")
@@ -139,6 +175,8 @@ def conjugue(inf, temps):
         return [f"{a} {pp}" for a in aux]
     if temps == "futur_proche":
         return [f"{a} {inf}" for a in IRR["aller"]["present"]]
+    if inf.startswith(("se ", "s'")):
+        return _pronominal(inf, temps)
     if inf in IRR:
         return list(IRR[inf][temps])
     g = groupe(inf)
