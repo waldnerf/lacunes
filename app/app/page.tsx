@@ -1,10 +1,10 @@
 import Link from "next/link";
+import Accueil from "./Accueil";
 
-export default function Accueil() {
+export default function Page() {
   return (
     <main className="wrap accueil">
-      <img className="logo" src="/oiseaux/faucon.png" alt="" />
-      <h1>Faucon</h1>
+      <div className="top"><h1>Faucon</h1><Accueil /></div>
       <p className="sub">Qui es-tu ?</p>
       <Link className="choix" href="/enfant"><span>Enfant</span><small>Les exercices du jour</small></Link>
       <Link className="choix alt" href="/parent"><span>Parent</span><small>Corriger et suivre (code requis)</small></Link>

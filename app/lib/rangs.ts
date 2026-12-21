@@ -4,18 +4,20 @@ import { courantId } from "./content";
 import { get } from "./store";
 
 // Rangs de rapaces, du premier au dernier. Seuil = nombre d'exercices réussis, toutes semaines confondues (on ne redescend jamais).
+// Le test de départ (Q00) ne compte pas : tout le monde commence Faucon.
 export const RANGS = [
   { id: "faucon", nom: "Faucon", seuil: 0 },
-  { id: "aigle", nom: "Aigle", seuil: 300 },
-  { id: "chouette", nom: "Chouette", seuil: 800 },
-  { id: "balbuzard", nom: "Balbuzard", seuil: 1500 },
-  { id: "condor", nom: "Condor", seuil: 2500 },
+  { id: "aigle", nom: "Aigle", seuil: 150 },
+  { id: "chouette", nom: "Chouette", seuil: 450 },
+  { id: "balbuzard", nom: "Balbuzard", seuil: 900 },
+  { id: "condor", nom: "Condor", seuil: 1500 },
 ];
 
 export async function reussites(): Promise<number> {
   const fichiers = (await fs.readdir(path.join(process.cwd(), "data", "semaines"))).filter(f => /^[^.]+\.json$/.test(f)).map(f => f.slice(0, -5));
   const ids = new Set([...fichiers, ...((await get<string[]>("semaines")) ?? []), await courantId()]);
   let n = 0;
+  ids.delete("Q00");
   for (const id of ids) {
     const res: any = await get("res:" + id);
     n += Object.values(res?.items ?? {}).filter((r: any) => r.etat === "juste").length;

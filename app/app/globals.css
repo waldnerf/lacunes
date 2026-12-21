@@ -181,7 +181,10 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .rang ol { grid-column:1/-1; }
 .rang ol { list-style:none; margin:10px 0 0; padding:0; text-align:center; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px; }
 .rang li img { display:block; width:100%; height:36px; object-fit:contain; }
-.rang li span { display:block; font-size:11px; }
+.rang li span { display:block; font-size:10px; }
 .rang li.cur span { font-weight:700; text-decoration:underline; text-underline-offset:3px; }
 .rang li.a-venir { opacity:.25; }
-.logo { display:block; width:140px; height:auto; margin:24px auto 0; }
+.marque { flex:none; width:44px; height:44px; margin-left:auto; display:block; }
+.marque img { width:100%; height:100%; object-fit:contain; }
+.pas { display:grid; grid-template-columns:repeat(10,1fr); gap:3px; }
+.pas i { height:8px; border-radius:2px; background:var(--g2); } .pas i.on { background:var(--fg); }
