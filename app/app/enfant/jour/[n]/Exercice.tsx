@@ -73,15 +73,27 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
 
   /* ---------- LISTE DES ACTIVITÉS DU JOUR ---------- */
   if (!actif) {
+    const faitTot = v.blocs.reduce((x: number, b: any) => x + Math.min(prog[b.id] ?? 0, totalDe(b)), 0), totTot = v.blocs.reduce((x: number, b: any) => x + totalDe(b), 0);
     return (
       <div className="lecture">
-        <main className="wrap">
+        <header className="bandeau"><div className="wrap large">
           <div className="top">
             <button className="nav" onClick={() => r.push("/enfant")} aria-label="Retour à mes jours">‹</button>
             <h1>Jour {v.jour}<small>{v.titreJour}</small></h1>
             <Accueil />
           </div>
-          <p className="sub">Choisis une activité, ou enchaîne-les dans l’ordre.</p>
+        </div></header>
+        <main className="wrap large jour-page">
+          <aside className="objectif">
+            <small>Objectif de la journée</small>
+            <p>{v.objectif}</p>
+            <div className="prog"><span style={{ width: `${(100 * faitTot) / (totTot || 1)}%` }} /></div>
+            <p className="cnt">{faitTot} / {totTot} exercices · {v.blocs.length} activités</p>
+            {tout ? <button className="btn ghost" onClick={() => r.push("/enfant")}>Retour à mes jours</button>
+              : <button className="btn go" onClick={() => suivante && ouvrir(suivante)}>{Object.values(prog).some(x => x > 0) ? "Continuer" : "Tout enchaîner"}</button>}
+          </aside>
+          <section>
+          <h2 className="titre-act">Les activités</h2>
           <div className="acts">
             {v.blocs.map((b: any) => {
               const t = totalDe(b), f = Math.min(prog[b.id] ?? 0, t), fini = f >= t;
@@ -98,11 +110,8 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
               );
             })}
           </div>
+          </section>
         </main>
-        <div className="barre"><div className="wrap">
-          {tout ? <button className="btn ghost" onClick={() => r.push("/enfant")}>Retour à mes jours</button>
-            : <button className="btn go" onClick={() => suivante && ouvrir(suivante)}>{Object.values(prog).some(x => x > 0) ? "Continuer" : "Tout enchaîner"} : {suivante?.titre}</button>}
-        </div></div>
       </div>
     );
   }
@@ -116,7 +125,7 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
           <div className="top"><button className="nav" onClick={() => quitterFin()} aria-label="Retour aux activités">‹</button><h1>Bravo !<small>{bloc?.titre} terminé</small></h1><Accueil /></div>
           <div className="carte"><p className="phrase">Tu peux corriger ta feuille maintenant.</p></div>
           <a className="btn go" style={{ display: "flex", alignItems: "center", justifyContent: "center", marginTop: 16 }} href={`/enfant/jour/${v.jour}/corriger/${actif}`}>Corriger ma feuille maintenant</a>
-          <button className="btn ghost" style={{ marginTop: 10 }} onClick={() => quitterFin(prochaine)}>{prochaine ? "Plus tard : activité suivante" : "Plus tard : retour au jour"}</button>
+          <button className="btn ghost" style={{ marginTop: 10 }} onClick={() => quitterFin(prochaine)}>Continuer sans corriger</button>
         </main>
       </div>
     );
@@ -126,14 +135,15 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
   const s = E[i], dernier = i === E.length - 1;
   return (
     <div className="lecture">
-      <main className="wrap">
+      <header className="bandeau"><div className="wrap large">
         <div className="top">
           <button className="nav" onClick={() => setActif(null)} aria-label="Retour aux activités">‹</button>
           <div className="suivi-ex"><b>Jour {v.jour}</b><span>{i + 1} / {E.length}</span></div>
           <Accueil />
         </div>
         <div className="prog"><span style={{ width: `${(100 * (i + 1)) / E.length}%` }} /></div>
-
+      </div></header>
+      <main className="wrap large lecture-ex">
         <div className="partie"><b>{s.partie}</b>{s.titre}</div>
         <p className={"consigne" + (i === 0 ? " grand" : "")}>{s.consigne}</p>
 
@@ -147,9 +157,9 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
           </>}</div>}
         {s.kind === "ecoute" && <div className="carte"><p className="phrase">{s.resume}</p>{s.nb && <div className="boxes">{Array.from({ length: s.nb }, (_, k) => <span key={k}>{k + 1}</span>)}</div>}</div>}
         {s.kind === "phrase" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><i className="cs">{s.consigneItem}</i><br />{s.enonce}</p></div>}
-        {s.kind === "tab" && <div className="carte"><span className="num">{s.n}</span><p className="phrase verbe"><b>{s.verbe}</b></p><p className="temps"><span>{TEMPS[s.temps]}</span></p><p className="phrase">{s.personne} <span className="trou" /></p></div>}
-        {s.kind === "tab6" && <div className="carte"><span className="num">{s.n}</span><p className="phrase verbe"><b>{s.verbe}</b></p><p className="temps"><span>{TEMPS[s.temps]}</span></p>
-          <div className="serie6">{s.personnes.map((p: string, k: number) => <p key={k} className="phrase">{p} <span className="trou" /></p>)}</div></div>}
+        {s.kind === "tab" && <div className="carte"><span className="num">{s.n}</span><div className="tab-t"><b>{s.verbe}</b><span className="etiq">{TEMPS[s.temps]}</span></div><div className="tab6 un"><div className="tl"><span>{s.personne}</span><i className="trou" /></div></div></div>}
+        {s.kind === "tab6" && <div className="carte"><span className="num">{s.n}</span><div className="tab-t"><b>{s.verbe}</b><span className="etiq">{TEMPS[s.temps]}</span></div>
+          <div className="tab6">{s.personnes.map((p: string, k: number) => <div key={k} className="tl"><span>{p}</span><i className="trou" /></div>)}</div></div>}
         {s.kind === "trou" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p>{s.aide && <p className="aide2">{s.aide}</p>}</div>}
         {s.kind === "texte" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p></div>}
         {s.kind === "qcm" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p>

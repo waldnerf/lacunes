@@ -49,7 +49,7 @@ export function vueEnfant(sem: any, n: number) {
         return { ...base, mode: "texte", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce ?? "" })) };
     }
   });
-  return { semaine: sem.semaine ?? sem.quinzaine, titre: sem.titre, jour: j.jour, nbJours: sem.jours.length, titreJour: j.titre, blocs };
+  return { semaine: sem.semaine ?? sem.quinzaine, titre: sem.titre, jour: j.jour, nbJours: sem.jours.length, titreJour: j.titre, objectif: j.objectif ?? j.titre, blocs };
 }
 
 const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.mode === "dictee" ? 1 : b.lignes.length);

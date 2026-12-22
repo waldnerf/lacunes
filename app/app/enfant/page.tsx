@@ -3,6 +3,7 @@ import { getSemaine, idSemaine, jourDuJour } from "@/lib/content";
 import { blocsJour, etatJour } from "@/lib/enfant";
 import Accueil from "../Accueil";
 import Rang from "./Rang";
+import Onglets from "../Onglets";
 import { get } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -40,12 +41,14 @@ export default async function Tableau() {
   const pc = (a: number, b: number) => `${b ? (100 * a) / b : 0}%`;
 
   return (
-    <main className="wrap">
+    <main className="wrap large">
       <div className="top"><h1>Mes exercices</h1><Accueil /></div>
+      <Onglets actif="exercices" />
 
       <Rang />
-      <Link className="btn ghost" href="/suivi">Voir tous mes progrès</Link>
 
+      <div className="deux">
+      <div className="col">
       <div className="bilan-sem">
         <div><b>Semaine</b><span>{faitSem} / {totalSem} exercices · {nbJours} jour{nbJours > 1 ? "s" : ""} sur {J.length}</span></div>
         <div className="prog"><span style={{ width: pc(faitSem, totalSem) }} /></div>
@@ -58,6 +61,8 @@ export default async function Tableau() {
           {aCorriger.length > 4 && <p>et {aCorriger.length - 4} autre{aCorriger.length - 4 > 1 ? "s" : ""}, dans chaque jour</p>}
         </div>
       )}
+      </div>
+      <div className="col">
 
       {prochain ? (
         <Link href={`/enfant/jour/${prochain.jour}`} className="aujourdhui">
@@ -85,6 +90,8 @@ export default async function Tableau() {
             </Link>
           );
         })}
+      </div>
+      </div>
       </div>
     </main>
   );

@@ -504,6 +504,8 @@ Le site (`app/`, Next.js) conserve **toutes** les semaines : rien n'est effacé 
 
 Chaque niveau affiche : le score par semaine (une série, un seul axe), un tableau équivalent, et ses enfants directs triés du plus faible au plus fort. Les chiffres sont cohérents d'un niveau à l'autre (la somme des enfants égale le parent). Le niveau 4 est visible de l'enfant (pour retravailler) ; seuls les commentaires d'analyse restent au parent.
 
+**Interface tablette (v1.8)** : écrans pensés pour une tablette Samsung (800 px en portrait, 1280 px en paysage) sans défilement inutile ; accueil en 3 cartes côte à côte (Enfant, Progrès, Parent) ; onglets « Mes exercices » et « Mes progrès » toujours visibles ; carte de rang avec la piste de progression alignée sur les 5 rapaces ; bandeau « Jour N » fixe au défilement ; **chaque jour porte un `objectif`** (une phrase, champ `objectif` du jour) affiché avant les activités ; exercices systématiques (séries de conjugaison) présentés en tableau aligné ; texte des exercices plus petit que le bandeau.
+
 **Charte visuelle (v1.7)** : noir et blanc ; **aucun emoji ni pictogramme-caractère** dans l’interface (texte seul ; les seules images sont les rapaces) ; boutons en texte (« Écouter », « Plus lentement »).
 
 ### 9.5 Dictée audio quotidienne (v1.7)
@@ -605,4 +607,4 @@ Réglés : démarrage le 30/11/2026 ; saisie quotidienne.
 Encore ouverts :
 0. Confirmer la liste T1 du §2.3 (idéalement avec le cahier de leçons). Par défaut, la répartition proposée s'applique.
 1. Alignement sur les leçons en classe : mécanisme `forcer` disponible, non utilisé tant que le parent ne le demande pas.
-2. **(v1.7, à faire) Optimiser pour la tablette Samsung** (écran d’environ 800 px de large, portrait et paysage) : le site est aujourd’hui calé sur une colonne de 640 px, pensée pour le téléphone. À prévoir : largeur de colonne adaptée, cartes de chaleur et tableaux sans défilement horizontal inutile, zones tactiles d’au moins 44 px, lecture audio de la dictée vérifiée sur Chrome Android. Vérifier toutes les pages (enfant, jour, correction, progrès, parent) aux deux orientations.
+2. **(v1.8, en cours) Optimiser pour la tablette Samsung** (écran d’environ 800 px de large, portrait et paysage) : le site est aujourd’hui calé sur une colonne de 640 px, pensée pour le téléphone. À prévoir : largeur de colonne adaptée, cartes de chaleur et tableaux sans défilement horizontal inutile, zones tactiles d’au moins 44 px, lecture audio de la dictée vérifiée sur Chrome Android. Vérifier toutes les pages (enfant, jour, correction, progrès, parent) aux deux orientations.
