@@ -55,16 +55,11 @@ export default async function Suivi() {
       </div>
 
       <h2 className="titre">Par domaine</h2>
-      <div className="defile">
-        <table className="domaines">
-          <thead><tr><th scope="col">Domaine</th>{semaines.map(s => <th scope="col" key={s.id}>{date(s.debut)}</th>)}</tr></thead>
-          <tbody>
-            {branches.filter(b => semaines.some(s => s.branches[b.id])).map(b => (
-              <tr key={b.id}><th scope="row">{b.nom}</th>{semaines.map(s => <td key={s.id}>{pct(s.branches[b.id]) === null ? "–" : pct(s.branches[b.id]) + " %"}</td>)}</tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <p className="sub">Touche un domaine pour descendre jusqu’aux erreurs précises.</p>
+      {branches.filter(b => semaines.some(s => s.branches[b.id])).map(b => {
+        const t = semaines.reduce((x, s) => ({ j: x.j + (s.branches[b.id]?.j ?? 0), n: x.n + (s.branches[b.id]?.n ?? 0) }), { j: 0, n: 0 });
+        return <Link key={b.id} href={`/suivi/${b.id}`} className="desc"><span><b>{b.nom}</b></span><span className="pc">{pct(t) === null ? "–" : pct(t) + " %"}<small>{t.n} rép.</small></span><i>›</i></Link>;
+      })}
 
       {parent ? (
         <>

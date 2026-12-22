@@ -1,6 +1,7 @@
 # SPEC — Remise à niveau Français P4 (orthographe & conjugaison)
 
-Version : 1.6 — 2026-11-29 · Statut : **validé, build v2 livré (diagnostic sur 7 jours)**
+Version : 1.7 — 2026-12-22 · Statut : **validé, build v2 livré (diagnostic sur 7 jours) ; v1.7 en construction (site Faucon)**
+Changements v1.7 : **site Faucon** (rangs de rapaces, page de progrès persistante) ; **tableau de bord systématique avec descente progressive** du domaine jusqu'à l'erreur précise (§9.4) ; **dictée audio quotidienne** lue par la voix du navigateur (§9.5, règle en §1.1).
 Changements v1.1 : périmètre actif par période (§2.3).
 Changements v1.2 : décisions du parent (démarrage 30/11/2026, saisie quotidienne) ; 36 compétences ; formats de V-ID / V-TPS ; structure réelle de `items.json` ; budgets et durées alignés sur l'implémentation.
 Changements v1.6 : **aucun mot inventé** (test des sons refait avec des mots réels, contrôle A-12) ; **corrigé parent compact** (réponses seules, colonnes, sans saut de page par jour). Changements v1.5 : **`suivi.html`** (vue cumulée de l'évolution par domaine et par compétence, §9.2 bis), régénérée à chaque `fr.py analyser`. Changements v1.4 : **diagnostic Q00 étalé sur 7 jours** (303 items au lieu de 182, chaque compétence mesurée deux fois, 7 séances d'environ 15 à 18 min estimées). Changements v1.3 : **un seul PDF par quinzaine** (`Qnn-document.pdf`) qui regroupe couverture, guide parent, livret, bilan, cartes et corrigé (décision du parent).
@@ -60,6 +61,8 @@ Classé **P3 (socle)** : prioritaire s'il est en échec, car il conditionne la s
 | 3. Exercices | 12 min | 2 ou 3 blocs ciblés (budget d'items, §6.3) |
 | 4. Dictée flash | 4 min | 2 ou 3 phrases, 25 à 40 mots, qui réutilisent la quinzaine |
 | 5. Correction | 3 min | Correction avec le parent, mots ratés ajoutés à la boîte Leitner |
+
+**Règle v1.7 : une dictée par jour, tous les jours** (au moins une, bloc `P-DICT` avec `audio: true`, §9.5), même les jours sans « Dictée flash » prévue. La dictée du jour réutilise les formes travaillées ce jour-là.
 
 J7 = **séance ludique** (même durée) : défi dictée chronométrée, quiz oral, jeu de cartes de conjugaison.
 J14 = **bilan** (20 min, sans aide) + 5 min de ceinture et carte de progression.
@@ -482,6 +485,32 @@ Page autonome, hors ligne, générée par `fr.py suivi` (appelée automatiquemen
 4. **À surveiller** (rouge depuis 2 quinzaines ou plus, ou en recul) et **progrès**.
 5. **Régularité et humeur** par quinzaine.
 
+### 9.4 Site Faucon : progrès et tableau de bord à descente (v1.7)
+
+Le site (`app/`, Next.js) conserve **toutes** les semaines : rien n'est effacé au changement de semaine. Page `/suivi` (« Mes progrès »), ouverte à l'enfant sans code ; le texte des analyses (`analyse:<semaine>`) reste réservé au parent.
+
+**Rangs** : 5 rapaces selon le nombre cumulé de bonnes réponses (hors Q00) : Faucon 0, Aigle 150, Chouette 450, Balbuzard 900, Condor 1 500. Aucun compte à rebours chiffré : dix petits carrés et un encouragement.
+
+**Descente systématique.** Toutes les mesures se rattachent à l'arbre `taxonomie.json`. On descend par clic, avec un fil d'Ariane (`Progrès › Conjugaison › Le présent › Verbes en -er`) et une adresse par niveau (`/suivi/<noeud>`) :
+
+| Niveau | Ce qu'on voit |
+|---|---|
+| 1. Domaines | 5 branches (V, H, G, L, S) : % global, tendance, nombre de réponses, tri du plus faible au plus fort |
+| 2. Thèmes puis sous-thèmes | même mise en page, un niveau plus bas |
+| 3. Compétences | une ligne par compétence : statut (rouge, orange, vert, acquis) et score |
+| 4. Erreurs précises | chaque item raté : consigne, **réponse attendue**, **ce que l'enfant a écrit** (si saisi), jour et semaine ; les cibles **ratées au moins 2 fois** sont regroupées en tête |
+
+Chaque niveau affiche : le score par semaine (une série, un seul axe), un tableau équivalent, et ses enfants directs triés du plus faible au plus fort. Les chiffres sont cohérents d'un niveau à l'autre (la somme des enfants égale le parent). Le niveau 4 est visible de l'enfant (pour retravailler) ; seuls les commentaires d'analyse restent au parent.
+
+### 9.5 Dictée audio quotidienne (v1.7)
+
+- **Une dictée par jour**, 4 à 6 phrases (25 à 50 mots), qui reprend les formes du jour. Bloc `P-DICT` avec `audio: true`, `texte` et des items P dont la `cible` est un mot du texte (non signalée, §3).
+- **Lecture par la voix du navigateur** (Web Speech, voix française). Le texte n'est jamais dans le HTML : il est demandé à l'ouverture (`/api/enfant/dictee`).
+- **Déroulé** : écouter le texte en entier sans écrire, puis phrase par phrase (ponctuation dite : « virgule », « point »), puis relecture du texte entier.
+- **Écoutes illimitées** ; boutons « ▶ Écouter » et « 🐢 Lentement » (débit réduit). Sans voix française sur l'appareil : message « demande à un adulte de lire ».
+- **Réponse sur papier**, correction par le parent ou avec lui : toucher les mots ratés dans le texte, champ facultatif « il a écrit » (alimente les erreurs précises du §9.4).
+- Les erreurs de dictée entrent dans les mêmes scores, rangs et tableaux que les autres items.
+
 ---
 
 ## 10. Diagnostic Q00 (spécification)
@@ -548,6 +577,8 @@ Déclencheurs : « nouvelle quinzaine », « prépare la suite », « génère Q
 5. Le guide parent tient sur 4 pages au plus et figure dans chaque document unique.
 6. `saisie.html` fonctionne hors ligne sous Edge et Chrome, avec export conforme au schéma.
 7. Les 2 skills sont proposés et chacun fait référence à ce document.
+8. (v1.7) Chaque jour de chaque semaine contient au moins une dictée audio ; le validateur refuse un jour sans `P-DICT` `audio: true`.
+9. (v1.7) `/suivi/<noeud>` existe pour chaque nœud de la taxonomie ; la somme des scores des enfants égale celle du parent ; le niveau « erreurs précises » montre attendu et écrit.
 
 ### 13.1 État du build v1 (29/11/2026)
 | # | Critère | État |

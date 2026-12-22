@@ -64,11 +64,11 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
     fetch(`/api/enfant/dictee?jour=${v.jour}&bloc=${bloc.id}`).then(x => x.json()).then(d => setPhr(d.phrases ?? null)).catch(() => setPhr(null));
     setVocal(typeof window !== "undefined" && "speechSynthesis" in window ? "ok" : "non");
   }, [actif]);
-  function lire(texte: string, avecPonctuation: boolean) {
+  function lire(texte: string, avecPonctuation: boolean, lent = false) {
     if (!("speechSynthesis" in window)) { setVocal("non"); return; }
     const t = avecPonctuation ? texte.replace(/,/g, ", virgule,").replace(/\./g, ", point.").replace(/\?/g, ", point d’interrogation.").replace(/!/g, ", point d’exclamation.") : texte;
     window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(t); u.lang = "fr-FR"; u.rate = 0.85;
+    const u = new SpeechSynthesisUtterance(t); u.lang = "fr-FR"; u.rate = lent ? 0.55 : 0.85;
     const voix = window.speechSynthesis.getVoices().find(x => x.lang.toLowerCase().startsWith("fr"));
     if (voix) u.voice = voix; else if (window.speechSynthesis.getVoices().length > 0) setVocal("non");
     window.speechSynthesis.speak(u);
@@ -143,6 +143,7 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
         {s.kind === "dictee" && <div className="carte"><p className="phrase">{s.titreEcran}</p><p className="aide2">{s.aide}</p>
           {vocal === "non" ? <p className="aide2">Pas de voix sur cet appareil : demande à un adulte de lire.</p>
             : <button className="btn go" style={{ marginTop: 14 }} disabled={!phr} onClick={() => phr && lire(s.phase === "phrase" ? phr[s.k] : phr.join(" "), s.phase === "phrase")}>{phr ? "▶ Écouter" : "Chargement…"}</button>}
+          {vocal !== "non" && phr && <button className="btn ghost" style={{ marginTop: 8 }} onClick={() => lire(s.phase === "phrase" ? phr[s.k] : phr.join(" "), s.phase === "phrase", true)}>🐢 Écouter lentement</button>}
           {s.phase === "phrase" && vocal !== "non" && <p className="aide2">Tu peux réécouter autant de fois que tu veux.</p>}</div>}
         {s.kind === "ecoute" && <div className="carte"><p className="phrase">{s.resume}</p>{s.nb && <div className="boxes">{Array.from({ length: s.nb }, (_, k) => <span key={k}>{k + 1}</span>)}</div>}</div>}
         {s.kind === "phrase" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><i className="cs">{s.consigneItem}</i><br />{s.enonce}</p></div>}

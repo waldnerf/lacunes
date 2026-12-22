@@ -1019,6 +1019,116 @@
        "id": "Q01-J1-B6-09"
       }
      ]
+    },
+    {
+     "id": "B7",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les enfants jouent dans le jardin. Nous mangeons des fraises sur la table. Tu lances le ballon, et je le rattrape. Vous commencez un grand jeu. Ma sœur chante une jolie chanson.",
+     "lignes": 6,
+     "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "jouent",
+       "occurrence": 1,
+       "reponses": [
+        "jouent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.ER",
+       "id": "Q01-J1-B7-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "mangeons",
+       "occurrence": 1,
+       "reponses": [
+        "mangeons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.CG",
+       "id": "Q01-J1-B7-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "lances",
+       "occurrence": 1,
+       "reponses": [
+        "lances"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.ER",
+       "id": "Q01-J1-B7-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "rattrape",
+       "occurrence": 1,
+       "reponses": [
+        "rattrape"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.ER",
+       "id": "Q01-J1-B7-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "commencez",
+       "occurrence": 1,
+       "reponses": [
+        "commencez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.CG",
+       "id": "Q01-J1-B7-05"
+      },
+      {
+       "competence": "G-GR",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "jolie",
+       "occurrence": 1,
+       "reponses": [
+        "jolie"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.GR",
+       "id": "Q01-J1-B7-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "chante",
+       "occurrence": 1,
+       "reponses": [
+        "chante"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.ER",
+       "id": "Q01-J1-B7-07"
+      }
+     ]
     }
    ]
   },
@@ -2009,6 +2119,116 @@
        "difficulte": 2,
        "noeud": "G.FEMX",
        "id": "Q01-J2-B6-06"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les élèves finissent leur travail. Nous choisissons un livre à la bibliothèque. Tu grandis vite, et ton frère grossit aussi. Elle réussit tous ses exercices. Vous remplissez le grand panier de pommes.",
+     "lignes": 6,
+     "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
+     "items": [
+      {
+       "competence": "V-PR2",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "finissent",
+       "occurrence": 1,
+       "reponses": [
+        "finissent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J2-B7-01"
+      },
+      {
+       "competence": "V-PR2",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "choisissons",
+       "occurrence": 1,
+       "reponses": [
+        "choisissons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J2-B7-02"
+      },
+      {
+       "competence": "V-PR2",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "grandis",
+       "occurrence": 1,
+       "reponses": [
+        "grandis"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J2-B7-03"
+      },
+      {
+       "competence": "V-PR2",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "grossit",
+       "occurrence": 1,
+       "reponses": [
+        "grossit"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J2-B7-04"
+      },
+      {
+       "competence": "V-PR2",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "réussit",
+       "occurrence": 1,
+       "reponses": [
+        "réussit"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J2-B7-05"
+      },
+      {
+       "competence": "V-PR2",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "remplissez",
+       "occurrence": 1,
+       "reponses": [
+        "remplissez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J2-B7-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "pommes",
+       "occurrence": 1,
+       "reponses": [
+        "pommes"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q01-J2-B7-07"
       }
      ]
     }
@@ -3017,6 +3237,116 @@
        "id": "Q01-J3-B6-07"
       }
      ]
+    },
+    {
+     "id": "B7",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les chevaliers attendent le roi. Je descends l'escalier du château. Tu prends ton épée, et nous entendons un bruit. Elle répond à son ami. Vous perdez votre temps.",
+     "lignes": 6,
+     "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
+     "items": [
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "attendent",
+       "occurrence": 1,
+       "reponses": [
+        "attendent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J3-B7-01"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "descends",
+       "occurrence": 1,
+       "reponses": [
+        "descends"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J3-B7-02"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "prends",
+       "occurrence": 1,
+       "reponses": [
+        "prends"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J3-B7-03"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "entendons",
+       "occurrence": 1,
+       "reponses": [
+        "entendons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J3-B7-04"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "répond",
+       "occurrence": 1,
+       "reponses": [
+        "répond"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J3-B7-05"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "perdez",
+       "occurrence": 1,
+       "reponses": [
+        "perdez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J3-B7-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "chevaliers",
+       "occurrence": 1,
+       "reponses": [
+        "chevaliers"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q01-J3-B7-07"
+      }
+     ]
     }
    ]
   },
@@ -4007,6 +4337,116 @@
        "difficulte": 2,
        "noeud": "G.FEMX",
        "id": "Q01-J4-B6-06"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Nous achetons du pain. Tu appelles ton chien, et il jette la balle. Les enfants nettoient la cuisine. Je préfère la soupe chaude. Vous payez la boulangère.",
+     "lignes": 6,
+     "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "achetons",
+       "occurrence": 1,
+       "reponses": [
+        "achetons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J4-B7-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "appelles",
+       "occurrence": 1,
+       "reponses": [
+        "appelles"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J4-B7-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "jette",
+       "occurrence": 1,
+       "reponses": [
+        "jette"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J4-B7-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "nettoient",
+       "occurrence": 1,
+       "reponses": [
+        "nettoient"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.YER",
+       "id": "Q01-J4-B7-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "préfère",
+       "occurrence": 1,
+       "reponses": [
+        "préfère"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J4-B7-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "payez",
+       "occurrence": 1,
+       "reponses": [
+        "payez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.YER",
+       "id": "Q01-J4-B7-06"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "boulangère",
+       "occurrence": 1,
+       "reponses": [
+        "boulangère"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q01-J4-B7-07"
       }
      ]
     }
@@ -5089,6 +5529,130 @@
        "difficulte": 2,
        "noeud": "G.FEMX",
        "id": "Q01-J5-B6-12"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Nous sommes en retard. Tu as un beau sac, et il va à l'école. Les élèves courent dans la cour. Je me lave, puis nous nous habillons. Vous êtes prêts, et elles ont faim.",
+     "lignes": 6,
+     "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
+     "items": [
+      {
+       "competence": "V-PRA",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "sommes",
+       "occurrence": 1,
+       "reponses": [
+        "sommes"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q01-J5-B7-01"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "as",
+       "occurrence": 1,
+       "reponses": [
+        "as"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q01-J5-B7-02"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "va",
+       "occurrence": 1,
+       "reponses": [
+        "va"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q01-J5-B7-03"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "courent",
+       "occurrence": 1,
+       "reponses": [
+        "courent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IRR",
+       "id": "Q01-J5-B7-04"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "lave",
+       "occurrence": 1,
+       "reponses": [
+        "lave"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.PRON",
+       "id": "Q01-J5-B7-05"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "habillons",
+       "occurrence": 1,
+       "reponses": [
+        "habillons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.PRON",
+       "id": "Q01-J5-B7-06"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "êtes",
+       "occurrence": 1,
+       "reponses": [
+        "êtes"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q01-J5-B7-07"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "ont",
+       "occurrence": 1,
+       "reponses": [
+        "ont"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q01-J5-B7-08"
       }
      ]
     }

@@ -1,0 +1,49 @@
+import { readFileSync, existsSync } from "fs";
+import { join } from "path";
+import { getSemaine } from "./content";
+import { idsSemaines } from "./rangs";
+import { get } from "./store";
+
+// Toutes les réponses corrigées, de toutes les semaines, rattachées à l'arbre de notation (taxonomie.json).
+export type Mesure = { semaine: string; debut: string; jour: number; id: string; noeud: string | null; competence: string; juste: boolean; enonce: string; attendu: string; ecrit: string | null; cle: string };
+export type Noeud = { id: string; parent: string | null; nom: string; aide?: string; competences?: string[] };
+
+const lire = (f: string) => JSON.parse(readFileSync(join(process.cwd(), "data", f), "utf8"));
+export const taxonomie = (): Noeud[] => lire("taxonomie.json").noeuds;
+export const libelles = (): Record<string, string> => Object.fromEntries(Object.entries<any>(lire("competences.json").competences).map(([k, v]) => [k, v.libelle]));
+
+const TEMPS: Record<string, string> = { present: "présent", imparfait: "imparfait", futur: "futur", passe_compose: "passé composé", conditionnel: "conditionnel", imperatif: "impératif" };
+
+function contexte(b: any, it: any): { enonce: string; attendu: string } {
+  const attendu = String(it.reponses?.[0] ?? it.cible ?? "");
+  if (it.enonce) return { enonce: it.enonce, attendu };
+  if (b.type === "C-TAB") return { enonce: `${it.personne} ${it.verbe} (${TEMPS[it.temps] ?? it.temps})`, attendu };
+  if (it.phrase && b.phrases) { const p = b.phrases.find((x: any) => x.id === it.phrase); if (p) return { enonce: `${p.consigne} : ${p.enonce}`, attendu: it.cible ?? attendu }; }
+  if (b.type === "P-DICT" && b.texte) {
+    const ph = (b.texte as string).split(/(?<=[.!?…])\s+/).find(s => s.toLowerCase().includes(String(it.cible).toLowerCase()));
+    if (ph) return { enonce: "Dictée : " + ph, attendu };
+  }
+  return { enonce: b.titre ?? "", attendu };
+}
+
+export async function mesures(): Promise<Mesure[]> {
+  const taxo = taxonomie();
+  const parDefaut: Record<string, string> = {}; taxo.forEach(n => (n.competences ?? []).forEach(c => (parDefaut[c] = n.id)));
+  const out: Mesure[] = [];
+  for (const id of await idsSemaines()) {
+    const res: any = await get("res:" + id);
+    if (!res?.items) continue;
+    const sem = await getSemaine(id);
+    const fn = join("semaines", id + ".noeuds.json");
+    const noeuds = existsSync(join(process.cwd(), "data", fn)) ? lire(fn) : {};
+    for (const j of sem.jours) for (const b of j.blocs) for (const it of b.items) {
+      const etat = res.items[it.id]?.etat;
+      if (etat !== "juste" && etat !== "faux") continue;
+      const c = contexte(b, it);
+      out.push({ semaine: id, debut: sem.date_debut, jour: j.jour, id: it.id, noeud: noeuds[it.id] ?? it.noeud ?? parDefaut[it.competence] ?? null, competence: it.competence, juste: etat === "juste", enonce: c.enonce, attendu: c.attendu, ecrit: res.items[it.id]?.ecrit || null, cle: it.competence + "|" + (it.cible ?? c.attendu) });
+    }
+  }
+  return out;
+}
+
+export const ancetres = (taxo: Noeud[], id: string): string[] => { const m = new Map(taxo.map(n => [n.id, n])); const r: string[] = []; for (let k: string | null = id; k; k = m.get(k)?.parent ?? null) r.unshift(k); return r; };
