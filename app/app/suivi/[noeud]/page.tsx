@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Accueil from "../../Accueil";
+import Heatmap, { type Ligne } from "../Heatmap";
 import { ancetres, libelles, mesures, taxonomie, type Mesure } from "@/lib/mesures";
 
 export const dynamic = "force-dynamic";
@@ -45,6 +46,9 @@ export default async function Noeud({ params }: { params: Promise<{ noeud: strin
           <div><b>{tout.length}</b><span>réponses</span></div>
           <div><b>{fautes.length}</b><span>erreurs</span></div>
         </div>
+
+        <h2 className="titre">Carte, semaine après semaine</h2>
+        <Heatmap par="semaine" mesures={tout} lignes={[...(enfants.length ? enfants.map(e => ({ id: e.id, nom: e.nom, niveau: 1, href: `/suivi/${e.id}`, test: (m: Mesure) => !!m.noeud && sous(e.id).includes(m.noeud) })) : comps.map(c => ({ id: c, nom: lib[c] ?? c, niveau: 1, test: (m: Mesure) => m.competence === c }))) as Ligne[], { id: id, nom: "Ensemble", niveau: 0, test: () => true }]} />
 
         <h2 className="titre">Semaine après semaine</h2>
         <div className="colonnes">

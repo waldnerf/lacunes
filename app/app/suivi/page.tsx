@@ -3,6 +3,8 @@ import Accueil from "../Accueil";
 import Rang from "../enfant/Rang";
 import { estParent } from "@/lib/auth";
 import { historique, type Score } from "@/lib/historique";
+import { mesures, taxonomie } from "@/lib/mesures";
+import Heatmap, { type Ligne } from "./Heatmap";
 
 export const dynamic = "force-dynamic";
 const pct = (s?: Score) => (s?.n ? Math.round((100 * s.j) / s.n) : null);
@@ -16,6 +18,9 @@ export default async function Suivi() {
   const jours = semaines.reduce((a, s) => a + s.jours.filter(j => j.etat === "fini").length, 0);
   const faits = semaines.reduce((a, s) => a + s.score.n, 0);
   const recentes = [...semaines].reverse();
+  const mm = await mesures(), taxo = taxonomie();
+  const sous = (k: string): string[] => [k, ...taxo.filter(x => x.parent === k).flatMap(x => sous(x.id))];
+  const lignes: Ligne[] = taxo.filter(n => !n.parent).flatMap(d => [{ id: d.id, nom: d.nom, niveau: 0, href: `/suivi/${d.id}`, test: (m: any) => !!m.noeud && sous(d.id).includes(m.noeud) } as Ligne, ...taxo.filter(x => x.parent === d.id).map(t => ({ id: t.id, nom: t.nom, niveau: 1, href: `/suivi/${t.id}`, test: (m: any) => !!m.noeud && sous(t.id).includes(m.noeud) } as Ligne))]);
 
   return (
     <main className="wrap">
@@ -27,6 +32,10 @@ export default async function Suivi() {
         <div><b>{faits}</b><span>exercices corrigés</span></div>
         <div><b>{justes}</b><span>bonnes réponses</span></div>
       </div>
+
+      <h2 className="titre">Ma carte des progrès</h2>
+      <p className="sub">Chaque ligne est une notion, chaque colonne une semaine. Touche une notion pour la détailler, ou une semaine pour voir ses jours.</p>
+      <Heatmap par="semaine" lignes={lignes} mesures={mm} />
 
       <h2 className="titre">Mon activité, par semaine</h2>
       {recentes.map(s => (

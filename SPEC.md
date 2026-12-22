@@ -62,7 +62,7 @@ Classé **P3 (socle)** : prioritaire s'il est en échec, car il conditionne la s
 | 4. Dictée flash | 4 min | 2 ou 3 phrases, 25 à 40 mots, qui réutilisent la quinzaine |
 | 5. Correction | 3 min | Correction avec le parent, mots ratés ajoutés à la boîte Leitner |
 
-**Règle v1.7 : une dictée par jour, tous les jours** (au moins une, bloc `P-DICT` avec `audio: true`, §9.5), même les jours sans « Dictée flash » prévue. La dictée du jour réutilise les formes travaillées ce jour-là.
+**Règle v1.7 : une dictée par jour, tous les jours** (au moins une, bloc `P-DICT` avec `audio: true`, §9.5), même les jours sans « Dictée flash » prévue. Exception : un jour déjà fait quand la règle s'applique (Q01, jour 1) n'est pas rouvert. La dictée du jour réutilise les formes travaillées ce jour-là.
 
 J7 = **séance ludique** (même durée) : défi dictée chronométrée, quiz oral, jeu de cartes de conjugaison.
 J14 = **bilan** (20 min, sans aide) + 5 min de ceinture et carte de progression.
