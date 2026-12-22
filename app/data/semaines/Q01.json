@@ -1024,12 +1024,12 @@
   },
   {
    "jour": 2,
-   "titre": "Deuxième groupe : -ir (finir)",
+   "titre": "Mélange des groupes : finir, prendre, lever, être, se laver",
    "themes": [
     "mix"
    ],
    "consignes_parent": [
-    "Rappel (3 min, de mémoire) : demande à l’enfant la règle du jour, puis vérifie avec la fiche du cahier (E6). Terminaisons du 2e groupe : -is, -is, -it, -issons, -issez, -issent. On entend « iss » au pluriel.",
+    "Rappel (3 min, de mémoire) : demande à l’enfant les règles des verbes du jour, puis vérifie avec la fiche du cahier. 2e groupe : -is, -is, -it, -issons, -issez, -issent (on entend « iss » au pluriel). verbes en -dre : au singulier on garde le d (je prends, il prend) ; au pluriel, apprendre fait nous apprenons, ils apprennent, répondre fait nous répondons, ils répondent. e/é devient è au singulier et à ils (je lève) ; jeter et appeler doublent le t et le l (je jette, j’appelle). être, avoir, aller : à connaître par cœur. un verbe pronominal est précédé d’un pronom de la même personne que le sujet (je me, tu te, il se, nous nous, vous vous, ils se).",
     "Séries : l’enfant écrit les 6 formes sans regarder le cahier. Phrases : il dit d’abord à voix haute par quel pronom il remplace le sujet (« les enfants, c’est ils »).",
     "Pas d’aide pendant les exercices : on corrige ensemble à la fin, et on réécrit les formes ratées."
    ],
@@ -1137,292 +1137,388 @@
        "id": "Q01-J2-B1-06"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "choisir",
+       "verbe": "prendre",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "choisis"
+        "prends"
        ],
-       "groupe": "choisir",
+       "groupe": "prendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J2-B1-07"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "choisir",
+       "verbe": "prendre",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "choisis"
+        "prends"
        ],
-       "groupe": "choisir",
+       "groupe": "prendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J2-B1-08"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "choisir",
+       "verbe": "prendre",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "choisit"
+        "prend"
        ],
-       "groupe": "choisir",
+       "groupe": "prendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J2-B1-09"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "choisir",
+       "verbe": "prendre",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "choisissons"
+        "prenons"
        ],
-       "groupe": "choisir",
+       "groupe": "prendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J2-B1-10"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "choisir",
+       "verbe": "prendre",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "choisissez"
+        "prenez"
        ],
-       "groupe": "choisir",
+       "groupe": "prendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J2-B1-11"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "choisir",
+       "verbe": "prendre",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "choisissent"
+        "prennent"
        ],
-       "groupe": "choisir",
+       "groupe": "prendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J2-B1-12"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "grandir",
+       "verbe": "lever",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "grandis"
+        "lève"
        ],
-       "groupe": "grandir",
+       "groupe": "lever",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J2-B1-13"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "grandir",
+       "verbe": "lever",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "grandis"
+        "lèves"
        ],
-       "groupe": "grandir",
+       "groupe": "lever",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J2-B1-14"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "grandir",
+       "verbe": "lever",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "grandit"
+        "lève"
        ],
-       "groupe": "grandir",
+       "groupe": "lever",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J2-B1-15"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "grandir",
+       "verbe": "lever",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "grandissons"
+        "levons"
        ],
-       "groupe": "grandir",
+       "groupe": "lever",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J2-B1-16"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "grandir",
+       "verbe": "lever",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "grandissez"
+        "levez"
        ],
-       "groupe": "grandir",
+       "groupe": "lever",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J2-B1-17"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "grandir",
+       "verbe": "lever",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "grandissent"
+        "lèvent"
        ],
-       "groupe": "grandir",
+       "groupe": "lever",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J2-B1-18"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "réussir",
+       "verbe": "être",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "réussis"
+        "suis"
        ],
-       "groupe": "réussir",
+       "groupe": "être",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J2-B1-19"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "réussir",
+       "verbe": "être",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "réussis"
+        "es"
        ],
-       "groupe": "réussir",
+       "groupe": "être",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J2-B1-20"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "réussir",
+       "verbe": "être",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "réussit"
+        "est"
        ],
-       "groupe": "réussir",
+       "groupe": "être",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J2-B1-21"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "réussir",
+       "verbe": "être",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "réussissons"
+        "sommes"
        ],
-       "groupe": "réussir",
+       "groupe": "être",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J2-B1-22"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "réussir",
+       "verbe": "être",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "réussissez"
+        "êtes"
        ],
-       "groupe": "réussir",
+       "groupe": "être",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J2-B1-23"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "réussir",
+       "verbe": "être",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "réussissent"
+        "sont"
        ],
-       "groupe": "réussir",
+       "groupe": "être",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J2-B1-24"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "se laver",
+       "temps": "present",
+       "personne": "je",
+       "reponses": [
+        "me lave"
+       ],
+       "groupe": "se laver",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.PRON",
+       "id": "Q01-J2-B1-25"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "se laver",
+       "temps": "present",
+       "personne": "tu",
+       "reponses": [
+        "te laves"
+       ],
+       "groupe": "se laver",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.PRON",
+       "id": "Q01-J2-B1-26"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "se laver",
+       "temps": "present",
+       "personne": "il",
+       "reponses": [
+        "se lave"
+       ],
+       "groupe": "se laver",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.PRON",
+       "id": "Q01-J2-B1-27"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "se laver",
+       "temps": "present",
+       "personne": "nous",
+       "reponses": [
+        "nous lavons"
+       ],
+       "groupe": "se laver",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.PRON",
+       "id": "Q01-J2-B1-28"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "se laver",
+       "temps": "present",
+       "personne": "vous",
+       "reponses": [
+        "vous lavez"
+       ],
+       "groupe": "se laver",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.PRON",
+       "id": "Q01-J2-B1-29"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TAB",
+       "verbe": "se laver",
+       "temps": "present",
+       "personne": "ils",
+       "reponses": [
+        "se lavent"
+       ],
+       "groupe": "se laver",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.PRON",
+       "id": "Q01-J2-B1-30"
       }
      ]
     },
@@ -1451,16 +1547,136 @@
        "competence": "V-PR2",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les chevaliers ___ au chef de l’équipe.",
+       "enonce": "Ton frère et toi ___ vite chaque année.",
        "reponses": [
-        "obéissent"
+        "grandissez"
        ],
-       "aide": "obéir",
-       "justification": "Les chevaliers = ils / elles → obéissent",
+       "aide": "grandir",
+       "justification": "Ton frère et toi = vous → grandissez",
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.IR",
        "id": "Q01-J2-B2-02"
+      },
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Mon frère et moi ___ un livre à la bibliothèque.",
+       "reponses": [
+        "choisissons"
+       ],
+       "aide": "choisir",
+       "justification": "Mon frère et moi = nous → choisissons",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J2-B2-03"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Mon frère et moi ___ une poésie par cœur.",
+       "reponses": [
+        "apprenons"
+       ],
+       "aide": "apprendre",
+       "justification": "Mon frère et moi = nous → apprenons",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J2-B2-04"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ le train sur le quai.",
+       "reponses": [
+        "attends"
+       ],
+       "aide": "attendre",
+       "justification": "Tu = tu → attends",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J2-B2-05"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les enfants ___ une poésie par cœur.",
+       "reponses": [
+        "apprennent"
+       ],
+       "aide": "apprendre",
+       "justification": "Les enfants = ils / elles → apprennent",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J2-B2-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ton frère et toi ___ un papier dans la poubelle.",
+       "reponses": [
+        "jetez"
+       ],
+       "aide": "jeter",
+       "justification": "Ton frère et toi = vous → jetez",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J2-B2-07"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Pierre et Léa ___ du pain à la boulangerie.",
+       "reponses": [
+        "achètent"
+       ],
+       "aide": "acheter",
+       "justification": "Pierre et Léa = ils / elles → achètent",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J2-B2-08"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ma sœur ___ une lettre à un ami.",
+       "reponses": [
+        "envoie"
+       ],
+       "aide": "envoyer",
+       "justification": "Ma sœur = il / elle / on → envoie",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.YER",
+       "id": "Q01-J2-B2-09"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ autour du stade.",
+       "reponses": [
+        "cours"
+       ],
+       "aide": "courir",
+       "justification": "Tu = tu → cours",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IRR",
+       "id": "Q01-J2-B2-10"
       },
       {
        "competence": "V-PR1",
@@ -1475,142 +1691,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.ER",
-       "id": "Q01-J2-B2-03"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Tu ___ une soupe à midi.",
-       "reponses": [
-        "manges"
-       ],
-       "aide": "manger",
-       "justification": "Tu = tu → manges",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.CG",
-       "id": "Q01-J2-B2-04"
-      },
-      {
-       "competence": "V-PR2",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Le maître ___ le repas avant les autres.",
-       "reponses": [
-        "finit"
-       ],
-       "aide": "finir",
-       "justification": "Le maître = il / elle / on → finit",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IR",
-       "id": "Q01-J2-B2-05"
-      },
-      {
-       "competence": "V-PR2",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Léa et moi ___ un livre à la bibliothèque.",
-       "reponses": [
-        "choisissons"
-       ],
-       "aide": "choisir",
-       "justification": "Léa et moi = nous → choisissons",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IR",
-       "id": "Q01-J2-B2-06"
-      },
-      {
-       "competence": "V-PR2",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Ton frère et toi ___ vite chaque année.",
-       "reponses": [
-        "grandissez"
-       ],
-       "aide": "grandir",
-       "justification": "Ton frère et toi = vous → grandissez",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IR",
-       "id": "Q01-J2-B2-07"
-      },
-      {
-       "competence": "V-PR2",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Les élèves ___ le saut sans aide.",
-       "reponses": [
-        "réussissent"
-       ],
-       "aide": "réussir",
-       "justification": "Les élèves = ils / elles → réussissent",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IR",
-       "id": "Q01-J2-B2-08"
-      },
-      {
-       "competence": "V-PR2",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Je ___ le seau d’eau.",
-       "reponses": [
-        "remplis"
-       ],
-       "aide": "remplir",
-       "justification": "Je = je → remplis",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IR",
-       "id": "Q01-J2-B2-09"
-      },
-      {
-       "competence": "V-PR2",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Tu ___ au chef de l’équipe.",
-       "reponses": [
-        "obéis"
-       ],
-       "aide": "obéir",
-       "justification": "Tu = tu → obéis",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IR",
-       "id": "Q01-J2-B2-10"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Mon voisin ___ au foot dans la cour.",
-       "reponses": [
-        "joue"
-       ],
-       "aide": "jouer",
-       "justification": "Mon voisin = il / elle / on → joue",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.ER",
        "id": "Q01-J2-B2-11"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Nous ___ une soupe à midi.",
-       "reponses": [
-        "mangeons"
-       ],
-       "aide": "manger",
-       "justification": "Nous = nous → mangeons",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.CG",
-       "id": "Q01-J2-B2-12"
       }
      ]
     },
@@ -1642,90 +1723,90 @@
        "competence": "V-PR2",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Tu {} le saut sans aide.",
+       "enonce": "On {} un livre à la bibliothèque.",
        "options": [
-        "réussis",
-        "réussit"
+        "choisit",
+        "choisissent"
        ],
        "reponses": [
-        "réussis"
+        "choisit"
        ],
-       "justification": "Tu = tu → réussis",
+       "justification": "On = il / elle → choisit",
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.IR",
        "id": "Q01-J2-B3-02"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Léa et moi {} le seau d’eau.",
+       "enonce": "Les élèves {} le train sur le quai.",
        "options": [
-        "remplissons",
-        "remplissez"
+        "attendent",
+        "attend"
        ],
        "reponses": [
-        "remplissons"
+        "attendent"
        ],
-       "justification": "Léa et moi = nous → remplissons",
+       "justification": "Les élèves = ils / elles → attendent",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J2-B3-03"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Les élèves {} au chef de l’équipe.",
+       "enonce": "On {} le bus devant l’école.",
        "options": [
-        "obéissent",
-        "obéit"
+        "prend",
+        "prennent"
        ],
        "reponses": [
-        "obéissent"
+        "prend"
        ],
-       "justification": "Les élèves = ils / elles → obéissent",
+       "justification": "On = il / elle → prend",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J2-B3-04"
       },
       {
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Toi et ton ami {} au foot dans la cour.",
+       "enonce": "Les élèves {} la table après le repas.",
        "options": [
-        "jouez",
-        "jouons"
+        "nettoient",
+        "nettoie"
        ],
        "reponses": [
-        "jouez"
+        "nettoient"
        ],
-       "justification": "Toi et ton ami = vous → jouez",
+       "justification": "Les élèves = ils / elles → nettoient",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.ER",
+       "noeud": "V.PRES.YER",
        "id": "Q01-J2-B3-05"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "On {} une soupe à midi.",
+       "enonce": "Je {} à la maison ce soir.",
        "options": [
-        "mange",
-        "mangent"
+        "suis",
+        "est"
        ],
        "reponses": [
-        "mange"
+        "suis"
        ],
-       "justification": "On = il / elle → mange",
+       "justification": "Je = je → suis",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.CG",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J2-B3-06"
       }
      ]
@@ -2018,7 +2099,7 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Les élèves finissent leur travail. Nous choisissons un livre à la bibliothèque. Tu grandis vite, et ton frère grossit aussi. Elle réussit tous ses exercices. Vous remplissez le grand panier de pommes.",
+     "texte": "Nous finissons le travail. Tu prends ton cartable, et il va à l'école. Les enfants choisissent un livre. Je me lave les mains. Vous achetez du pain.",
      "lignes": 6,
      "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
      "items": [
@@ -2026,10 +2107,10 @@
        "competence": "V-PR2",
        "format": "P",
        "type": "P-DICT",
-       "cible": "finissent",
+       "cible": "finissons",
        "occurrence": 1,
        "reponses": [
-        "finissent"
+        "finissons"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -2037,41 +2118,41 @@
        "id": "Q01-J2-B7-01"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "P",
        "type": "P-DICT",
-       "cible": "choisissons",
+       "cible": "prends",
        "occurrence": 1,
        "reponses": [
-        "choisissons"
+        "prends"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J2-B7-02"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PRA",
        "format": "P",
        "type": "P-DICT",
-       "cible": "grandis",
+       "cible": "va",
        "occurrence": 1,
        "reponses": [
-        "grandis"
+        "va"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J2-B7-03"
       },
       {
        "competence": "V-PR2",
        "format": "P",
        "type": "P-DICT",
-       "cible": "grossit",
+       "cible": "choisissent",
        "occurrence": 1,
        "reponses": [
-        "grossit"
+        "choisissent"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -2079,41 +2160,41 @@
        "id": "Q01-J2-B7-04"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR3",
        "format": "P",
        "type": "P-DICT",
-       "cible": "réussit",
+       "cible": "lave",
        "occurrence": 1,
        "reponses": [
-        "réussit"
+        "lave"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.PRON",
        "id": "Q01-J2-B7-05"
       },
       {
-       "competence": "V-PR2",
+       "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "remplissez",
+       "cible": "achetez",
        "occurrence": 1,
        "reponses": [
-        "remplissez"
+        "achetez"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J2-B7-06"
       },
       {
        "competence": "G-NB",
        "format": "P",
        "type": "P-DICT",
-       "cible": "pommes",
+       "cible": "enfants",
        "occurrence": 1,
        "reponses": [
-        "pommes"
+        "enfants"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -2126,12 +2207,12 @@
   },
   {
    "jour": 3,
-   "titre": "Troisième groupe : verbes en -dre",
+   "titre": "Mélange des groupes : choisir, apprendre, préférer, avoir",
    "themes": [
     "mix"
    ],
    "consignes_parent": [
-    "Rappel (3 min, de mémoire) : demande à l’enfant la règle du jour, puis vérifie avec la fiche du cahier (E8). Au singulier, on garde le d : je prends, tu prends, il prend. Au pluriel : comme apprendre (nous apprenons, ils apprennent : on perd le d et on double le n) ou comme répondre (nous répondons, ils répondent : on garde le d).",
+    "Rappel (3 min, de mémoire) : demande à l’enfant les règles des verbes du jour, puis vérifie avec la fiche du cahier. 2e groupe : -is, -is, -it, -issons, -issez, -issent (on entend « iss » au pluriel). verbes en -dre : au singulier on garde le d (je prends, il prend) ; au pluriel, apprendre fait nous apprenons, ils apprennent, répondre fait nous répondons, ils répondent. e/é devient è au singulier et à ils (je lève) ; jeter et appeler doublent le t et le l (je jette, j’appelle). être, avoir, aller : à connaître par cœur.",
     "Séries : l’enfant écrit les 6 formes sans regarder le cahier. Phrases : il dit d’abord à voix haute par quel pronom il remplace le sujet (« les enfants, c’est ils »).",
     "Pas d’aide pendant les exercices : on corrige ensemble à la fin, et on réécrit les formes ratées."
    ],
@@ -2143,99 +2224,99 @@
      "id": "B1",
      "items": [
       {
-       "competence": "V-PR3",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "prendre",
+       "verbe": "choisir",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "prends"
+        "choisis"
        ],
-       "groupe": "prendre",
+       "groupe": "choisir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J3-B1-01"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "prendre",
+       "verbe": "choisir",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "prends"
+        "choisis"
        ],
-       "groupe": "prendre",
+       "groupe": "choisir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J3-B1-02"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "prendre",
+       "verbe": "choisir",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "prend"
+        "choisit"
        ],
-       "groupe": "prendre",
+       "groupe": "choisir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J3-B1-03"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "prendre",
+       "verbe": "choisir",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "prenons"
+        "choisissons"
        ],
-       "groupe": "prendre",
+       "groupe": "choisir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J3-B1-04"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "prendre",
+       "verbe": "choisir",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "prenez"
+        "choisissez"
        ],
-       "groupe": "prendre",
+       "groupe": "choisir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J3-B1-05"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "prendre",
+       "verbe": "choisir",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "prennent"
+        "choisissent"
        ],
-       "groupe": "prendre",
+       "groupe": "choisir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J3-B1-06"
       },
       {
@@ -2335,195 +2416,195 @@
        "id": "Q01-J3-B1-12"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "entendre",
+       "verbe": "préférer",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "entends"
+        "préfère"
        ],
-       "groupe": "entendre",
+       "groupe": "préférer",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J3-B1-13"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "entendre",
+       "verbe": "préférer",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "entends"
+        "préfères"
        ],
-       "groupe": "entendre",
+       "groupe": "préférer",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J3-B1-14"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "entendre",
+       "verbe": "préférer",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "entend"
+        "préfère"
        ],
-       "groupe": "entendre",
+       "groupe": "préférer",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J3-B1-15"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "entendre",
+       "verbe": "préférer",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "entendons"
+        "préférons"
        ],
-       "groupe": "entendre",
+       "groupe": "préférer",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J3-B1-16"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "entendre",
+       "verbe": "préférer",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "entendez"
+        "préférez"
        ],
-       "groupe": "entendre",
+       "groupe": "préférer",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J3-B1-17"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "entendre",
+       "verbe": "préférer",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "entendent"
+        "préfèrent"
        ],
-       "groupe": "entendre",
+       "groupe": "préférer",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J3-B1-18"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "répondre",
+       "verbe": "avoir",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "réponds"
+        "ai"
        ],
-       "groupe": "répondre",
+       "groupe": "avoir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J3-B1-19"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "répondre",
+       "verbe": "avoir",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "réponds"
+        "as"
        ],
-       "groupe": "répondre",
+       "groupe": "avoir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J3-B1-20"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "répondre",
+       "verbe": "avoir",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "répond"
+        "a"
        ],
-       "groupe": "répondre",
+       "groupe": "avoir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J3-B1-21"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "répondre",
+       "verbe": "avoir",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "répondons"
+        "avons"
        ],
-       "groupe": "répondre",
+       "groupe": "avoir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J3-B1-22"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "répondre",
+       "verbe": "avoir",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "répondez"
+        "avez"
        ],
-       "groupe": "répondre",
+       "groupe": "avoir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J3-B1-23"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "répondre",
+       "verbe": "avoir",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "répondent"
+        "ont"
        ],
-       "groupe": "répondre",
+       "groupe": "avoir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J3-B1-24"
       }
      ]
@@ -2534,6 +2615,36 @@
      "consigne": "Remplace le sujet par un pronom (je, tu, il, elle, nous, vous, ils, elles), puis écris le verbe au présent.",
      "id": "B2",
      "items": [
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les chevaliers ___ au chef de l’équipe.",
+       "reponses": [
+        "obéissent"
+       ],
+       "aide": "obéir",
+       "justification": "Les chevaliers = ils / elles → obéissent",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J3-B2-01"
+      },
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les élèves ___ le saut sans aide.",
+       "reponses": [
+        "réussissent"
+       ],
+       "aide": "réussir",
+       "justification": "Les élèves = ils / elles → réussissent",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J3-B2-02"
+      },
       {
        "competence": "V-PR3",
        "format": "C",
@@ -2547,52 +2658,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.DRE",
-       "id": "Q01-J3-B2-01"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Tu ___ des gâteaux au marché.",
-       "reponses": [
-        "vends"
-       ],
-       "aide": "vendre",
-       "justification": "Tu = tu → vends",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J3-B2-02"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "La petite fille ___ le bus devant l’école.",
-       "reponses": [
-        "prend"
-       ],
-       "aide": "prendre",
-       "justification": "La petite fille = il / elle / on → prend",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
        "id": "Q01-J3-B2-03"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Mon frère et moi ___ une poésie par cœur.",
-       "reponses": [
-        "apprenons"
-       ],
-       "aide": "apprendre",
-       "justification": "Mon frère et moi = nous → apprenons",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J3-B2-04"
       },
       {
        "competence": "V-PR3",
@@ -2607,52 +2673,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.DRE",
-       "id": "Q01-J3-B2-05"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Ils ___ un bruit dans la cave.",
-       "reponses": [
-        "entendent"
-       ],
-       "aide": "entendre",
-       "justification": "Ils = ils / elles → entendent",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J3-B2-06"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Je ___ à la question du maître.",
-       "reponses": [
-        "réponds"
-       ],
-       "aide": "répondre",
-       "justification": "Je = je → réponds",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J3-B2-07"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Tu ___ le train sur le quai.",
-       "reponses": [
-        "attends"
-       ],
-       "aide": "attendre",
-       "justification": "Tu = tu → attends",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J3-B2-08"
+       "id": "Q01-J3-B2-04"
       },
       {
        "competence": "V-PR3",
@@ -2667,52 +2688,97 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.DRE",
+       "id": "Q01-J3-B2-05"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les chevaliers ___ le bus devant l’école.",
+       "reponses": [
+        "prennent"
+       ],
+       "aide": "prendre",
+       "justification": "Les chevaliers = ils / elles → prennent",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J3-B2-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Mes parents ___ un ami au téléphone.",
+       "reponses": [
+        "appellent"
+       ],
+       "aide": "appeler",
+       "justification": "Mes parents = ils / elles → appellent",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J3-B2-07"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Je ___ un papier dans la poubelle.",
+       "reponses": [
+        "jette"
+       ],
+       "aide": "jeter",
+       "justification": "Je = je → jette",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J3-B2-08"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Vous ___ à la maison ce soir.",
+       "reponses": [
+        "êtes"
+       ],
+       "aide": "être",
+       "justification": "Vous = vous → êtes",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J3-B2-09"
       },
       {
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Léa et moi ___ des gâteaux au marché.",
+       "enonce": "Le gardien ___ les mains avant le repas.",
        "reponses": [
-        "vendons"
+        "se lave"
        ],
-       "aide": "vendre",
-       "justification": "Léa et moi = nous → vendons",
+       "aide": "se laver",
+       "justification": "Le gardien = il / elle / on → se lave",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.PRON",
        "id": "Q01-J3-B2-10"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Vous ___ le bus devant l’école.",
+       "enonce": "Mon voisin ___ au foot dans la cour.",
        "reponses": [
-        "prenez"
+        "joue"
        ],
-       "aide": "prendre",
-       "justification": "Vous = vous → prenez",
+       "aide": "jouer",
+       "justification": "Mon voisin = il / elle / on → joue",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.ER",
        "id": "Q01-J3-B2-11"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Les enfants ___ une poésie par cœur.",
-       "reponses": [
-        "apprennent"
-       ],
-       "aide": "apprendre",
-       "justification": "Les enfants = ils / elles → apprennent",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J3-B2-12"
       }
      ]
     },
@@ -2723,58 +2789,40 @@
      "id": "B3",
      "items": [
       {
-       "competence": "V-PR3",
+       "competence": "V-PR2",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Tu {} un bruit dans la cave.",
+       "enonce": "Tu {} le saut sans aide.",
        "options": [
-        "entends",
-        "entend"
+        "réussis",
+        "réussit"
        ],
        "reponses": [
-        "entends"
+        "réussis"
        ],
-       "justification": "Tu = tu → entends",
+       "justification": "Tu = tu → réussis",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J3-B3-01"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR2",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Léa et moi {} à la question du maître.",
+       "enonce": "Le chevalier {} le repas avant les autres.",
        "options": [
-        "répondons",
-        "répondez"
+        "finit",
+        "finissent"
        ],
        "reponses": [
-        "répondons"
+        "finit"
        ],
-       "justification": "Léa et moi = nous → répondons",
+       "justification": "Le chevalier = il / elle → finit",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J3-B3-02"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Les élèves {} le train sur le quai.",
-       "options": [
-        "attendent",
-        "attend"
-       ],
-       "reponses": [
-        "attendent"
-       ],
-       "justification": "Les élèves = ils / elles → attendent",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J3-B3-03"
       },
       {
        "competence": "V-PR3",
@@ -2792,42 +2840,60 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.DRE",
+       "id": "Q01-J3-B3-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Léa et moi {} le chocolat noir.",
+       "options": [
+        "préférons",
+        "préférez"
+       ],
+       "reponses": [
+        "préférons"
+       ],
+       "justification": "Léa et moi = nous → préférons",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
        "id": "Q01-J3-B3-04"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "On {} des gâteaux au marché.",
+       "enonce": "Toi et ton ami {} une lettre à un ami.",
        "options": [
-        "vend",
-        "vendent"
+        "envoyez",
+        "envoyons"
        ],
        "reponses": [
-        "vend"
+        "envoyez"
        ],
-       "justification": "On = il / elle → vend",
+       "justification": "Toi et ton ami = vous → envoyez",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.YER",
        "id": "Q01-J3-B3-05"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Le chevalier {} le bus devant l’école.",
+       "enonce": "Toi et ton ami {} au foot dans la cour.",
        "options": [
-        "prend",
-        "prennent"
+        "jouez",
+        "jouons"
        ],
        "reponses": [
-        "prend"
+        "jouez"
        ],
-       "justification": "Le chevalier = il / elle → prend",
+       "justification": "Toi et ton ami = vous → jouez",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.ER",
        "id": "Q01-J3-B3-06"
       }
      ]
@@ -3134,32 +3200,32 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Les chevaliers attendent le roi. Je descends l'escalier du château. Tu prends ton épée, et nous entendons un bruit. Elle répond à son ami. Vous perdez votre temps.",
+     "texte": "Elle grandit vite. Tu attends le bus avec nous. Je jette la balle, et tu la rattrapes. Les élèves sont en retard. Nous mangeons une pomme.",
      "lignes": 6,
      "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
      "items": [
       {
-       "competence": "V-PR3",
+       "competence": "V-PR2",
        "format": "P",
        "type": "P-DICT",
-       "cible": "attendent",
+       "cible": "grandit",
        "occurrence": 1,
        "reponses": [
-        "attendent"
+        "grandit"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J3-B7-01"
       },
       {
        "competence": "V-PR3",
        "format": "P",
        "type": "P-DICT",
-       "cible": "descends",
+       "cible": "attends",
        "occurrence": 1,
        "reponses": [
-        "descends"
+        "attends"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -3167,74 +3233,60 @@
        "id": "Q01-J3-B7-02"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "prends",
+       "cible": "jette",
        "occurrence": 1,
        "reponses": [
-        "prends"
+        "jette"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J3-B7-03"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "entendons",
+       "cible": "rattrapes",
        "occurrence": 1,
        "reponses": [
-        "entendons"
+        "rattrapes"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.ER",
        "id": "Q01-J3-B7-04"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PRA",
        "format": "P",
        "type": "P-DICT",
-       "cible": "répond",
+       "cible": "sont",
        "occurrence": 1,
        "reponses": [
-        "répond"
+        "sont"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J3-B7-05"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "perdez",
+       "cible": "mangeons",
        "occurrence": 1,
        "reponses": [
-        "perdez"
+        "mangeons"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
+       "noeud": "V.PRES.CG",
        "id": "Q01-J3-B7-06"
-      },
-      {
-       "competence": "G-NB",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "chevaliers",
-       "occurrence": 1,
-       "reponses": [
-        "chevaliers"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q01-J3-B7-07"
       }
      ]
     }
@@ -3242,12 +3294,12 @@
   },
   {
    "jour": 4,
-   "titre": "Radical qui change : è, double consonne, -yer",
+   "titre": "Mélange des groupes : grandir, entendre, jeter, aller",
    "themes": [
     "mix"
    ],
    "consignes_parent": [
-    "Rappel (3 min, de mémoire) : demande à l’enfant la règle du jour, puis vérifie avec la fiche du cahier (E9, E10). e / é devient è aux personnes du singulier et à ils (je lève, ils lèvent). Jeter et appeler doublent le t / le l (je jette, j’appelle). Les verbes en -yer changent y en i, sauf à nous et vous (je nettoie, nous nettoyons).",
+    "Rappel (3 min, de mémoire) : demande à l’enfant les règles des verbes du jour, puis vérifie avec la fiche du cahier. 2e groupe : -is, -is, -it, -issons, -issez, -issent (on entend « iss » au pluriel). verbes en -dre : au singulier on garde le d (je prends, il prend) ; au pluriel, apprendre fait nous apprenons, ils apprennent, répondre fait nous répondons, ils répondent. e/é devient è au singulier et à ils (je lève) ; jeter et appeler doublent le t et le l (je jette, j’appelle). être, avoir, aller : à connaître par cœur.",
     "Séries : l’enfant écrit les 6 formes sans regarder le cahier. Phrases : il dit d’abord à voix haute par quel pronom il remplace le sujet (« les enfants, c’est ils »).",
     "Pas d’aide pendant les exercices : on corrige ensemble à la fin, et on réécrit les formes ratées."
    ],
@@ -3259,195 +3311,195 @@
      "id": "B1",
      "items": [
       {
-       "competence": "V-PR1",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "lever",
+       "verbe": "grandir",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "lève"
+        "grandis"
        ],
-       "groupe": "lever",
+       "groupe": "grandir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J4-B1-01"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "lever",
+       "verbe": "grandir",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "lèves"
+        "grandis"
        ],
-       "groupe": "lever",
+       "groupe": "grandir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J4-B1-02"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "lever",
+       "verbe": "grandir",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "lève"
+        "grandit"
        ],
-       "groupe": "lever",
+       "groupe": "grandir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J4-B1-03"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "lever",
+       "verbe": "grandir",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "levons"
+        "grandissons"
        ],
-       "groupe": "lever",
+       "groupe": "grandir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J4-B1-04"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "lever",
+       "verbe": "grandir",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "levez"
+        "grandissez"
        ],
-       "groupe": "lever",
+       "groupe": "grandir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J4-B1-05"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "lever",
+       "verbe": "grandir",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "lèvent"
+        "grandissent"
        ],
-       "groupe": "lever",
+       "groupe": "grandir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J4-B1-06"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "préférer",
+       "verbe": "entendre",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "préfère"
+        "entends"
        ],
-       "groupe": "préférer",
+       "groupe": "entendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J4-B1-07"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "préférer",
+       "verbe": "entendre",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "préfères"
+        "entends"
        ],
-       "groupe": "préférer",
+       "groupe": "entendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J4-B1-08"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "préférer",
+       "verbe": "entendre",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "préfère"
+        "entend"
        ],
-       "groupe": "préférer",
+       "groupe": "entendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J4-B1-09"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "préférer",
+       "verbe": "entendre",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "préférons"
+        "entendons"
        ],
-       "groupe": "préférer",
+       "groupe": "entendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J4-B1-10"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "préférer",
+       "verbe": "entendre",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "préférez"
+        "entendez"
        ],
-       "groupe": "préférer",
+       "groupe": "entendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J4-B1-11"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "préférer",
+       "verbe": "entendre",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "préfèrent"
+        "entendent"
        ],
-       "groupe": "préférer",
+       "groupe": "entendre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J4-B1-12"
       },
       {
@@ -3547,99 +3599,99 @@
        "id": "Q01-J4-B1-18"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "appeler",
+       "verbe": "aller",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "appelle"
+        "vais"
        ],
-       "groupe": "appeler",
+       "groupe": "aller",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J4-B1-19"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "appeler",
+       "verbe": "aller",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "appelles"
+        "vas"
        ],
-       "groupe": "appeler",
+       "groupe": "aller",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J4-B1-20"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "appeler",
+       "verbe": "aller",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "appelle"
+        "va"
        ],
-       "groupe": "appeler",
+       "groupe": "aller",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J4-B1-21"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "appeler",
+       "verbe": "aller",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "appelons"
+        "allons"
        ],
-       "groupe": "appeler",
+       "groupe": "aller",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J4-B1-22"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "appeler",
+       "verbe": "aller",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "appelez"
+        "allez"
        ],
-       "groupe": "appeler",
+       "groupe": "aller",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J4-B1-23"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "appeler",
+       "verbe": "aller",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "appellent"
+        "vont"
        ],
-       "groupe": "appeler",
+       "groupe": "aller",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J4-B1-24"
       }
      ]
@@ -3650,6 +3702,81 @@
      "consigne": "Remplace le sujet par un pronom (je, tu, il, elle, nous, vous, ils, elles), puis écris le verbe au présent.",
      "id": "B2",
      "items": [
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le maître ___ le repas avant les autres.",
+       "reponses": [
+        "finit"
+       ],
+       "aide": "finir",
+       "justification": "Le maître = il / elle / on → finit",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J4-B2-01"
+      },
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Je ___ le seau d’eau.",
+       "reponses": [
+        "remplis"
+       ],
+       "aide": "remplir",
+       "justification": "Je = je → remplis",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.IR",
+       "id": "Q01-J4-B2-02"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ des gâteaux au marché.",
+       "reponses": [
+        "vends"
+       ],
+       "aide": "vendre",
+       "justification": "Tu = tu → vends",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J4-B2-03"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ils ___ un bruit dans la cave.",
+       "reponses": [
+        "entendent"
+       ],
+       "aide": "entendre",
+       "justification": "Ils = ils / elles → entendent",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J4-B2-04"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Léa et moi ___ des gâteaux au marché.",
+       "reponses": [
+        "vendons"
+       ],
+       "aide": "vendre",
+       "justification": "Léa et moi = nous → vendons",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J4-B2-05"
+      },
       {
        "competence": "V-PR1",
        "format": "C",
@@ -3663,52 +3790,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B2-01"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Nous ___ du pain à la boulangerie.",
-       "reponses": [
-        "achetons"
-       ],
-       "aide": "acheter",
-       "justification": "Nous = nous → achetons",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B2-02"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Ton frère et toi ___ un papier dans la poubelle.",
-       "reponses": [
-        "jetez"
-       ],
-       "aide": "jeter",
-       "justification": "Ton frère et toi = vous → jetez",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B2-03"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Mes parents ___ un ami au téléphone.",
-       "reponses": [
-        "appellent"
-       ],
-       "aide": "appeler",
-       "justification": "Mes parents = ils / elles → appellent",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B2-04"
+       "id": "Q01-J4-B2-06"
       },
       {
        "competence": "V-PR1",
@@ -3723,97 +3805,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B2-05"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Tu ___ la table après le repas.",
-       "reponses": [
-        "nettoies"
-       ],
-       "aide": "nettoyer",
-       "justification": "Tu = tu → nettoies",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.YER",
-       "id": "Q01-J4-B2-06"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Ma sœur ___ une lettre à un ami.",
-       "reponses": [
-        "envoie"
-       ],
-       "aide": "envoyer",
-       "justification": "Ma sœur = il / elle / on → envoie",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.YER",
        "id": "Q01-J4-B2-07"
-      },
-      {
-       "competence": "V-PR2",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Mon frère et moi ___ un livre à la bibliothèque.",
-       "reponses": [
-        "choisissons"
-       ],
-       "aide": "choisir",
-       "justification": "Mon frère et moi = nous → choisissons",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IR",
-       "id": "Q01-J4-B2-08"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Toi et ton ami ___ la main pour répondre.",
-       "reponses": [
-        "levez"
-       ],
-       "aide": "lever",
-       "justification": "Toi et ton ami = vous → levez",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B2-09"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Pierre et Léa ___ du pain à la boulangerie.",
-       "reponses": [
-        "achètent"
-       ],
-       "aide": "acheter",
-       "justification": "Pierre et Léa = ils / elles → achètent",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B2-10"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Je ___ un papier dans la poubelle.",
-       "reponses": [
-        "jette"
-       ],
-       "aide": "jeter",
-       "justification": "Je = je → jette",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B2-11"
       },
       {
        "competence": "V-PR1",
@@ -3828,7 +3820,52 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B2-12"
+       "id": "Q01-J4-B2-08"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Elles ___ un chien noir.",
+       "reponses": [
+        "ont"
+       ],
+       "aide": "avoir",
+       "justification": "Elles = ils / elles → ont",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q01-J4-B2-09"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Léa et moi ___ tôt le matin.",
+       "reponses": [
+        "nous levons"
+       ],
+       "aide": "se lever",
+       "justification": "Léa et moi = nous → nous levons",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.PRON",
+       "id": "Q01-J4-B2-10"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ une soupe à midi.",
+       "reponses": [
+        "manges"
+       ],
+       "aide": "manger",
+       "justification": "Tu = tu → manges",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.CG",
+       "id": "Q01-J4-B2-11"
       }
      ]
     },
@@ -3839,76 +3876,58 @@
      "id": "B3",
      "items": [
       {
-       "competence": "V-PR1",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Léa et moi {} le chocolat noir.",
-       "options": [
-        "préférons",
-        "préférez"
-       ],
-       "reponses": [
-        "préférons"
-       ],
-       "justification": "Léa et moi = nous → préférons",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q01-J4-B3-01"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Les élèves {} la table après le repas.",
-       "options": [
-        "nettoient",
-        "nettoie"
-       ],
-       "reponses": [
-        "nettoient"
-       ],
-       "justification": "Les élèves = ils / elles → nettoient",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.YER",
-       "id": "Q01-J4-B3-02"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Toi et ton ami {} une lettre à un ami.",
-       "options": [
-        "envoyez",
-        "envoyons"
-       ],
-       "reponses": [
-        "envoyez"
-       ],
-       "justification": "Toi et ton ami = vous → envoyez",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.YER",
-       "id": "Q01-J4-B3-03"
-      },
-      {
        "competence": "V-PR2",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "On {} un livre à la bibliothèque.",
+       "enonce": "Léa et moi {} le seau d’eau.",
        "options": [
-        "choisit",
-        "choisissent"
+        "remplissons",
+        "remplissez"
        ],
        "reponses": [
-        "choisit"
+        "remplissons"
        ],
-       "justification": "On = il / elle → choisit",
+       "justification": "Léa et moi = nous → remplissons",
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.IR",
-       "id": "Q01-J4-B3-04"
+       "id": "Q01-J4-B3-01"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Tu {} un bruit dans la cave.",
+       "options": [
+        "entends",
+        "entend"
+       ],
+       "reponses": [
+        "entends"
+       ],
+       "justification": "Tu = tu → entends",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J4-B3-02"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "On {} des gâteaux au marché.",
+       "options": [
+        "vend",
+        "vendent"
+       ],
+       "reponses": [
+        "vend"
+       ],
+       "justification": "On = il / elle → vend",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J4-B3-03"
       },
       {
        "competence": "V-PR1",
@@ -3926,24 +3945,42 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
+       "id": "Q01-J4-B3-04"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Les élèves {} à la maison ce soir.",
+       "options": [
+        "sont",
+        "est"
+       ],
+       "reponses": [
+        "sont"
+       ],
+       "justification": "Les élèves = ils / elles → sont",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J4-B3-05"
       },
       {
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Pierre et Léa {} du pain à la boulangerie.",
+       "enonce": "On {} une soupe à midi.",
        "options": [
-        "achètent",
-        "achète"
+        "mange",
+        "mangent"
        ],
        "reponses": [
-        "achètent"
+        "mange"
        ],
-       "justification": "Pierre et Léa = ils / elles → achètent",
+       "justification": "On = il / elle → mange",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.CG",
        "id": "Q01-J4-B3-06"
       }
      ]
@@ -4236,107 +4273,93 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Nous achetons du pain. Tu appelles ton chien, et il jette la balle. Les enfants nettoient la cuisine. Je préfère la soupe chaude. Vous payez la boulangère.",
+     "texte": "Vous réussissez l'exercice. Il répond à sa sœur. Nous nettoyons la cuisine. Tu as un joli chapeau. Elles courent dans le jardin.",
      "lignes": 6,
      "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
      "items": [
       {
-       "competence": "V-PR1",
+       "competence": "V-PR2",
        "format": "P",
        "type": "P-DICT",
-       "cible": "achetons",
+       "cible": "réussissez",
        "occurrence": 1,
        "reponses": [
-        "achetons"
+        "réussissez"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J4-B7-01"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR3",
        "format": "P",
        "type": "P-DICT",
-       "cible": "appelles",
+       "cible": "répond",
        "occurrence": 1,
        "reponses": [
-        "appelles"
+        "répond"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J4-B7-02"
       },
       {
        "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "jette",
+       "cible": "nettoyons",
        "occurrence": 1,
        "reponses": [
-        "jette"
+        "nettoyons"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "V.PRES.YER",
        "id": "Q01-J4-B7-03"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PRA",
        "format": "P",
        "type": "P-DICT",
-       "cible": "nettoient",
+       "cible": "as",
        "occurrence": 1,
        "reponses": [
-        "nettoient"
+        "as"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.YER",
+       "noeud": "V.PRES.AUX",
        "id": "Q01-J4-B7-04"
       },
       {
-       "competence": "V-PR1",
+       "competence": "G-GR",
        "format": "P",
        "type": "P-DICT",
-       "cible": "préfère",
+       "cible": "joli",
        "occurrence": 1,
        "reponses": [
-        "préfère"
+        "joli"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "noeud": "G.GR",
        "id": "Q01-J4-B7-05"
       },
       {
-       "competence": "V-PR1",
+       "competence": "V-PR3",
        "format": "P",
        "type": "P-DICT",
-       "cible": "payez",
+       "cible": "courent",
        "occurrence": 1,
        "reponses": [
-        "payez"
+        "courent"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.YER",
+       "noeud": "V.PRES.IRR",
        "id": "Q01-J4-B7-06"
-      },
-      {
-       "competence": "G-FEMX",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "boulangère",
-       "occurrence": 1,
-       "reponses": [
-        "boulangère"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.FEMX",
-       "id": "Q01-J4-B7-07"
       }
      ]
     }
@@ -4344,12 +4367,12 @@
   },
   {
    "jour": 5,
-   "titre": "Mélange : être, avoir, aller, courir, pronominaux",
+   "titre": "Mélange des groupes : réussir, répondre, appeler, courir",
    "themes": [
     "mix"
    ],
    "consignes_parent": [
-    "Rappel (3 min, de mémoire) : demande à l’enfant la règle du jour, puis vérifie avec la fiche du cahier (E6, E11). Être, avoir, aller : à connaître par cœur. Un verbe pronominal est toujours précédé d’un pronom de la même personne que le sujet : je me, tu te, il se, nous nous, vous vous, ils se.",
+    "Rappel (3 min, de mémoire) : demande à l’enfant les règles des verbes du jour, puis vérifie avec la fiche du cahier. 2e groupe : -is, -is, -it, -issons, -issez, -issent (on entend « iss » au pluriel). verbes en -dre : au singulier on garde le d (je prends, il prend) ; au pluriel, apprendre fait nous apprenons, ils apprennent, répondre fait nous répondons, ils répondent. e/é devient è au singulier et à ils (je lève) ; jeter et appeler doublent le t et le l (je jette, j’appelle). courir : je cours, nous courons, ils courent.",
     "Séries : l’enfant écrit les 6 formes sans regarder le cahier. Phrases : il dit d’abord à voix haute par quel pronom il remplace le sujet (« les enfants, c’est ils »).",
     "Pas d’aide pendant les exercices : on corrige ensemble à la fin, et on réécrit les formes ratées."
    ],
@@ -4361,291 +4384,291 @@
      "id": "B1",
      "items": [
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "être",
+       "verbe": "réussir",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "suis"
+        "réussis"
        ],
-       "groupe": "être",
+       "groupe": "réussir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B1-01"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "être",
+       "verbe": "réussir",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "es"
+        "réussis"
        ],
-       "groupe": "être",
+       "groupe": "réussir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B1-02"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "être",
+       "verbe": "réussir",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "est"
+        "réussit"
        ],
-       "groupe": "être",
+       "groupe": "réussir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B1-03"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "être",
+       "verbe": "réussir",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "sommes"
+        "réussissons"
        ],
-       "groupe": "être",
+       "groupe": "réussir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B1-04"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "être",
+       "verbe": "réussir",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "êtes"
+        "réussissez"
        ],
-       "groupe": "être",
+       "groupe": "réussir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B1-05"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "être",
+       "verbe": "réussir",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "sont"
+        "réussissent"
        ],
-       "groupe": "être",
+       "groupe": "réussir",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B1-06"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "avoir",
+       "verbe": "répondre",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "ai"
+        "réponds"
        ],
-       "groupe": "avoir",
+       "groupe": "répondre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J5-B1-07"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "avoir",
+       "verbe": "répondre",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "as"
+        "réponds"
        ],
-       "groupe": "avoir",
+       "groupe": "répondre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J5-B1-08"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "avoir",
+       "verbe": "répondre",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "a"
+        "répond"
        ],
-       "groupe": "avoir",
+       "groupe": "répondre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J5-B1-09"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "avoir",
+       "verbe": "répondre",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "avons"
+        "répondons"
        ],
-       "groupe": "avoir",
+       "groupe": "répondre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J5-B1-10"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "avoir",
+       "verbe": "répondre",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "avez"
+        "répondez"
        ],
-       "groupe": "avoir",
+       "groupe": "répondre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J5-B1-11"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR3",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "avoir",
+       "verbe": "répondre",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "ont"
+        "répondent"
        ],
-       "groupe": "avoir",
+       "groupe": "répondre",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J5-B1-12"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "aller",
+       "verbe": "appeler",
        "temps": "present",
        "personne": "je",
        "reponses": [
-        "vais"
+        "appelle"
        ],
-       "groupe": "aller",
+       "groupe": "appeler",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J5-B1-13"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "aller",
+       "verbe": "appeler",
        "temps": "present",
        "personne": "tu",
        "reponses": [
-        "vas"
+        "appelles"
        ],
-       "groupe": "aller",
+       "groupe": "appeler",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J5-B1-14"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "aller",
+       "verbe": "appeler",
        "temps": "present",
        "personne": "il",
        "reponses": [
-        "va"
+        "appelle"
        ],
-       "groupe": "aller",
+       "groupe": "appeler",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J5-B1-15"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "aller",
+       "verbe": "appeler",
        "temps": "present",
        "personne": "nous",
        "reponses": [
-        "allons"
+        "appelons"
        ],
-       "groupe": "aller",
+       "groupe": "appeler",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J5-B1-16"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "aller",
+       "verbe": "appeler",
        "temps": "present",
        "personne": "vous",
        "reponses": [
-        "allez"
+        "appelez"
        ],
-       "groupe": "aller",
+       "groupe": "appeler",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J5-B1-17"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TAB",
-       "verbe": "aller",
+       "verbe": "appeler",
        "temps": "present",
        "personne": "ils",
        "reponses": [
-        "vont"
+        "appellent"
        ],
-       "groupe": "aller",
+       "groupe": "appeler",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J5-B1-18"
       },
       {
@@ -4743,102 +4766,6 @@
        "difficulte": 2,
        "noeud": "V.PRES.IRR",
        "id": "Q01-J5-B1-24"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TAB",
-       "verbe": "se laver",
-       "temps": "present",
-       "personne": "je",
-       "reponses": [
-        "me lave"
-       ],
-       "groupe": "se laver",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.PRON",
-       "id": "Q01-J5-B1-25"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TAB",
-       "verbe": "se laver",
-       "temps": "present",
-       "personne": "tu",
-       "reponses": [
-        "te laves"
-       ],
-       "groupe": "se laver",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.PRON",
-       "id": "Q01-J5-B1-26"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TAB",
-       "verbe": "se laver",
-       "temps": "present",
-       "personne": "il",
-       "reponses": [
-        "se lave"
-       ],
-       "groupe": "se laver",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.PRON",
-       "id": "Q01-J5-B1-27"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TAB",
-       "verbe": "se laver",
-       "temps": "present",
-       "personne": "nous",
-       "reponses": [
-        "nous lavons"
-       ],
-       "groupe": "se laver",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.PRON",
-       "id": "Q01-J5-B1-28"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TAB",
-       "verbe": "se laver",
-       "temps": "present",
-       "personne": "vous",
-       "reponses": [
-        "vous lavez"
-       ],
-       "groupe": "se laver",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.PRON",
-       "id": "Q01-J5-B1-29"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TAB",
-       "verbe": "se laver",
-       "temps": "present",
-       "personne": "ils",
-       "reponses": [
-        "se lavent"
-       ],
-       "groupe": "se laver",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.PRON",
-       "id": "Q01-J5-B1-30"
       }
      ]
     },
@@ -4849,34 +4776,124 @@
      "id": "B2",
      "items": [
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Vous ___ à la maison ce soir.",
+       "enonce": "Léa et moi ___ un livre à la bibliothèque.",
        "reponses": [
-        "êtes"
+        "choisissons"
        ],
-       "aide": "être",
-       "justification": "Vous = vous → êtes",
+       "aide": "choisir",
+       "justification": "Léa et moi = nous → choisissons",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B2-01"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Elles ___ un chien noir.",
+       "enonce": "Tu ___ au chef de l’équipe.",
        "reponses": [
-        "ont"
+        "obéis"
        ],
-       "aide": "avoir",
-       "justification": "Elles = ils / elles → ont",
+       "aide": "obéir",
+       "justification": "Tu = tu → obéis",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B2-02"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La petite fille ___ le bus devant l’école.",
+       "reponses": [
+        "prend"
+       ],
+       "aide": "prendre",
+       "justification": "La petite fille = il / elle / on → prend",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J5-B2-03"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Je ___ à la question du maître.",
+       "reponses": [
+        "réponds"
+       ],
+       "aide": "répondre",
+       "justification": "Je = je → réponds",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J5-B2-04"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Vous ___ le bus devant l’école.",
+       "reponses": [
+        "prenez"
+       ],
+       "aide": "prendre",
+       "justification": "Vous = vous → prenez",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J5-B2-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous ___ du pain à la boulangerie.",
+       "reponses": [
+        "achetons"
+       ],
+       "aide": "acheter",
+       "justification": "Nous = nous → achetons",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J5-B2-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Toi et ton ami ___ la main pour répondre.",
+       "reponses": [
+        "levez"
+       ],
+       "aide": "lever",
+       "justification": "Toi et ton ami = vous → levez",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J5-B2-07"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ la table après le repas.",
+       "reponses": [
+        "nettoies"
+       ],
+       "aide": "nettoyer",
+       "justification": "Tu = tu → nettoies",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.YER",
+       "id": "Q01-J5-B2-08"
       },
       {
        "competence": "V-PRA",
@@ -4891,52 +4908,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.AUX",
-       "id": "Q01-J5-B2-03"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Tu ___ autour du stade.",
-       "reponses": [
-        "cours"
-       ],
-       "aide": "courir",
-       "justification": "Tu = tu → cours",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IRR",
-       "id": "Q01-J5-B2-04"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Le gardien ___ les mains avant le repas.",
-       "reponses": [
-        "se lave"
-       ],
-       "aide": "se laver",
-       "justification": "Le gardien = il / elle / on → se lave",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.PRON",
-       "id": "Q01-J5-B2-05"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Léa et moi ___ tôt le matin.",
-       "reponses": [
-        "nous levons"
-       ],
-       "aide": "se lever",
-       "justification": "Léa et moi = nous → nous levons",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.PRON",
-       "id": "Q01-J5-B2-06"
+       "id": "Q01-J5-B2-09"
       },
       {
        "competence": "V-PR3",
@@ -4951,22 +4923,22 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.PRON",
-       "id": "Q01-J5-B2-07"
+       "id": "Q01-J5-B2-10"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les chevaliers ___ le bus devant l’école.",
+       "enonce": "Nous ___ une soupe à midi.",
        "reponses": [
-        "prennent"
+        "mangeons"
        ],
-       "aide": "prendre",
-       "justification": "Les chevaliers = ils / elles → prennent",
+       "aide": "manger",
+       "justification": "Nous = nous → mangeons",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J5-B2-08"
+       "noeud": "V.PRES.CG",
+       "id": "Q01-J5-B2-11"
       }
      ]
     },
@@ -4977,22 +4949,76 @@
      "id": "B3",
      "items": [
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Les élèves {} à la maison ce soir.",
+       "enonce": "Les élèves {} au chef de l’équipe.",
        "options": [
-        "sont",
-        "est"
+        "obéissent",
+        "obéit"
        ],
        "reponses": [
-        "sont"
+        "obéissent"
        ],
-       "justification": "Les élèves = ils / elles → sont",
+       "justification": "Les élèves = ils / elles → obéissent",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B3-01"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Léa et moi {} à la question du maître.",
+       "options": [
+        "répondons",
+        "répondez"
+       ],
+       "reponses": [
+        "répondons"
+       ],
+       "justification": "Léa et moi = nous → répondons",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J5-B3-02"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Le chevalier {} le bus devant l’école.",
+       "options": [
+        "prend",
+        "prennent"
+       ],
+       "reponses": [
+        "prend"
+       ],
+       "justification": "Le chevalier = il / elle → prend",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q01-J5-B3-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Pierre et Léa {} du pain à la boulangerie.",
+       "options": [
+        "achètent",
+        "achète"
+       ],
+       "reponses": [
+        "achètent"
+       ],
+       "justification": "Pierre et Léa = ils / elles → achètent",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J5-B3-04"
       },
       {
        "competence": "V-PRA",
@@ -5010,43 +5036,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.AUX",
-       "id": "Q01-J5-B3-02"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "On {} le bus devant l’école.",
-       "options": [
-        "prend",
-        "prennent"
-       ],
-       "reponses": [
-        "prend"
-       ],
-       "justification": "On = il / elle → prend",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J5-B3-03"
-      },
-      {
-       "competence": "V-PR2",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Le chevalier {} le repas avant les autres.",
-       "options": [
-        "finit",
-        "finissent"
-       ],
-       "reponses": [
-        "finit"
-       ],
-       "justification": "Le chevalier = il / elle → finit",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IR",
-       "id": "Q01-J5-B3-04"
+       "id": "Q01-J5-B3-05"
       },
       {
        "competence": "V-PR1",
@@ -5064,24 +5054,6 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.CG",
-       "id": "Q01-J5-B3-05"
-      },
-      {
-       "competence": "V-PRA",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Je {} à la maison ce soir.",
-       "options": [
-        "suis",
-        "est"
-       ],
-       "reponses": [
-        "suis"
-       ],
-       "justification": "Je = je → suis",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.AUX",
        "id": "Q01-J5-B3-06"
       }
      ]
@@ -5428,121 +5400,93 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Nous sommes en retard. Tu as un beau sac, et il va à l'école. Les élèves courent dans la cour. Je me lave, puis nous nous habillons. Vous êtes prêts, et elles ont faim.",
+     "texte": "Je finis mon livre. Nous apprenons une chanson. Tu préfères la soupe chaude. Ils vont au marché, et ils achètent des fruits. Vous vous habillez vite.",
      "lignes": 6,
      "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
      "items": [
       {
-       "competence": "V-PRA",
+       "competence": "V-PR2",
        "format": "P",
        "type": "P-DICT",
-       "cible": "sommes",
+       "cible": "finis",
        "occurrence": 1,
        "reponses": [
-        "sommes"
+        "finis"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B7-01"
       },
       {
-       "competence": "V-PRA",
+       "competence": "V-PR3",
        "format": "P",
        "type": "P-DICT",
-       "cible": "as",
+       "cible": "apprenons",
        "occurrence": 1,
        "reponses": [
-        "as"
+        "apprenons"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
+       "noeud": "V.PRES.DRE",
        "id": "Q01-J5-B7-02"
       },
       {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "préfères",
+       "occurrence": 1,
+       "reponses": [
+        "préfères"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q01-J5-B7-03"
+      },
+      {
        "competence": "V-PRA",
        "format": "P",
        "type": "P-DICT",
-       "cible": "va",
+       "cible": "vont",
        "occurrence": 1,
        "reponses": [
-        "va"
+        "vont"
        ],
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.AUX",
-       "id": "Q01-J5-B7-03"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "courent",
-       "occurrence": 1,
-       "reponses": [
-        "courent"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.IRR",
        "id": "Q01-J5-B7-04"
       },
       {
-       "competence": "V-PR3",
+       "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "lave",
+       "cible": "achètent",
        "occurrence": 1,
        "reponses": [
-        "lave"
+        "achètent"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.PRON",
+       "noeud": "V.PRES.INST",
        "id": "Q01-J5-B7-05"
       },
       {
        "competence": "V-PR3",
        "format": "P",
        "type": "P-DICT",
-       "cible": "habillons",
+       "cible": "habillez",
        "occurrence": 1,
        "reponses": [
-        "habillons"
+        "habillez"
        ],
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.PRON",
        "id": "Q01-J5-B7-06"
-      },
-      {
-       "competence": "V-PRA",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "êtes",
-       "occurrence": 1,
-       "reponses": [
-        "êtes"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.AUX",
-       "id": "Q01-J5-B7-07"
-      },
-      {
-       "competence": "V-PRA",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "ont",
-       "occurrence": 1,
-       "reponses": [
-        "ont"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.AUX",
-       "id": "Q01-J5-B7-08"
       }
      ]
     }

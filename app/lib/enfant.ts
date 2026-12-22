@@ -52,7 +52,7 @@ export function vueEnfant(sem: any, n: number) {
   return { semaine: sem.semaine ?? sem.quinzaine, titre: sem.titre, jour: j.jour, nbJours: sem.jours.length, titreJour: j.titre, blocs };
 }
 
-const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.mode === "dictee" ? b.nbPhrases + 2 : b.lignes.length);
+const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.mode === "dictee" ? 1 : b.lignes.length);
 
 // Activités (parties) d'un jour avec leur nombre d'écrans
 export function blocsJour(sem: any, n: number): { id: string; titre: string; total: number }[] {

@@ -234,3 +234,8 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .jour-det { margin-top:18px; scroll-margin-top:12px; } .jour-det h3 { font:600 15px var(--sans); margin:0 0 6px; } .jour-det h3 small { font-weight:400; color:var(--g4); margin-left:6px; }
 .pager { display:flex; justify-content:space-between; gap:10px; margin:28px 0; } .pager .btn { flex:0 1 auto; display:inline-flex; width:auto; padding:0 18px; }
 .chaleur thead th a { color:inherit; text-decoration:none; border-bottom:1px solid var(--g3); }
+.dictee { padding:20px 16px; min-height:0; } .aide3 { margin:0 0 14px; font-size:16px; color:var(--g4); line-height:1.45; }
+.dic-ligne { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 0; border-top:1px solid var(--g2); }
+.dic-ligne > span b { display:block; font-size:18px; } .dic-ligne > span small { display:block; margin-top:4px; font-size:13px; color:var(--g4); line-height:1.35; }
+.dic-ligne > div { display:flex; gap:8px; flex:0 0 auto; } .dic-ligne .btn { width:auto; padding:0 16px; white-space:nowrap; }
+.dic-ligne.tout { flex-direction:column; align-items:stretch; border-top:0; padding-top:0; padding-bottom:16px; } .dic-ligne.tout > div .btn { flex:1; }

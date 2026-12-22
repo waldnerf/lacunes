@@ -62,6 +62,8 @@ Classé **P3 (socle)** : prioritaire s'il est en échec, car il conditionne la s
 | 4. Dictée flash | 4 min | 2 ou 3 phrases, 25 à 40 mots, qui réutilisent la quinzaine |
 | 5. Correction | 3 min | Correction avec le parent, mots ratés ajoutés à la boîte Leitner |
 
+**Règle v1.7 : alternance des groupes verbaux** : à partir du 2e jour d’une semaine de drill, chaque jour mélange au moins 3 groupes de verbes (par exemple -ir, -dre, radical qui change, être/avoir/aller), et chaque groupe revient sur au moins 2 jours. Un jour = un seul groupe n’est admis que le premier jour d’introduction.
+
 **Règle v1.7 : une dictée par jour, tous les jours** (au moins une, bloc `P-DICT` avec `audio: true`, §9.5), même les jours sans « Dictée flash » prévue. Exception : un jour déjà fait quand la règle s'applique (Q01, jour 1) n'est pas rouvert. La dictée du jour réutilise les formes travaillées ce jour-là.
 
 J7 = **séance ludique** (même durée) : défi dictée chronométrée, quiz oral, jeu de cartes de conjugaison.
@@ -502,13 +504,16 @@ Le site (`app/`, Next.js) conserve **toutes** les semaines : rien n'est effacé 
 
 Chaque niveau affiche : le score par semaine (une série, un seul axe), un tableau équivalent, et ses enfants directs triés du plus faible au plus fort. Les chiffres sont cohérents d'un niveau à l'autre (la somme des enfants égale le parent). Le niveau 4 est visible de l'enfant (pour retravailler) ; seuls les commentaires d'analyse restent au parent.
 
+**Charte visuelle (v1.7)** : noir et blanc ; **aucun emoji ni pictogramme-caractère** dans l’interface (texte seul ; les seules images sont les rapaces) ; boutons en texte (« Écouter », « Plus lentement »).
+
 ### 9.5 Dictée audio quotidienne (v1.7)
 
 - **Une dictée par jour**, 4 à 6 phrases (25 à 50 mots), qui reprend les formes du jour. Bloc `P-DICT` avec `audio: true`, `texte` et des items P dont la `cible` est un mot du texte (non signalée, §3).
 - **Lecture par la voix du navigateur** (Web Speech, voix française). Le texte n'est jamais dans le HTML : il est demandé à l'ouverture (`/api/enfant/dictee`).
 - **Déroulé** : écouter le texte en entier sans écrire, puis phrase par phrase (ponctuation dite : « virgule », « point »), puis relecture du texte entier.
-- **Écoutes illimitées** ; boutons « ▶ Écouter » et « 🐢 Lentement » (débit réduit). Sans voix française sur l'appareil : message « demande à un adulte de lire ».
+- **Écoutes illimitées** ; boutons « Écouter » et « Plus lentement » (débit réduit). Sans voix française sur l'appareil : message « demande à un adulte de lire ».
 - **Réponse sur papier**, correction par le parent ou avec lui : toucher les mots ratés dans le texte, champ facultatif « il a écrit » (alimente les erreurs précises du §9.4).
+- Écran unique : le texte en entier, puis une ligne par phrase, chacune avec « Écouter » et « Plus lentement » côte à côte. Pas d’indice affiché pour la dictée.
 - Les erreurs de dictée entrent dans les mêmes scores, rangs et tableaux que les autres items.
 
 ---
@@ -600,3 +605,4 @@ Réglés : démarrage le 30/11/2026 ; saisie quotidienne.
 Encore ouverts :
 0. Confirmer la liste T1 du §2.3 (idéalement avec le cahier de leçons). Par défaut, la répartition proposée s'applique.
 1. Alignement sur les leçons en classe : mécanisme `forcer` disponible, non utilisé tant que le parent ne le demande pas.
+2. **(v1.7, à faire) Optimiser pour la tablette Samsung** (écran d’environ 800 px de large, portrait et paysage) : le site est aujourd’hui calé sur une colonne de 640 px, pensée pour le téléphone. À prévoir : largeur de colonne adaptée, cartes de chaleur et tableaux sans défilement horizontal inutile, zones tactiles d’au moins 44 px, lecture audio de la dictée vérifiée sur Chrome Android. Vérifier toutes les pages (enfant, jour, correction, progrès, parent) aux deux orientations.

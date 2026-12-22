@@ -95,7 +95,7 @@ export default function Bilan({ data, res, comps, taxo, perimetre, noeuds, analy
           <small>Analyse de la semaine{analyse.genere_le ? ` · ${analyse.genere_le}` : ""}</small>
           <p>{analyse.resume}</p>
           {analyse.plan?.focus?.length > 0 && <p><b>À travailler ensuite :</b> {analyse.plan.focus.map((id: string) => nom(id)).join(", ")}{analyse.plan.notes ? ` — ${analyse.plan.notes}` : ""}</p>}
-          {(analyse.alertes ?? []).map((a: string, i: number) => <p key={i} className="alerte">⚠ {a}</p>)}
+          {(analyse.alertes ?? []).map((a: string, i: number) => <p key={i} className="alerte">{a}</p>)}
         </div>
       )}
       {note && <div className="analyse"><small>Analyse Claude</small><p>{note.commentaire}</p>{note.action && <p><b>Action :</b> {note.action}</p>}</div>}

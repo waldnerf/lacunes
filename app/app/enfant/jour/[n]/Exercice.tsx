@@ -14,11 +14,8 @@ function Enonce({ t }: { t: string }) {
 function etapes(b: any) {
   const base = { partie: b.num, titre: b.titre, consigne: b.consigne };
   if (b.mode === "ecoute") return [{ ...base, kind: "ecoute", resume: b.resume, nb: b.nb }];
-  if (b.mode === "dictee") return [
-    { ...base, kind: "dictee", phase: "tout1", n: 1, total: b.nbPhrases + 2, titreEcran: "1. Écoute le texte en entier", aide: "Ne l’écris pas encore." },
-    ...Array.from({ length: b.nbPhrases }, (_, k) => ({ ...base, kind: "dictee", phase: "phrase", k, n: k + 2, total: b.nbPhrases + 2, titreEcran: `Phrase ${k + 1} sur ${b.nbPhrases}`, aide: "Écoute, puis écris la phrase sur ta feuille." })),
-    { ...base, kind: "dictee", phase: "tout2", n: b.nbPhrases + 2, total: b.nbPhrases + 2, titreEcran: "Relis-toi : écoute le texte en entier", aide: "Corrige ta feuille si besoin." },
-  ];
+  if (b.mode === "dictee") return [{ ...base, kind: "dictee", n: 1, total: 1, nbPhrases: b.nbPhrases }];
+
   if (b.mode === "phrases") return b.phrases.map((p: any, i: number) => ({ ...base, kind: "phrase", n: i + 1, total: b.phrases.length, consigneItem: p.consigne, enonce: p.enonce }));
   if (b.mode === "tab6") return b.lignes.map((l: any, i: number) => ({ ...base, kind: "tab6", n: i + 1, total: b.lignes.length, ...l }));
   if (b.mode === "tab") return b.lignes.map((l: any, i: number) => ({ ...base, kind: "tab", n: i + 1, total: b.lignes.length, ...l }));
@@ -140,11 +137,14 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
         <div className="partie"><b>{s.partie}</b>{s.titre}</div>
         <p className={"consigne" + (i === 0 ? " grand" : "")}>{s.consigne}</p>
 
-        {s.kind === "dictee" && <div className="carte"><p className="phrase">{s.titreEcran}</p><p className="aide2">{s.aide}</p>
-          {vocal === "non" ? <p className="aide2">Pas de voix sur cet appareil : demande à un adulte de lire.</p>
-            : <button className="btn go" style={{ marginTop: 14 }} disabled={!phr} onClick={() => phr && lire(s.phase === "phrase" ? phr[s.k] : phr.join(" "), s.phase === "phrase")}>{phr ? "▶ Écouter" : "Chargement…"}</button>}
-          {vocal !== "non" && phr && <button className="btn ghost" style={{ marginTop: 8 }} onClick={() => lire(s.phase === "phrase" ? phr[s.k] : phr.join(" "), s.phase === "phrase", true)}>🐢 Écouter lentement</button>}
-          {s.phase === "phrase" && vocal !== "non" && <p className="aide2">Tu peux réécouter autant de fois que tu veux.</p>}</div>}
+        {s.kind === "dictee" && <div className="carte dictee">
+          <p className="aide3">Écoute chaque phrase, puis écris-la sur ta feuille. Tu peux réécouter autant de fois que tu veux.</p>
+          {vocal === "non" ? <p className="aide3">Pas de voix sur cet appareil : demande à un adulte de lire.</p> : <>
+            <div className="dic-ligne tout"><span><b>Le texte en entier</b><small>Écoute d’abord, sans écrire. À la fin, réécoute-le pour te relire.</small></span>
+              <div><button className="btn go" disabled={!phr} onClick={() => phr && lire(phr.join(" "), false)}>Écouter</button><button className="btn ghost" disabled={!phr} onClick={() => phr && lire(phr.join(" "), false, true)}>Plus lentement</button></div></div>
+            {Array.from({ length: s.nbPhrases }, (_, k) => <div key={k} className="dic-ligne"><span><b>Phrase {k + 1}</b></span>
+              <div><button className="btn go" disabled={!phr} onClick={() => phr && lire(phr[k], true)}>Écouter</button><button className="btn ghost" disabled={!phr} onClick={() => phr && lire(phr[k], true, true)}>Plus lentement</button></div></div>)}
+          </>}</div>}
         {s.kind === "ecoute" && <div className="carte"><p className="phrase">{s.resume}</p>{s.nb && <div className="boxes">{Array.from({ length: s.nb }, (_, k) => <span key={k}>{k + 1}</span>)}</div>}</div>}
         {s.kind === "phrase" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><i className="cs">{s.consigneItem}</i><br />{s.enonce}</p></div>}
         {s.kind === "tab" && <div className="carte"><span className="num">{s.n}</span><p className="phrase verbe"><b>{s.verbe}</b></p><p className="temps"><span>{TEMPS[s.temps]}</span></p><p className="phrase">{s.personne} <span className="trou" /></p></div>}
