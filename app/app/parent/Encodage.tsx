@@ -1,6 +1,5 @@
 "use client";
 import { useEffect, useState } from "react";
-import Accueil from "../Accueil";
 import Bilan from "./Bilan";
 import { Phrase } from "./Phrase";
 
@@ -87,7 +86,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
     return (
       <>
         <main className="wrap">
-          <div className="top"><h1>Semaine<small>{data.titre}</small></h1><Accueil /></div>
+          <div className="top"><h1>Semaine<small>{data.titre}</small></h1></div>
           {!enfant && comps && <div className="onglets"><button className={onglet === "corriger" ? "on" : ""} onClick={() => setOnglet("corriger")}>Corriger</button><button className={onglet === "bilan" ? "on" : ""} onClick={() => setOnglet("bilan")}>Bilan</button></div>}
           {onglet === "bilan" && comps ? <Bilan data={data} res={res} comps={comps} taxo={ext.taxo} perimetre={ext.perimetre} noeuds={ext.noeuds} analyse={ext.analyse} /> : <>
           <p className="sub">Touchez un jour pour corriger. <a href="/suivi">Voir le suivi de toutes les semaines</a></p>
@@ -131,7 +130,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
   return (
     <>
       <main className="wrap">
-        <div className="top"><button className="nav" aria-label="Retour à la semaine" onClick={retour}>‹</button><h1>Jour {cur}<small>{blocFocus ? blocFocus.titre : `${nbErr(jour)} erreur${nbErr(jour) > 1 ? "s" : ""}`}</small></h1><Accueil /></div>
+        <div className="top"><button className="nav" aria-label="Retour à la semaine" onClick={retour}>‹</button><h1>Jour {cur}<small>{blocFocus ? blocFocus.titre : `${nbErr(jour)} erreur${nbErr(jour) > 1 ? "s" : ""}`}</small></h1></div>
         <p className="hint">{enfant ? <>Compare avec ta feuille. Touche ce qui est <b>faux</b>. Le reste est compté juste.</> : <>Touchez ce qui est <b>faux</b> sur la feuille de l’enfant. Le reste est compté juste.</>}</p>
         {(jour.consignes_parent ?? []).length > 0 && <details className="imp" style={{ margin: "0 0 4px" }}><summary>Consignes pour l’adulte</summary>{jour.consignes_parent.map((c: string, i: number) => <p key={i} style={{ margin: "6px 0" }}>{c}</p>)}</details>}
         {affiche.map((b: any) => (

@@ -1,7 +1,5 @@
 import Link from "next/link";
-import Accueil from "../Accueil";
 import Rang from "../enfant/Rang";
-import Onglets from "../Onglets";
 import { estParent } from "@/lib/auth";
 import { historique, type Score } from "@/lib/historique";
 import { mesures, taxonomie } from "@/lib/mesures";
@@ -33,8 +31,7 @@ export default async function Suivi() {
 
   return (
     <main className="wrap large dash-page">
-      <div className="top"><h1>Mes progrès</h1><Accueil /></div>
-      <Onglets actif="progres" />
+      <div className="top"><h1>Mes progrès</h1></div>
 
       <div className="dash-haut">
         <Rang />

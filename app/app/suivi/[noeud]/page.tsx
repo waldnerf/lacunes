@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Accueil from "../../Accueil";
 import Heatmap, { type Ligne } from "../Heatmap";
 import { ancetres, libelles, mesures, taxonomie, type Mesure } from "@/lib/mesures";
 
@@ -36,7 +35,7 @@ export default async function Noeud({ params }: { params: Promise<{ noeud: strin
 
   return (
     <main className="wrap">
-      <div className="top"><h1>{n.nom}</h1><Accueil /></div>
+      <div className="top"><h1>{n.nom}</h1></div>
       <nav className="ariane"><Link href="/suivi">Progrès</Link>{chemin.map((c, i) => <span key={c.id}> › {i < chemin.length - 1 ? <Link href={`/suivi/${c.id}`}>{c.nom}</Link> : c.nom}</span>)}</nav>
       {n.aide && <p className="sub">{n.aide}</p>}
 

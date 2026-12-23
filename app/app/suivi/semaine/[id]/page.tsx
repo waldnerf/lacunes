@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Accueil from "../../../Accueil";
 import Heatmap, { type Ligne } from "../../Heatmap";
 import { historique, type Score } from "@/lib/historique";
 import { libelles, mesures, taxonomie, type Mesure } from "@/lib/mesures";
@@ -26,7 +25,7 @@ export default async function Semaine({ params }: { params: Promise<{ id: string
 
   return (
     <main className="wrap">
-      <div className="top"><h1>Semaine du {date(t0)}</h1><Accueil /></div>
+      <div className="top"><h1>Semaine du {date(t0)}</h1></div>
       <nav className="ariane"><Link href="/suivi">Progrès</Link> › {sem.titre}</nav>
 
       <div className="tuiles">

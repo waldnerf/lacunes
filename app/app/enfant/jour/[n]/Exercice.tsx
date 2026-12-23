@@ -1,7 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import Accueil from "@/app/Accueil";
 
 const TEMPS: Record<string, string> = { present: "présent", imparfait: "imparfait", futur: "futur simple", conditionnel: "conditionnel", passe_compose: "passé composé", futur_proche: "futur proche", imperatif: "impératif" };
 
@@ -80,7 +79,7 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
           <div className="top">
             <button className="nav" onClick={() => r.push("/enfant")} aria-label="Retour à mes jours">‹</button>
             <h1>Jour {v.jour}<small>{v.titreJour}</small></h1>
-            <Accueil />
+            
           </div>
         </div></header>
         <main className="wrap large jour-page">
@@ -122,7 +121,7 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
     return (
       <div className="lecture">
         <main className="wrap">
-          <div className="top"><button className="nav" onClick={() => quitterFin()} aria-label="Retour aux activités">‹</button><h1>Bravo !<small>{bloc?.titre} terminé</small></h1><Accueil /></div>
+          <div className="top"><button className="nav" onClick={() => quitterFin()} aria-label="Retour aux activités">‹</button><h1>Bravo !<small>{bloc?.titre} terminé</small></h1></div>
           <div className="carte"><p className="phrase">Tu peux corriger ta feuille maintenant.</p></div>
           <div className="deux-btn">
             <a className="btn go" href={`/enfant/jour/${v.jour}/corriger/${actif}`}>Corriger ma feuille maintenant</a>
@@ -141,7 +140,7 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
         <div className="top">
           <button className="nav" onClick={() => setActif(null)} aria-label="Retour aux activités">‹</button>
           <div className="suivi-ex"><b>Jour {v.jour}</b><span>{i + 1} / {E.length}</span></div>
-          <Accueil />
+          
         </div>
         <div className="prog"><span style={{ width: `${(100 * (i + 1)) / E.length}%` }} /></div>
       </div></header>

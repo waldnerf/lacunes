@@ -363,3 +363,24 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .dash .colonnes span { height:56px; } .dash .colonnes { gap:14px; }
 .dash-droite .legende { margin:6px 0 0; font-size:12px; }
 .dash .jrs a { min-height:56px; padding:6px 2px; }
+
+/* barre de navigation du site, toujours visible */
+.site-nav { position:sticky; top:0; z-index:40; background:var(--bg); border-bottom:1px solid var(--g2); }
+.site-nav nav { max-width:1080px; margin:0 auto; padding:0 20px; height:56px; display:flex; align-items:center; gap:16px; }
+.marque-nav { display:flex; align-items:center; gap:10px; text-decoration:none; margin-right:auto; }
+.marque-nav img { height:34px; width:auto; } .marque-nav b { font:700 18px var(--sans); letter-spacing:-.02em; }
+.site-nav ul { list-style:none; margin:0; padding:0; display:flex; gap:6px; }
+.site-nav li a { display:flex; align-items:center; height:40px; padding:0 16px; border-radius:var(--r); text-decoration:none; color:var(--g4); font-weight:500; font-size:16px; }
+.site-nav li a.on { background:var(--fg); color:var(--bg); }
+@media (max-width:520px) { .site-nav nav { padding:0 12px; gap:8px; } .marque-nav b { display:none; } .site-nav li a { padding:0 10px; font-size:14px; } }
+.bandeau { top:56px; }
+.top { padding-top:14px; }
+/* suivi des jours (colonne de gauche) : une ligne par jour */
+.deux .semaine { grid-template-columns:minmax(0,1fr); gap:8px; margin:0 0 14px; }
+.deux .jr { flex-direction:row; align-items:center; gap:14px; padding:8px 12px; border:1px solid var(--g2); border-radius:8px; font-size:15px; color:var(--fg); min-height:56px; }
+.deux .jr i { width:40px; max-width:40px; height:40px; flex:none; }
+.deux .jr span { text-transform:capitalize; font-weight:500; width:44px; }
+.deux .jr em { font-size:13px; margin-left:auto; white-space:nowrap; }
+.deux .jr .mini { width:80px; max-width:80px; flex:none; }
+.deux .jr.cur { border-color:var(--fg); border-width:2px; }
+.deux .acorr { margin:0; }
