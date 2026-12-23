@@ -242,6 +242,9 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
                 })}
               </div>
             )}
+            {b.type === "PHONO" && b.items.filter((it: any) => res.items[it.id]?.etat === "faux").map((it: any) => (
+              <div className="ecrit-l" key={it.id}><span>{it.cible} →</span><input placeholder="il a écrit (facultatif)" defaultValue={res.items[it.id]?.ecrit ?? ""} onBlur={e => ecrit(it.id, e.target.value.trim())} /></div>
+            ))}
             {!focus && !valide(cur, b.id) && <button className="btn ghost" style={{ marginTop: 12 }} onClick={() => valider(jour, b)}>Valider cette activité{errBloc(b) ? ` (${errBloc(b)} erreur${errBloc(b) > 1 ? "s" : ""})` : " : tout est juste"}</button>}
           </section>
         ))}

@@ -409,3 +409,5 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .mot.libre.err { border-bottom-color:var(--fg); }
 .petit-i { font-size:13px; margin:4px 0 10px; }
 .reponse-mots { line-height:2.1; }
+
+@media (min-width:760px) { .mots-g { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:0 28px; } .mots-g .aide3 { grid-column:1 / -1; } }

@@ -14,6 +14,7 @@ function etapes(b: any) {
   const base = { partie: b.num, titre: b.titre, consigne: b.consigne };
   if (b.mode === "ecoute") return [{ ...base, kind: "ecoute", resume: b.resume, nb: b.nb }];
   if (b.mode === "dictee") return [{ ...base, kind: "dictee", n: 1, total: 1, nbPhrases: b.nbPhrases }];
+  if (b.mode === "mots") return [{ ...base, kind: "dictee", mots: true, n: 1, total: 1, nbPhrases: b.nbMots }];
 
   if (b.mode === "phrases") return b.phrases.map((p: any, i: number) => ({ ...base, kind: "phrase", n: i + 1, total: b.phrases.length, consigneItem: p.consigne, enonce: p.enonce }));
   if (b.mode === "tab6") return b.lignes.map((l: any, i: number) => ({ ...base, kind: "tab6", n: i + 1, total: b.lignes.length, ...l }));
@@ -56,8 +57,8 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
   const bloc = actif ? v.blocs.find((b: any) => b.id === actif) : null;
   useEffect(() => {
     setPhr(null); setVocal(null);
-    if (bloc?.mode !== "dictee") return;
-    fetch(`/api/enfant/dictee?jour=${v.jour}&bloc=${bloc.id}`).then(x => x.json()).then(d => setPhr(d.phrases ?? null)).catch(() => setPhr(null));
+    if (bloc?.mode !== "dictee" && bloc?.mode !== "mots") return;
+    fetch(`/api/enfant/dictee?jour=${v.jour}&bloc=${bloc.id}`).then(x => x.json()).then(d => setPhr(d.phrases ?? d.mots ?? null)).catch(() => setPhr(null));
     setVocal(typeof window !== "undefined" && "speechSynthesis" in window ? "ok" : "non");
   }, [actif]);
   function lire(texte: string, avecPonctuation: boolean, lent = false) {
@@ -150,7 +151,11 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
         <div className="partie"><b>{s.partie}</b>{s.titre}</div>
         <p className={"consigne" + (i === 0 ? " grand" : "")}>{s.consigne}</p>
 
-        {s.kind === "dictee" && <div className="carte dictee">
+        {s.kind === "dictee" && s.mots && <div className="carte dictee mots-g">
+          <p className="aide3">Écoute chaque mot, puis écris-le sur ta feuille, bien numéroté. Tu peux le réécouter autant de fois que tu veux.</p>
+          {vocal === "non" ? <p className="aide3">Pas de voix sur cet appareil : demande à un adulte de lire.</p> : Array.from({ length: s.nbPhrases }, (_, k) => <div key={k} className="dic-ligne"><span><b>Mot {k + 1}</b></span>
+            <div><button className="btn go" disabled={!phr} onClick={() => phr && lire(phr[k], false)}>Écouter</button><button className="btn ghost" disabled={!phr} onClick={() => phr && lire(phr[k], false, true)}>Plus lentement</button></div></div>)}</div>}
+        {s.kind === "dictee" && !s.mots && <div className="carte dictee">
           <p className="aide3">Écoute chaque phrase, puis écris-la sur ta feuille. Tu peux réécouter autant de fois que tu veux.</p>
           {vocal === "non" ? <p className="aide3">Pas de voix sur cet appareil : demande à un adulte de lire.</p> : <>
             <div className="dic-ligne tout"><span><b>Le texte en entier</b><small>Écoute d’abord, sans écrire. À la fin, réécoute-le pour te relire.</small></span>

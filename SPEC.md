@@ -1,6 +1,6 @@
 # SPEC — Remise à niveau Français P4 (orthographe & conjugaison)
 
-Version : 1.7 — 2026-12-22 · Statut : **validé, build v2 livré (diagnostic sur 7 jours) ; v1.7 en construction (site Faucon)**
+Version : 1.9 — 2026-12-23 · Statut : **validé, build v2 livré (diagnostic sur 7 jours) ; v1.7 en construction (site Faucon)**
 Changements v1.7 : **site Faucon** (rangs de rapaces, page de progrès persistante) ; **tableau de bord systématique avec descente progressive** du domaine jusqu'à l'erreur précise (§9.4) ; **dictée audio quotidienne** lue par la voix du navigateur (§9.5, règle en §1.1).
 Changements v1.1 : périmètre actif par période (§2.3).
 Changements v1.2 : décisions du parent (démarrage 30/11/2026, saisie quotidienne) ; 36 compétences ; formats de V-ID / V-TPS ; structure réelle de `items.json` ; budgets et durées alignés sur l'implémentation.
@@ -65,6 +65,8 @@ Classé **P3 (socle)** : prioritaire s'il est en échec, car il conditionne la s
 **Règle v1.7 : alternance des groupes verbaux** : à partir du 2e jour d’une semaine de drill, chaque jour mélange au moins 3 groupes de verbes (par exemple -ir, -dre, radical qui change, être/avoir/aller), et chaque groupe revient sur au moins 2 jours. Un jour = un seul groupe n’est admis que le premier jour d’introduction.
 
 **Règle v1.7 : une dictée par jour, tous les jours** (au moins une, bloc `P-DICT` avec `audio: true`, §9.5), même les jours sans « Dictée flash » prévue. Exception : un jour déjà fait quand la règle s'applique (Q01, jour 1) n'est pas rouvert. La dictée du jour réutilise les formes travaillées ce jour-là.
+
+**Règle v1.9 : deux dictées par jour à partir du 24 décembre 2026** (Q01, jours 3 à 5, puis toutes les semaines suivantes) : une **dictée de mots** (bloc `PHONO` avec `audio: true`, 8 mots) puis la **dictée de phrases** (`P-DICT`, règle ci-dessus). Les jours déjà commencés (Q01, jours 1 et 2) gardent leur contenu. Les mots sont de niveau 4e primaire (P4) : mots courants et mots-outils invariables (*toujours, souvent, beaucoup, pourquoi, aujourd’hui*), plus un mot par règle d’orthographe du trimestre (c/ç, g/ge, g/gu, s/ss, m devant b, m, p, lettre muette finale). Chaque mot porte le nœud de notation de sa règle (`L.CC`, `L.GGE`, `L.GGU`, `L.SSS`, `L.MBP`, `L.MUET`, `L.USU`).
 
 J7 = **séance ludique** (même durée) : défi dictée chronométrée, quiz oral, jeu de cartes de conjugaison.
 J14 = **bilan** (20 min, sans aide) + 5 min de ceinture et carte de progression.
@@ -516,6 +518,8 @@ Chaque niveau affiche : le score par semaine (une série, un seul axe), un table
 - **Écoutes illimitées** ; boutons « Écouter » et « Plus lentement » (débit réduit). Sans voix française sur l'appareil : message « demande à un adulte de lire ».
 - **Réponse sur papier**, correction par le parent ou avec lui : toucher les mots ratés dans le texte, champ facultatif « il a écrit » (alimente les erreurs précises du §9.4).
 - Écran unique : le texte en entier, puis une ligne par phrase, chacune avec « Écouter » et « Plus lentement » côte à côte. Pas d’indice affiché pour la dictée.
+- **Dictée de mots (v1.9)** : même écran, une ligne par mot (« Mot 1 » à « Mot 8 »), chacune avec « Écouter » et « Plus lentement » ; pas de texte en entier ni de ponctuation dite. Le mot est lu seul (`/api/enfant/dictee` renvoie `mots`). Correction : toucher les mots ratés, champ « il a écrit » facultatif.
+- **Tous les mots peuvent être marqués faux** dans une dictée ou une réécriture, pas seulement les mots ciblés ; ces erreurs « libres » sont rangées sous le nœud `L.DICT` (Mots d’une dictée ou d’une réécriture) et nourrissent le bilan mot par mot (§9.4).
 - Les erreurs de dictée entrent dans les mêmes scores, rangs et tableaux que les autres items.
 
 ---

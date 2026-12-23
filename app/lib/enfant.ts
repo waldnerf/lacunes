@@ -22,6 +22,7 @@ export function vueEnfant(sem: any, n: number) {
     const base = { id: b.id, num: i + 1, titre: b.titre, type: b.type, consigne: CONSIGNE_ENFANT[b.type] ?? b.consigne };
     switch (b.type) {
       case "PHONO":
+        if (b.audio === true) return { ...base, mode: "mots", nbMots: b.items.length, consigne: "Prends ta feuille et ton crayon. Écoute chaque mot, puis écris-le." };
         return { ...base, mode: "ecoute", resume: `Écoute l'adulte et écris les ${b.items.length} mots, numérotés de 1 à ${b.items.length}.`, nb: b.items.length };
       case "P-DICT":
         if (b.audio === true) return { ...base, mode: "dictee", nbPhrases: phrasesDictee(b.texte).length, consigne: "Prends ta feuille et ton crayon. Écoute, puis écris ce que tu entends." };
@@ -52,7 +53,7 @@ export function vueEnfant(sem: any, n: number) {
   return { semaine: sem.semaine ?? sem.quinzaine, titre: sem.titre, jour: j.jour, nbJours: sem.jours.length, titreJour: j.titre, objectif: j.objectif ?? j.titre, blocs };
 }
 
-const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.mode === "dictee" ? 1 : b.lignes.length);
+const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.mode === "dictee" || b.mode === "mots" ? 1 : b.lignes.length);
 
 // Activités (parties) d'un jour avec leur nombre d'écrans
 export function blocsJour(sem: any, n: number): { id: string; titre: string; total: number }[] {

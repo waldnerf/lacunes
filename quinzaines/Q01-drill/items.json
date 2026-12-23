@@ -3197,6 +3197,120 @@
      ]
     },
     {
+     "id": "B8",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Le site lit chaque mot à haute voix. Ce sont des mots courants de 4e primaire. Touche les mots mal écrits ; tu peux noter ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-CC",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "garçon",
+       "reponses": [
+        "garçon"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.CC",
+       "id": "Q01-J3-B8-01"
+      },
+      {
+       "competence": "L-CC",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "leçon",
+       "reponses": [
+        "leçon"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.CC",
+       "id": "Q01-J3-B8-02"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "orange",
+       "reponses": [
+        "orange"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q01-J3-B8-03"
+      },
+      {
+       "competence": "L-SSS",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "poisson",
+       "reponses": [
+        "poisson"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.SSS",
+       "id": "Q01-J3-B8-04"
+      },
+      {
+       "competence": "L-SSS",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "maison",
+       "reponses": [
+        "maison"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.SSS",
+       "id": "Q01-J3-B8-05"
+      },
+      {
+       "competence": "L-MBP",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "lampe",
+       "reponses": [
+        "lampe"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MBP",
+       "id": "Q01-J3-B8-06"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "grand",
+       "reponses": [
+        "grand"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
+       "id": "Q01-J3-B8-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "toujours",
+       "reponses": [
+        "toujours"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q01-J3-B8-08"
+      }
+     ]
+    },
+    {
      "id": "B7",
      "type": "P-DICT",
      "titre": "Dictée du jour",
@@ -3293,7 +3407,7 @@
      ]
     }
    ],
-   "objectif": "Conjuguer au présent des verbes de plusieurs groupes (choisir, apprendre, préférer, avoir), accorder noms et adjectifs, puis écrire la dictée du jour."
+   "objectif": "Conjuguer au présent des verbes de plusieurs groupes (choisir, apprendre, préférer, avoir), accorder noms et adjectifs, puis écrire la dictée de mots et la dictée du jour."
   },
   {
    "jour": 4,
@@ -4271,6 +4385,120 @@
      ]
     },
     {
+     "id": "B8",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Le site lit chaque mot à haute voix. Ce sont des mots courants de 4e primaire. Touche les mots mal écrits ; tu peux noter ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-CC",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "glaçon",
+       "reponses": [
+        "glaçon"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.CC",
+       "id": "Q01-J4-B8-01"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "guitare",
+       "reponses": [
+        "guitare"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q01-J4-B8-02"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "village",
+       "reponses": [
+        "village"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q01-J4-B8-03"
+      },
+      {
+       "competence": "L-SSS",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "dessert",
+       "reponses": [
+        "dessert"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.SSS",
+       "id": "Q01-J4-B8-04"
+      },
+      {
+       "competence": "L-MBP",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "jambe",
+       "reponses": [
+        "jambe"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MBP",
+       "id": "Q01-J4-B8-05"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "froid",
+       "reponses": [
+        "froid"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
+       "id": "Q01-J4-B8-06"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "souvent",
+       "reponses": [
+        "souvent"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q01-J4-B8-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "beaucoup",
+       "reponses": [
+        "beaucoup"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q01-J4-B8-08"
+      }
+     ]
+    },
+    {
      "id": "B7",
      "type": "P-DICT",
      "titre": "Dictée du jour",
@@ -4367,7 +4595,7 @@
      ]
     }
    ],
-   "objectif": "Conjuguer au présent des verbes de plusieurs groupes (grandir, entendre, jeter, aller), accorder noms et adjectifs, puis écrire la dictée du jour."
+   "objectif": "Conjuguer au présent des verbes de plusieurs groupes (grandir, entendre, jeter, aller), accorder noms et adjectifs, puis écrire la dictée de mots et la dictée du jour."
   },
   {
    "jour": 5,
@@ -5399,6 +5627,120 @@
      ]
     },
     {
+     "id": "B8",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Le site lit chaque mot à haute voix. Ce sont des mots courants de 4e primaire. Touche les mots mal écrits ; tu peux noter ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-CC",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "reçu",
+       "reponses": [
+        "reçu"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.CC",
+       "id": "Q01-J5-B8-01"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "bague",
+       "reponses": [
+        "bague"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q01-J5-B8-02"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "plage",
+       "reponses": [
+        "plage"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q01-J5-B8-03"
+      },
+      {
+       "competence": "L-SSS",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "chaussure",
+       "reponses": [
+        "chaussure"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.SSS",
+       "id": "Q01-J5-B8-04"
+      },
+      {
+       "competence": "L-MBP",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "timbre",
+       "reponses": [
+        "timbre"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MBP",
+       "id": "Q01-J5-B8-05"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "gris",
+       "reponses": [
+        "gris"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
+       "id": "Q01-J5-B8-06"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "pourquoi",
+       "reponses": [
+        "pourquoi"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q01-J5-B8-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "aujourd’hui",
+       "reponses": [
+        "aujourd’hui"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q01-J5-B8-08"
+      }
+     ]
+    },
+    {
      "id": "B7",
      "type": "P-DICT",
      "titre": "Dictée du jour",
@@ -5495,7 +5837,7 @@
      ]
     }
    ],
-   "objectif": "Conjuguer au présent des verbes de plusieurs groupes (réussir, répondre, appeler, courir), accorder noms et adjectifs, puis écrire la dictée du jour."
+   "objectif": "Conjuguer au présent des verbes de plusieurs groupes (réussir, répondre, appeler, courir), accorder noms et adjectifs, puis écrire la dictée de mots et la dictée du jour."
   }
  ]
 }
