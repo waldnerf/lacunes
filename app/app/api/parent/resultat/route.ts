@@ -11,9 +11,13 @@ export async function POST(req: Request) {
   const k = "res:" + idSemaine(sem);
   const res: any = (await get(k)) ?? { items: {}, jours: {}, blocs: {} };
   if (body.id) { // marquer / démarquer une erreur
+    if (String(body.id).startsWith("L:") && (body.etat === undefined || body.etat === null)) delete res.items[body.id]; // mot libre : on retire la ligne
+    else {
     const r = (res.items[body.id] ||= {});
     if (body.etat === undefined || body.etat === null) delete r.etat; else r.etat = body.etat;
+    if (String(body.id).startsWith("L:")) { if (typeof body.mot === "string") r.mot = body.mot.slice(0, 60); if (typeof body.ctx === "string") r.ctx = body.ctx.slice(0, 300); }
     if (typeof body.ecrit === "string") r.ecrit = body.ecrit;
+    }
   }
   if (body.terminer) { // clôture du jour : tout ce qui n'est pas une erreur est juste
     const j = sem.jours.find((x: any) => x.jour === body.terminer);

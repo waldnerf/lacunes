@@ -38,10 +38,15 @@ export async function POST(req: Request) {
   const res: any = (await get(k)) ?? { items: {}, jours: {}, blocs: {} };
   const ids = new Set(b.items.map((it: any) => it.id));
   if (body.id) {
-    if (!ids.has(body.id)) return NextResponse.json({ erreur: "item hors activité" }, { status: 400 });
+    const libre = String(body.id).startsWith(`L:${jour}:${bloc}:`); // mot quelconque du texte, hors mots ciblés
+    if (!libre && !ids.has(body.id)) return NextResponse.json({ erreur: "item hors activité" }, { status: 400 });
+    if (libre && (body.etat === undefined || body.etat === null)) delete res.items[body.id];
+    else {
     const r = (res.items[body.id] ||= {});
     if (body.etat === undefined || body.etat === null) delete r.etat; else r.etat = body.etat === "faux" ? "faux" : "juste";
     if (typeof body.ecrit === "string") r.ecrit = body.ecrit.slice(0, 80);
+    if (libre) { if (typeof body.mot === "string") r.mot = body.mot.slice(0, 60); if (typeof body.ctx === "string") r.ctx = body.ctx.slice(0, 300); }
+    }
   }
   if (body.valider) {
     b.items.forEach((it: any) => { const r = (res.items[it.id] ||= {}); if (r.etat !== "faux") r.etat = "juste"; });

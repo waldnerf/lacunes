@@ -42,6 +42,16 @@ export async function mesures(): Promise<Mesure[]> {
       const c = contexte(b, it);
       out.push({ semaine: id, debut: sem.date_debut, jour: j.jour, id: it.id, noeud: noeuds[it.id] ?? it.noeud ?? parDefaut[it.competence] ?? null, competence: it.competence, juste: etat === "juste", enonce: c.enonce, attendu: c.attendu, ecrit: res.items[it.id]?.ecrit || null, cle: it.competence + "|" + (it.cible ?? c.attendu) });
     }
+    // mots libres : erreurs sur des mots non ciblés, rangées sous « Mots d une dictée ou d une réécriture »
+    for (const [k, r] of Object.entries<any>(res.items)) {
+      const m = /^L:(\d+):([^:]+):/.exec(k);
+      if (!m || r.etat !== "faux") continue;
+      const j = sem.jours.find((x: any) => x.jour === Number(m[1])), b = j?.blocs.find((x: any) => x.id === m[2]);
+      if (!j || !b) continue;
+      const noeud = taxo.some(n => n.id === "L.DICT") ? "L.DICT" : null; // un mot quelconque n a pas de compétence visée : nœud dédié sous Mots à connaître
+      const comp = "L-USU";
+      out.push({ semaine: id, debut: sem.date_debut, jour: j.jour, id: k, noeud, competence: comp, juste: false, enonce: r.ctx ? "Dictée : " + r.ctx : (b.titre ?? ""), attendu: r.mot ?? "", ecrit: r.ecrit || null, cle: comp + "|" + (r.mot ?? k) });
+    }
   }
   return out;
 }

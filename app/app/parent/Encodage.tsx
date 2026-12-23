@@ -23,6 +23,19 @@ function segments(texte: string, items: any[]) {
 
 
 
+// Tous les mots d un texte (hors mots ciblés déjà cliquables) : chaque mot peut être marqué faux
+function decoupe(t: string) {
+  const out: { t: string; off?: number }[] = []; let pos = 0;
+  for (const m of t.matchAll(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu)) {
+    const a = m.index ?? 0;
+    if (a > pos) out.push({ t: t.slice(pos, a) });
+    out.push({ t: m[0], off: a }); pos = a + m[0].length;
+  }
+  if (pos < t.length) out.push({ t: t.slice(pos) });
+  return out;
+}
+const phraseDe = (texte: string, off: number) => { let a = 0; for (const p of texte.split(/(?<=[.!?…])\s+/)) { const i = texte.indexOf(p, a); if (off >= i && off < i + p.length) return p; a = i + p.length; } return texte; };
+
 export default function Encodage({ init, enfant = false }: { init: { jour: number; bloc: string } | null; enfant?: boolean }) {
   const [data, setData] = useState<any>(null);
   const [res, setRes] = useState<any>({ items: {}, jours: {}, blocs: {} });
@@ -42,7 +55,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
   const faite = (n: number) => !!res.jours[n]?.faite;
   const valide = (n: number, b: string) => !!res.blocs?.[n + ":" + b] || faite(n);
   const ids = (j: any) => j.blocs.flatMap((b: any) => b.items.map((it: any) => it.id));
-  const nbErr = (j: any) => ids(j).filter((id: string) => res.items[id]?.etat === "faux").length;
+  const nbErr = (j: any) => ids(j).filter((id: string) => res.items[id]?.etat === "faux").length + Object.entries<any>(res.items).filter(([k, r]) => k.startsWith(`L:${j.jour}:`) && r.etat === "faux").length;
   const nbTot = (j: any) => ids(j).length;
   const tous = data.jours.every((j: any) => faite(j.jour));
   const post = (b: any) => fetch(enfant ? "/api/enfant/correction" : "/api/parent/resultat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(enfant ? { ...b, jour: init?.jour, bloc: init?.bloc } : b) });
@@ -52,6 +65,18 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
     const etat = r.etat === "faux" ? (valide(n, bid) ? "juste" : null) : "faux";
     setRes((s: any) => ({ ...s, items: { ...s.items, [id]: { ...r, etat: etat ?? undefined } } }));
     post({ id, etat });
+  }
+  const idL = (n: number, bid: string, k: string | number) => `L:${n}:${bid}:${k}`;
+  const libresDe = (n: number, bid?: string) => Object.entries<any>(res.items).filter(([k, r]) => k.startsWith(bid ? `L:${n}:${bid}:` : `L:${n}:`) && r.etat === "faux");
+  function basculerLibre(id: string, mot: string, ctx: string) {
+    const r = res.items[id];
+    if (r?.etat === "faux") {
+      setRes((s: any) => { const it = { ...s.items }; delete it[id]; return { ...s, items: it }; });
+      post({ id, etat: null });
+    } else {
+      setRes((s: any) => ({ ...s, items: { ...s.items, [id]: { etat: "faux", mot, ctx } } }));
+      post({ id, etat: "faux", mot, ctx });
+    }
   }
   function ecrit(id: string, v: string) { setRes((s: any) => ({ ...s, items: { ...s.items, [id]: { ...s.items[id], ecrit: v } } })); post({ id, etat: "faux", ecrit: v }); }
   async function valider(j: any, b: any) {
@@ -127,7 +152,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
   const retour = () => { if (enfant) { window.location.href = `/enfant/jour/${cur}`; return; } setFocus(null); setCur(null); window.scrollTo({ top: 0 }); };
   const blocFocus = focus ? jour.blocs.find((b: any) => b.id === focus) : null;
   const rang = (b: any) => b.rang ?? jour.blocs.findIndex((x: any) => x.id === b.id) + 1, nbB = (b: any) => b.nb ?? jour.blocs.length;
-  const errBloc = (b: any) => b.items.filter((it: any) => res.items[it.id]?.etat === "faux").length;
+  const errBloc = (b: any) => b.items.filter((it: any) => res.items[it.id]?.etat === "faux").length + libresDe(cur, b.id).length;
   return (
     <>
       <main className="wrap">
@@ -150,21 +175,38 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
             {b.type === "P-DICT" ? (
               <>
                 <p className="dictee">
-                  {segments(b.texte, b.items).map((s: any, k: number) => s.it
-                    ? <button key={k} type="button" className={"mot" + (res.items[s.it.id]?.etat === "faux" ? " err" : "")} aria-pressed={res.items[s.it.id]?.etat === "faux"} onClick={() => basculer(s.it.id, cur, b.id)}>{s.t}</button>
-                    : <span key={k}>{s.t}</span>)}
+                  {segments(b.texte, b.items).reduce((acc: { nodes: any[]; pos: number }, s: any, k: number) => {
+                    if (s.it) acc.nodes.push(<button key={k} type="button" className={"mot cible" + (res.items[s.it.id]?.etat === "faux" ? " err" : "")} aria-pressed={res.items[s.it.id]?.etat === "faux"} title="Mot ciblé" onClick={() => basculer(s.it.id, cur, b.id)}>{s.t}</button>);
+                    else decoupe(s.t).forEach((w, q) => {
+                      if (w.off === undefined) { acc.nodes.push(<span key={k + "-" + q}>{w.t}</span>); return; }
+                      const off = acc.pos + w.off, id = idL(cur, b.id, off), faux = res.items[id]?.etat === "faux";
+                      acc.nodes.push(<button key={k + "-" + q} type="button" className={"mot libre" + (faux ? " err" : "")} aria-pressed={faux} onClick={() => basculerLibre(id, w.t, phraseDe(b.texte, off))}>{w.t}</button>);
+                    });
+                    acc.pos += s.t.length; return acc;
+                  }, { nodes: [], pos: 0 }).nodes}
                 </p>
+                <p className="hint petit-i">Touche n’importe quel mot faux. Les mots soulignés sont les mots visés par la dictée.</p>
                 {b.items.filter((it: any) => res.items[it.id]?.etat === "faux").map((it: any) => (
                   <div className="ecrit-l" key={it.id}><span>{it.cible} →</span><input placeholder="il a écrit (facultatif)" defaultValue={res.items[it.id]?.ecrit ?? ""} onBlur={e => ecrit(it.id, e.target.value.trim())} /></div>
+                ))}
+                {libresDe(cur, b.id).map(([id, r]: any) => (
+                  <div className="ecrit-l" key={id}><span>{r.mot} →</span><input placeholder="il a écrit (facultatif)" defaultValue={r.ecrit ?? ""} onBlur={e => ecrit(id, e.target.value.trim())} /></div>
                 ))}
               </>
             ) : b.type === "P-REEC" ? (
               b.phrases.map((p: any, i: number) => (
                 <div className="reec" key={p.id}>
-                  <p><b>{i + 1}.</b> {p.reponse}</p>
+                  <p className="reponse-mots"><b>{i + 1}.</b> {decoupe(p.reponse).map((w, q) => {
+                    if (w.off === undefined) return <span key={q}>{w.t}</span>;
+                    const id = idL(cur, b.id, p.id + "." + w.off), faux = res.items[id]?.etat === "faux";
+                    return <button key={q} type="button" className={"mot libre" + (faux ? " err" : "")} aria-pressed={faux} onClick={() => basculerLibre(id, w.t, p.reponse)}>{w.t}</button>;
+                  })}</p>
                   <div className="chips">{b.items.filter((it: any) => it.phrase === p.id).map((it: any) => (
                     <button key={it.id} className={"chip" + (res.items[it.id]?.etat === "faux" ? " err" : "")} onClick={() => basculer(it.id, cur, b.id)}>{it.cible}</button>
                   ))}</div>
+                  {libresDe(cur, b.id).filter(([k]: any) => k.startsWith(idL(cur, b.id, p.id + "."))).map(([id, r]: any) => (
+                    <div className="ecrit-l" key={id}><span>{r.mot} →</span><input placeholder="il a écrit (facultatif)" defaultValue={r.ecrit ?? ""} onBlur={e => ecrit(id, e.target.value.trim())} /></div>
+                  ))}
                   {b.items.filter((it: any) => it.phrase === p.id && res.items[it.id]?.etat === "faux").map((it: any) => (
                     <div className="ecrit-l" key={it.id}><span>{it.cible} →</span><input placeholder="il a écrit (facultatif)" defaultValue={res.items[it.id]?.ecrit ?? ""} onBlur={e => ecrit(it.id, e.target.value.trim())} /></div>
                   ))}

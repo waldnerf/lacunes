@@ -402,3 +402,10 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 /* bouton icône de la barre (écran toujours allumé) */
 .icone { flex:none; width:40px; height:40px; display:grid; place-items:center; border:1px solid var(--g2); border-radius:var(--r); background:var(--bg); color:var(--fg); cursor:pointer; padding:0; }
 .icone.on { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+
+/* correction des textes libres : chaque mot se touche */
+.mot.libre { border-bottom:1px solid transparent; padding:3px 3px; } .mot.libre:hover { background:var(--g2); }
+.mot.cible { border-bottom:2px solid var(--fg); font-weight:500; }
+.mot.libre.err { border-bottom-color:var(--fg); }
+.petit-i { font-size:13px; margin:4px 0 10px; }
+.reponse-mots { line-height:2.1; }

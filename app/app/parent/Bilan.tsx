@@ -11,6 +11,9 @@ const FMT: Record<string, string> = { R: "Choisir", C: "Compléter", P: "Écrire
 const statut = (s: Stat) => (s.n < MIN ? "peu" : pct(s) >= SEUIL_FORT ? "fort" : pct(s) < SEUIL_LACUNE ? "lacune" : "moyen");
 const ETIQ: Record<string, string> = { fort: "Point fort", lacune: "Lacune", moyen: "À consolider", peu: "Peu de données" };
 
+// mots ratés de toute la semaine : on prend chaque erreur une seule fois, à sa branche d origine
+function racinesMots(M: any, taxo: any[]) { return taxo.filter(n => !n.parent).flatMap(n => M.mots[n.id]); }
+
 function Barre({ v }: { v: number }) { return <div className="bar8"><span style={{ width: `${100 * v}%` }} /></div>; }
 
 export default function Bilan({ data, res, comps, taxo, perimetre, noeuds, analyse }: { data: any; res: any; comps: any; taxo: any[]; perimetre: any; noeuds: Record<string, string>; analyse: any }) {
@@ -26,6 +29,7 @@ export default function Bilan({ data, res, comps, taxo, perimetre, noeuds, analy
     const stat: Record<string, Stat> = {}, fmt: Record<string, Record<string, Stat>> = {}, liste: Record<string, any[]> = {};
     taxo.forEach(n => { stat[n.id] = { j: 0, n: 0 }; fmt[n.id] = {}; liste[n.id] = []; });
     const tot: Stat = { j: 0, n: 0 }; let nbItems = 0;
+    const mots: Record<string, any[]> = {}; taxo.forEach(n => (mots[n.id] = []));   // mots ratés, mot par mot, par nœud
     data.jours.forEach((j: any) => j.blocs.forEach((b: any) => b.items.forEach((it: any) => {
       nbItems++;
       const f = noeuds[it.id] ?? it.noeud ?? parDefaut[it.competence];
@@ -38,9 +42,27 @@ export default function Bilan({ data, res, comps, taxo, perimetre, noeuds, analy
       }
       if (rec.etat) { tot.n++; if (e === "juste") tot.j++; }
     })));
+    // erreurs mot par mot : tout mot marqué faux dans une dictée ou une réécriture, ciblé ou non
+    const motDe = (it: any) => String(it.cible ?? it.reponses?.[0] ?? "");
+    data.jours.forEach((j: any) => j.blocs.forEach((b: any) => b.items.forEach((it: any) => {
+      if ((b.type !== "P-DICT" && b.type !== "P-REEC") || res.items[it.id]?.etat !== "faux") return;
+      const f = noeuds[it.id] ?? it.noeud ?? parDefaut[it.competence]; if (!f) return;
+      for (let k: string | null = f; k; k = pere[k]) mots[k].push({ mot: motDe(it), ecrit: res.items[it.id]?.ecrit, jour: j.jour, noeud: f, libre: false });
+    })));
+    Object.entries<any>(res.items).forEach(([k, r]) => {
+      if (!k.startsWith("L:") || r.etat !== "faux") return;
+      const f = pere["L.DICT"] !== undefined ? "L.DICT" : null, jour = Number(k.split(":")[1]);
+      if (!f) return;
+      const rec = { it: { id: k, libre: true, cible: r.mot, enonce: r.ctx, format: "P", competence: "L-USU" }, jour, etat: "faux" };
+      for (let n: string | null = f; n; n = pere[n]) {
+        liste[n].push(rec); stat[n].n++; const m = (fmt[n]["P"] ||= { j: 0, n: 0 }); m.n++;
+        mots[n].push({ mot: r.mot, ecrit: r.ecrit, jour, noeud: f, libre: true });
+      }
+      tot.n++;
+    });
     const vu = (id: string): boolean => { const n = taxo.find(x => x.id === id); return [...(n.competences ?? []), ...(n.via ?? [])].some((c: string) => actif.has(c)) || (fils[id] ?? []).some(x => vu(x.id)); };
     const nv: Record<string, boolean> = {}; taxo.forEach(n => (nv[n.id] = vu(n.id)));
-    return { fils, stat, fmt, liste, tot, nbItems, nv };
+    return { fils, stat, fmt, liste, tot, nbItems, nv, mots };
   }, [data, res, comps, taxo, perimetre, noeuds]);
 
   const nom = (id: string) => taxo.find(n => n.id === id)?.nom ?? id;
@@ -104,9 +126,21 @@ export default function Bilan({ data, res, comps, taxo, perimetre, noeuds, analy
         <h2>Points forts</h2>
         {forts.length ? <ul className="liste">{forts.map(x => <li key={x.n.id}><button onClick={() => setChemin(racine(x.n.id))}>{x.n.nom}<em>{nom(x.n.parent)}</em></button><b>{P(pct(x.s))}</b><em>{x.s.j}/{x.s.n}</em></li>)}</ul> : <p className="vide">Pas encore de point fort (au moins {MIN} exercices et {P(SEUIL_FORT)}).</p>}
         <h2>Lacunes</h2>
-        {lacunes.length ? <ul className="liste">{lacunes.map(x => <li key={x.n.id}><button onClick={() => setChemin(racine(x.n.id))}>{x.n.nom}<em>{nom(x.n.parent)}</em></button><b>{P(pct(x.s))}</b><em>{x.s.j}/{x.s.n}</em></li>)}</ul> : <p className="vide">Aucune lacune pour l’instant (moins de {P(SEUIL_LACUNE)}).</p>}
+        {lacunes.length ? <ul className="liste">{lacunes.map(x => <li key={x.n.id}><button onClick={() => setChemin(racine(x.n.id))}>{x.n.nom}<em>{nom(x.n.parent)}</em><em className="mots-l">{[...new Set(M.mots[x.n.id].map((m: any) => m.mot))].slice(0, 5).join(", ")}</em></button><b>{P(pct(x.s))}</b><em>{x.s.j}/{x.s.n}</em></li>)}</ul> : <p className="vide">Aucune lacune pour l’instant (moins de {P(SEUIL_LACUNE)}).</p>}
       </>}
 
+      {(() => {
+        const L: any[] = courant ? M.mots[courant] : racinesMots(M, taxo);
+        if (!L.length) return null;
+        const par: Record<string, any> = {};
+        L.forEach(m => { const c = (par[m.mot.toLowerCase()] ||= { mot: m.mot, n: 0, ecrits: new Set<string>(), noeud: m.noeud, jours: new Set<number>() }); c.n++; if (m.ecrit) c.ecrits.add(m.ecrit); c.jours.add(m.jour); });
+        const T = Object.values(par).sort((a: any, b: any) => b.n - a.n || a.mot.localeCompare(b.mot));
+        return <>
+          <h2>Erreurs mot par mot ({L.length})</h2>
+          <p className="sub">Chaque mot marqué faux à la correction, avec ce que l’enfant a écrit quand c’est noté. Le bilan se base sur ces mots.</p>
+          <ul className="liste mots-liste">{T.slice(0, 40).map((c: any) => <li key={c.mot}><button onClick={() => setChemin(racine(c.noeud))}><b>{c.mot}</b>{c.ecrits.size > 0 && <em>écrit : {[...c.ecrits].join(", ")}</em>}<em>{nom(c.noeud)} · jour {[...c.jours].join(", ")}</em></button>{c.n > 1 && <b>×{c.n}</b>}</li>)}</ul>
+        </>;
+      })()}
       {!feuille && <><h2>{courant ? "Détail" : "Explorer par branche"}</h2><div className="nds">{enfants.map(n => <Carte key={n.id} n={n} />)}</div></>}
 
       {feuille && <>
@@ -114,7 +148,7 @@ export default function Bilan({ data, res, comps, taxo, perimetre, noeuds, analy
         <div className="lignes">
           {M.liste[courant!].map((r: any, i: number) => (
             <div key={r.it.id} className={"ligne fixe" + (r.etat === "faux" ? " err" : "")}>
-              <i>J{r.jour}</i><span className="tx"><Phrase it={r.it} /></span>
+              <i>J{r.jour}</i><span className="tx">{r.it.libre ? <><b>{r.it.cible}</b> <small>{r.it.enonce}</small></> : <Phrase it={r.it} />}</span>
               <span className="etat">{r.etat === "juste" ? "✓" : r.etat === "faux" ? "✕" : "–"}</span>
             </div>
           ))}

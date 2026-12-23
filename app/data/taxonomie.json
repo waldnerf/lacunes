@@ -379,6 +379,15 @@
       ]
     },
     {
+      "id": "L.DICT",
+      "parent": "L.MOTS",
+      "nom": "Mots d’une dictée ou d’une réécriture",
+      "aide": "mots quelconques marqués faux à la correction, hors mots ciblés",
+      "via": [
+        "L-USU"
+      ]
+    },
+    {
       "id": "L.MUET",
       "parent": "L.MOTS",
       "nom": "Lettre muette finale",
