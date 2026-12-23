@@ -126,16 +126,26 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
   const affiche = focus ? jour.blocs.filter((b: any) => b.id === focus) : jour.blocs;
   const retour = () => { if (enfant) { window.location.href = `/enfant/jour/${cur}`; return; } setFocus(null); setCur(null); window.scrollTo({ top: 0 }); };
   const blocFocus = focus ? jour.blocs.find((b: any) => b.id === focus) : null;
+  const rang = (b: any) => b.rang ?? jour.blocs.findIndex((x: any) => x.id === b.id) + 1, nbB = (b: any) => b.nb ?? jour.blocs.length;
   const errBloc = (b: any) => b.items.filter((it: any) => res.items[it.id]?.etat === "faux").length;
   return (
     <>
       <main className="wrap">
-        <div className="top"><button className="nav" aria-label="Retour à la semaine" onClick={retour}>‹</button><h1>Jour {cur}<small>{blocFocus ? blocFocus.titre : `${nbErr(jour)} erreur${nbErr(jour) > 1 ? "s" : ""}`}</small></h1></div>
+        <div className="bandeau corr-bandeau">
+          <div className="top"><button className="nav" aria-label="Retour à la semaine" onClick={retour}>‹</button><h1>Correction<small>Jour {cur}{blocFocus ? "" : ` · ${nbErr(jour)} erreur${nbErr(jour) > 1 ? "s" : ""}`}</small></h1></div>
+          {blocFocus && (
+            <div className="corr-act">
+              <span className="k">Activité {rang(blocFocus)} sur {nbB(blocFocus)}</span>
+              <b>{blocFocus.titre}</b>
+              <span className="m">{TYPE[blocFocus.type]} · {blocFocus.items.length} à vérifier · {errBloc(blocFocus)} erreur{errBloc(blocFocus) > 1 ? "s" : ""}{valide(cur, blocFocus.id) ? " · corrigé" : ""}</span>
+            </div>
+          )}
+        </div>
         <p className="hint">{enfant ? <>Compare avec ta feuille. Touche ce qui est <b>faux</b>. Le reste est compté juste.</> : <>Touchez ce qui est <b>faux</b> sur la feuille de l’enfant. Le reste est compté juste.</>}</p>
         {(jour.consignes_parent ?? []).length > 0 && <details className="imp" style={{ margin: "0 0 4px" }}><summary>Consignes pour l’adulte</summary>{jour.consignes_parent.map((c: string, i: number) => <p key={i} style={{ margin: "6px 0" }}>{c}</p>)}</details>}
         {affiche.map((b: any) => (
           <section key={b.id}>
-            <div className="bt">{b.titre}<small>{valide(cur, b.id) ? "✓ corrigé · " : ""}{errBloc(b)} erreur{errBloc(b) > 1 ? "s" : ""} · {TYPE[b.type]}</small></div>
+            <div className={"bt" + (focus ? " bt-focus" : "")}><span className="k">Activité {rang(b)} sur {nbB(b)}</span>{b.titre}<small>{valide(cur, b.id) ? "✓ corrigé · " : ""}{errBloc(b)} erreur{errBloc(b) > 1 ? "s" : ""} · {TYPE[b.type]}</small></div>
             {b.consigne_parent && <p className="hint">{b.consigne_parent}</p>}
             {b.type === "P-DICT" ? (
               <>

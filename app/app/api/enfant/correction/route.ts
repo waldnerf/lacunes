@@ -24,7 +24,7 @@ export async function GET(req: Request) {
   if (c.err) return c.err;
   const { sem, j, b } = c;
   const res = (await get("res:" + idSemaine(sem))) ?? { items: {}, jours: {}, blocs: {} };
-  const bb = { ...b, items: b.items.map((it: any) => it.type === "R-QCM" ? { ...it, lettre: LETTRES[ordreOptions(it).indexOf(it.reponses[0])] } : it) };
+  const bb = { ...b, rang: j.blocs.indexOf(b) + 1, nb: j.blocs.length, items: b.items.map((it: any) => it.type === "R-QCM" ? { ...it, lettre: LETTRES[ordreOptions(it).indexOf(it.reponses[0])] } : it) };
   return NextResponse.json({ semaine: { id: idSemaine(sem), titre: sem.titre, jours: [{ jour: j.jour, titre: j.titre, consignes_parent: [], blocs: [bb] }] }, res, enf: {} });
 }
 

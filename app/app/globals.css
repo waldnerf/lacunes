@@ -384,3 +384,21 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .deux .jr .mini { width:80px; max-width:80px; flex:none; }
 .deux .jr.cur { border-color:var(--fg); border-width:2px; }
 .deux .acorr { margin:0; }
+
+/* correction : on voit toujours quelle activité on corrige */
+.corr-bandeau .top { padding:12px 0 6px; } .corr-bandeau .top h1 { font-size:20px; }
+.corr-act { display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 12px; padding:8px 12px; margin:0 0 10px; border:2px solid var(--fg); border-radius:8px; }
+.corr-act .k { font-size:12px; text-transform:uppercase; letter-spacing:.06em; background:var(--fg); color:var(--bg); padding:2px 8px; border-radius:4px; }
+.corr-act b { font:700 20px/1.2 var(--sans); letter-spacing:-.02em; } .corr-act .m { margin-left:auto; font-size:13px; color:var(--g4); }
+.bt { display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; font-size:18px; font-weight:700; }
+.bt .k { font:500 12px var(--sans); text-transform:uppercase; letter-spacing:.06em; color:var(--g4); flex-basis:100%; }
+.bt-focus { display:none; }
+
+/* navigation de l exercice à droite de l exercice, plus en bas de l écran */
+.ex-grille { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; }
+.ex-nav { display:flex; flex-direction:column; gap:10px; }
+.ex-nav .btn { height:56px; font-size:17px; }
+@media (min-width:760px) { .ex-grille { grid-template-columns:minmax(0,1fr) 190px; align-items:start; } .ex-nav { position:sticky; top:150px; } }
+/* bouton icône de la barre (écran toujours allumé) */
+.icone { flex:none; width:40px; height:40px; display:grid; place-items:center; border:1px solid var(--g2); border-radius:var(--r); background:var(--bg); color:var(--fg); cursor:pointer; padding:0; }
+.icone.on { background:var(--fg); color:var(--bg); border-color:var(--fg); }

@@ -145,6 +145,8 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
         <div className="prog"><span style={{ width: `${(100 * (i + 1)) / E.length}%` }} /></div>
       </div></header>
       <main className="wrap large lecture-ex">
+        <div className="ex-grille">
+        <div className="ex-corps">
         <div className="partie"><b>{s.partie}</b>{s.titre}</div>
         <p className={"consigne" + (i === 0 ? " grand" : "")}>{s.consigne}</p>
 
@@ -165,12 +167,14 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
         {s.kind === "texte" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p></div>}
         {s.kind === "qcm" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p>
           <div className="choix-qcm">{s.options.map((o: string, k: number) => <div key={k}><b>{"abcdefgh"[k]}</b><span>{o}</span></div>)}</div></div>}
+        </div>
+        <aside className="ex-nav" aria-label="Navigation de l’exercice">
+          {dernier ? <button className="btn go" disabled={occ} onClick={finirActivite}>Terminer l’activité</button>
+            : <button className="btn go" onClick={suivant}>Suivant</button>}
+          <button className="btn ghost" disabled={i === 0} onClick={() => setI(i - 1)}>Précédent</button>
+        </aside>
+        </div>
       </main>
-      <div className="barre"><div className="wrap bar2">
-        <button className="btn ghost petit" disabled={i === 0} onClick={() => setI(i - 1)}>Précédent</button>
-        {dernier ? <button className="btn go" disabled={occ} onClick={finirActivite}>Terminer l’activité</button>
-          : <button className="btn go" onClick={suivant}>Suivant</button>}
-      </div></div>
     </div>
   );
 }
