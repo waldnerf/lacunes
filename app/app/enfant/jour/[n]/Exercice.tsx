@@ -124,8 +124,10 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
         <main className="wrap">
           <div className="top"><button className="nav" onClick={() => quitterFin()} aria-label="Retour aux activités">‹</button><h1>Bravo !<small>{bloc?.titre} terminé</small></h1><Accueil /></div>
           <div className="carte"><p className="phrase">Tu peux corriger ta feuille maintenant.</p></div>
-          <a className="btn go" style={{ display: "flex", alignItems: "center", justifyContent: "center", marginTop: 16 }} href={`/enfant/jour/${v.jour}/corriger/${actif}`}>Corriger ma feuille maintenant</a>
-          <button className="btn ghost" style={{ marginTop: 10 }} onClick={() => quitterFin(prochaine)}>Continuer sans corriger</button>
+          <div className="deux-btn">
+            <a className="btn go" href={`/enfant/jour/${v.jour}/corriger/${actif}`}>Corriger ma feuille maintenant</a>
+            <button className="btn ghost" onClick={() => quitterFin(prochaine)}>Continuer sans corriger</button>
+          </div>
         </main>
       </div>
     );

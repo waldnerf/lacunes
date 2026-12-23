@@ -265,7 +265,7 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .piste i.on { background:var(--fg); border-color:var(--fg); }
 
 .deux { display:grid; grid-template-columns:minmax(0,1fr); gap:0 28px; }
-@media (min-width:860px) { .deux { grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; } .deux .col:last-child { order:-1; } }
+@media (min-width:860px) { .deux { grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; } }
 
 /* bandeau fixe : « Jour 2 » reste visible au défilement */
 .bandeau { position:sticky; top:0; z-index:20; background:var(--bg); border-bottom:1px solid var(--g2); }
@@ -297,3 +297,69 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .tl { display:grid; grid-template-columns:4.2em 1fr; align-items:end; gap:12px; padding:10px 0; font-size:clamp(20px,1.4vw + 11px,24px); border-bottom:1px solid var(--g2); }
 .tl span { text-align:right; } .lecture .tl .trou { width:100%; min-width:0; height:1.2em; margin:0; }
 @media (max-width:520px) { .tab6 { grid-template-columns:1fr; grid-template-rows:none; grid-auto-flow:row; } }
+
+.deux-btn { display:flex; gap:10px; margin-top:16px; } .deux-btn .btn { flex:1; width:auto; white-space:nowrap; }
+@media (max-width:420px) { .deux-btn .btn { padding:0 8px; font-size:14px; } }
+
+.auj-t { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+.auj-t em { flex:none; height:48px; padding:0 26px; font-size:17px; }
+.aujourdhui ul { margin:10px 0 0; }
+.veille { max-width:1080px; margin:0 auto; padding:8px 20px 20px; text-align:right; }
+.veille .btn { height:36px; width:auto; padding:0 14px; font-size:13px; }
+
+.aujourdhui ul { columns:2; column-gap:24px; } .aujourdhui li { break-inside:avoid; }
+@media (max-width:640px) { .aujourdhui ul { columns:1; } .auj-t em { height:44px; padding:0 18px; } }
+
+.veille { padding:0 20px 6px; display:flex; justify-content:flex-end; } .veille .btn { height:32px; }
+
+/* Mes progrès : tableau de bord tablette */
+.dash-haut { display:grid; gap:10px; margin:0 0 12px; }
+.dash-haut .rang { margin:0; }
+.dash-haut .tuiles div { padding:8px; }
+.dash { display:grid; gap:12px; grid-template-columns:minmax(0,1fr); align-items:start; }
+.pan { border:1px solid var(--g2); border-radius:8px; padding:12px 14px; margin:0 0 12px; background:#fff; }
+.pan h2 { font:600 15px/1.2 var(--sans); letter-spacing:-.01em; margin:0 0 8px; }
+.pan .sub { margin:0 0 8px; font-size:13px; }
+.dash-droite .pan:last-child { margin-bottom:0; }
+.pan-scroll { overflow:auto; max-height:56vh; -webkit-overflow-scrolling:touch; }
+.pan-scroll .defile { overflow:visible; }
+.dash .chaleur td { min-width:48px; height:40px; font-size:14px; }
+.dash .chaleur tbody th { font-size:14px; min-width:150px; padding:0 10px 0 0; }
+.dash .chaleur thead th { font-size:12px; position:sticky; top:0; background:#fff; z-index:2; padding:6px 0; }
+.dash .chaleur tbody th a, .dash .chaleur thead th a { display:inline-block; padding:8px 4px; }
+.jrs { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px; }
+.jrs a { display:flex; flex-direction:column; align-items:center; gap:4px; padding:8px 2px; border:1px solid var(--g2); border-radius:var(--r); text-decoration:none; color:inherit; min-height:64px; }
+.jrs em { font-style:normal; font-size:12px; color:var(--g4); } .jrs span { font-size:12px; }
+.jrs i { width:14px; height:14px; border-radius:50%; border:2px solid var(--fg); }
+.jrs .fini i { background:var(--fg); } .jrs .commence i { background:linear-gradient(90deg,var(--fg) 50%,#fff 50%); }
+.faibles { list-style:none; margin:0; padding:0; }
+.faibles a { display:flex; align-items:center; gap:10px; min-height:44px; border-top:1px solid var(--g2); text-decoration:none; color:inherit; }
+.faibles li:first-child a { border-top:0; } .faibles a span { flex:1; font-size:14px; } .faibles b { font-variant-numeric:tabular-nums; } .faibles i { font-style:normal; color:var(--g4); }
+.dash .colonnes { margin:0; } .dash .colonnes a { color:inherit; text-decoration:none; }
+.doms { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:0 16px; }
+.pan-domaines .desc { margin:0; }
+.dash-haut .tuiles { grid-template-columns:repeat(3,minmax(0,1fr)); }
+@media (min-width:860px) {
+  .dash { grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); }
+  .dash-haut { grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); align-items:stretch; }
+  .dash-haut .tuiles { grid-template-columns:1fr; grid-auto-rows:1fr; }
+  .dash-haut .tuiles div { display:flex; align-items:center; justify-content:center; gap:12px; text-align:left; }
+  .dash-haut .tuiles b { font-size:24px; } .dash-haut .tuiles span { font-size:14px; }
+  .pan-scroll { max-height:calc(100vh - 380px); min-height:220px; }
+  .pan-carte { margin:0; }
+}
+
+.dash .chaleur { width:100%; } .dash .chaleur td { min-width:56px; }
+.dash-haut .rang { padding:8px 14px; } .dash-haut .rang img { height:60px; width:auto; }
+.dash-haut .rang-t { margin-bottom:2px; }
+.faibles a { min-height:40px; }
+@media (min-width:860px) {
+  .dash-haut .tuiles div { padding:2px 8px; }
+  .dash-haut .tuiles { gap:6px; }
+  .pan-scroll { max-height:calc(100vh - 330px); }
+}
+
+.colonnes > a { flex:0 0 52px; text-align:center; display:block; }
+.dash .colonnes span { height:56px; } .dash .colonnes { gap:14px; }
+.dash-droite .legende { margin:6px 0 0; font-size:12px; }
+.dash .jrs a { min-height:56px; padding:6px 2px; }

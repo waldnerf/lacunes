@@ -49,35 +49,31 @@ export default async function Tableau() {
 
       <div className="deux">
       <div className="col">
-      <div className="bilan-sem">
-        <div><b>Semaine</b><span>{faitSem} / {totalSem} exercices · {nbJours} jour{nbJours > 1 ? "s" : ""} sur {J.length}</span></div>
-        <div className="prog"><span style={{ width: pc(faitSem, totalSem) }} /></div>
-        <div className="corr-ligne"><span>Activités corrigées</span><b>{nbCorrigees} / {nbActivites}</b></div>
-      </div>
-      {aCorriger.length > 0 && (
-        <div className="acorr">
-          <small>À corriger ({aCorriger.length})</small>
-          {aCorriger.slice(0, 4).map(a => <Link key={a.jour + a.id} href={`/enfant/jour/${a.jour}/corriger/${a.id}`}><span>Jour {a.jour} · {a.titre}</span><em>Corriger →</em></Link>)}
-          {aCorriger.length > 4 && <p>et {aCorriger.length - 4} autre{aCorriger.length - 4 > 1 ? "s" : ""}, dans chaque jour</p>}
-        </div>
-      )}
-      </div>
-      <div className="col">
-
       {prochain ? (
         <Link href={`/enfant/jour/${prochain.jour}`} className="aujourdhui">
-          <small>{retard ? `À rattraper · ${nom(prochain.jour)}` : "Aujourd’hui"}</small>
-          <b>Jour {prochain.jour}</b>
-          <span>{prochain.titre}</span>
+          <div className="auj-t">
+            <div>
+              <small>{retard ? `À rattraper · ${nom(prochain.jour)}` : "Aujourd’hui"}</small>
+              <b>Jour {prochain.jour}</b>
+              <span>{prochain.titre}</span>
+            </div>
+            <em>{prochain.fait > 0 ? "Continuer" : "Commencer"}</em>
+          </div>
           <div className="prog petit"><span style={{ width: pc(prochain.fait, prochain.total) }} /></div>
           <p className="cnt">{prochain.fait} / {prochain.total} exercices</p>
           <ul>{prochain.blocs.map((b: any) => <li key={b.id}>{b.titre}</li>)}</ul>
-          <em>{prochain.fait > 0 ? "Continuer →" : "Commencer →"}</em>
         </Link>
       ) : (
         <div className="aujourdhui fini"><small>Aujourd’hui</small><b>Bravo !</b><span>Tout est fait pour aujourd’hui. À demain.</span></div>
       )}
 
+      </div>
+      <div className="col">
+      <div className="bilan-sem">
+        <div><b>Semaine</b><span>{faitSem} / {totalSem} exercices · {nbJours} jour{nbJours > 1 ? "s" : ""} sur {J.length}</span></div>
+        <div className="prog"><span style={{ width: pc(faitSem, totalSem) }} /></div>
+        <div className="corr-ligne"><span>Activités corrigées</span><b>{nbCorrigees} / {nbActivites}</b></div>
+      </div>
       <div className="semaine">
         {J.map((j: any) => {
           const futur = j.jour > auj, cur = prochain && j.jour === prochain.jour;
@@ -91,6 +87,13 @@ export default async function Tableau() {
           );
         })}
       </div>
+      {aCorriger.length > 0 && (
+        <div className="acorr">
+          <small>À corriger ({aCorriger.length})</small>
+          {aCorriger.slice(0, 4).map(a => <Link key={a.jour + a.id} href={`/enfant/jour/${a.jour}/corriger/${a.id}`}><span>Jour {a.jour} · {a.titre}</span><em>Corriger →</em></Link>)}
+          {aCorriger.length > 4 && <p>et {aCorriger.length - 4} autre{aCorriger.length - 4 > 1 ? "s" : ""}, dans chaque jour</p>}
+        </div>
+      )}
       </div>
       </div>
     </main>
