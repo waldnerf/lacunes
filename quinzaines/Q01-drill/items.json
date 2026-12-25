@@ -4606,7 +4606,8 @@
    "consignes_parent": [
     "Rappel (3 min, de mémoire) : demande à l’enfant les règles des verbes du jour, puis vérifie avec la fiche du cahier. 2e groupe : -is, -is, -it, -issons, -issez, -issent (on entend « iss » au pluriel). verbes en -dre : au singulier on garde le d (je prends, il prend) ; au pluriel, apprendre fait nous apprenons, ils apprennent, répondre fait nous répondons, ils répondent. e/é devient è au singulier et à ils (je lève) ; jeter et appeler doublent le t et le l (je jette, j’appelle). courir : je cours, nous courons, ils courent.",
     "Séries : l’enfant écrit les 6 formes sans regarder le cahier. Phrases : il dit d’abord à voix haute par quel pronom il remplace le sujet (« les enfants, c’est ils »).",
-    "Pas d’aide pendant les exercices : on corrige ensemble à la fin, et on réécrit les formes ratées."
+    "Pas d’aide pendant les exercices : on corrige ensemble à la fin, et on réécrit les formes ratées.",
+    "Piège « ent » : dans parent, dent, vent, serpent, moment, « ent » fait partie du mot ; au pluriel on ajoute s. Seul le « -ent » d’un verbe avec ils/elles est la marque du pluriel."
    ],
    "blocs": [
     {
@@ -5351,6 +5352,350 @@
        "difficulte": 2,
        "noeud": "G.NB",
        "id": "Q01-J5-B4-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "le voisin content → ___",
+       "reponses": [
+        "les voisins contents"
+       ],
+       "aide": "pense au déterminant, au nom et à l’adjectif",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q01-J5-B4-05"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une chaussure noire → ___",
+       "reponses": [
+        "des chaussures noires"
+       ],
+       "aide": "pense au déterminant, au nom et à l’adjectif",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q01-J5-B4-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "ma cousine → ___",
+       "reponses": [
+        "mes cousines"
+       ],
+       "aide": "pense au déterminant, au nom et à l’adjectif",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q01-J5-B4-07"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "ce garçon poli → ___",
+       "reponses": [
+        "ces garçons polis"
+       ],
+       "aide": "pense au déterminant, au nom et à l’adjectif",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q01-J5-B4-08"
+      }
+     ]
+    },
+    {
+     "id": "B9",
+     "type": "C-TROU",
+     "titre": "Au pluriel : le piège « ent »",
+     "consigne": "Écris le groupe de mots au pluriel. Attention : dans ces mots, « ent » fait partie du mot. On le garde et on ajoute s.",
+     "consigne_parent": "« parent », « dent », « vent » se terminent par ent au singulier : ce n’est pas la marque du pluriel. Au pluriel on ajoute s : des parents.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un parent gentil → ___",
+       "reponses": [
+        "des parents gentils"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une dent → ___",
+       "reponses": [
+        "des dents"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un serpent → ___",
+       "reponses": [
+        "des serpents"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-03"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "le vent fort → ___",
+       "reponses": [
+        "les vents forts"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un moment → ___",
+       "reponses": [
+        "des moments"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-05"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "mon parent → ___",
+       "reponses": [
+        "mes parents"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un vêtement chaud → ___",
+       "reponses": [
+        "des vêtements chauds"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-07"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un bâtiment → ___",
+       "reponses": [
+        "des bâtiments"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-08"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un accent → ___",
+       "reponses": [
+        "des accents"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-09"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un appartement → ___",
+       "reponses": [
+        "des appartements"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-10"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un instrument → ___",
+       "reponses": [
+        "des instruments"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-11"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "ton client → ___",
+       "reponses": [
+        "tes clients"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B9-12"
+      }
+     ]
+    },
+    {
+     "id": "B10",
+     "type": "R-QCM",
+     "titre": "« ent » : pluriel ou pas ?",
+     "consigne": "Regarde le mot entre guillemets. Que fait « ent » ? Écris la lettre.",
+     "consigne_parent": "Test à faire à voix haute : peut-on dire « il » ou « un » devant ? « ils chantent » : verbe au pluriel. « un parent » : un seul, donc ent fait partie du mot.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Mon « parent » est gentil.",
+       "options": [
+        "il fait partie du mot",
+        "il marque le pluriel d’un verbe"
+       ],
+       "reponses": [
+        "il fait partie du mot"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B10-01"
+      },
+      {
+       "competence": "G-SV",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Les élèves « chantent » à l’école.",
+       "options": [
+        "il fait partie du mot",
+        "il marque le pluriel d’un verbe"
+       ],
+       "reponses": [
+        "il marque le pluriel d’un verbe"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B10-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Le « vent » est fort.",
+       "options": [
+        "il fait partie du mot",
+        "il marque le pluriel d’un verbe"
+       ],
+       "reponses": [
+        "il fait partie du mot"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B10-03"
+      },
+      {
+       "competence": "G-SV",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Ils « répondent » au maître.",
+       "options": [
+        "il fait partie du mot",
+        "il marque le pluriel d’un verbe"
+       ],
+       "reponses": [
+        "il marque le pluriel d’un verbe"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B10-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Le « serpent » est jaune.",
+       "options": [
+        "il fait partie du mot",
+        "il marque le pluriel d’un verbe"
+       ],
+       "reponses": [
+        "il fait partie du mot"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B10-05"
+      },
+      {
+       "competence": "G-SV",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Les chiens « courent » vite.",
+       "options": [
+        "il fait partie du mot",
+        "il marque le pluriel d’un verbe"
+       ],
+       "reponses": [
+        "il marque le pluriel d’un verbe"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B10-06"
       }
      ]
     },
@@ -5632,110 +5977,110 @@
      "titre": "Dictée de mots",
      "consigne": "Écris les mots que tu entends.",
      "audio": true,
-     "consigne_parent": "Le site lit chaque mot à haute voix. Ce sont des mots courants de 4e primaire. Touche les mots mal écrits ; tu peux noter ce que l’enfant a écrit.",
+     "consigne_parent": "Le site lit chaque mot à haute voix. Tous viennent des exercices du jour. Touche les mots mal écrits ; tu peux noter ce que l’enfant a écrit.",
      "items": [
       {
-       "competence": "L-CC",
+       "competence": "L-GGE",
        "format": "P",
        "type": "PHONO",
-       "cible": "reçu",
+       "cible": "gentil",
        "reponses": [
-        "reçu"
+        "gentil"
        ],
+       "noeud": "L.GGE",
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.CC",
        "id": "Q01-J5-B8-01"
-      },
-      {
-       "competence": "L-GGU",
-       "format": "P",
-       "type": "PHONO",
-       "cible": "bague",
-       "reponses": [
-        "bague"
-       ],
-       "theme": "mots",
-       "difficulte": 2,
-       "noeud": "L.GGU",
-       "id": "Q01-J5-B8-02"
       },
       {
        "competence": "L-GGE",
        "format": "P",
        "type": "PHONO",
-       "cible": "plage",
+       "cible": "boulangerie",
        "reponses": [
-        "plage"
+        "boulangerie"
        ],
-       "theme": "mots",
-       "difficulte": 2,
        "noeud": "L.GGE",
-       "id": "Q01-J5-B8-03"
-      },
-      {
-       "competence": "L-SSS",
-       "format": "P",
-       "type": "PHONO",
-       "cible": "chaussure",
-       "reponses": [
-        "chaussure"
-       ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.SSS",
-       "id": "Q01-J5-B8-04"
+       "id": "Q01-J5-B8-02"
       },
       {
        "competence": "L-MBP",
        "format": "P",
        "type": "PHONO",
-       "cible": "timbre",
+       "cible": "lampe",
        "reponses": [
-        "timbre"
+        "lampe"
        ],
+       "noeud": "L.MBP",
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.MBP",
+       "id": "Q01-J5-B8-03"
+      },
+      {
+       "competence": "L-CC",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "piscine",
+       "reponses": [
+        "piscine"
+       ],
+       "noeud": "L.CC",
+       "theme": "mots",
+       "difficulte": 2,
+       "id": "Q01-J5-B8-04"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "repas",
+       "reponses": [
+        "repas"
+       ],
+       "noeud": "L.MUET",
+       "theme": "mots",
+       "difficulte": 2,
        "id": "Q01-J5-B8-05"
       },
       {
        "competence": "L-MUET",
        "format": "P",
        "type": "PHONO",
-       "cible": "gris",
+       "cible": "parent",
        "reponses": [
-        "gris"
+        "parent"
        ],
+       "noeud": "L.MUET",
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.MUET",
        "id": "Q01-J5-B8-06"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "pourquoi",
+       "cible": "question",
        "reponses": [
-        "pourquoi"
+        "question"
        ],
+       "noeud": "L.USU",
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.USU",
        "id": "Q01-J5-B8-07"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "aujourd’hui",
+       "cible": "maître",
        "reponses": [
-        "aujourd’hui"
+        "maître"
        ],
+       "noeud": "L.USU",
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.USU",
        "id": "Q01-J5-B8-08"
       }
      ]
@@ -5746,51 +6091,23 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Je finis mon livre. Nous apprenons une chanson. Tu préfères la soupe chaude. Ils vont au marché, et ils achètent des fruits. Vous vous habillez vite.",
+     "texte": "Les parents vont à la piscine. Nous achetons du pain à la boulangerie. Tu réponds à la question du maître. Les voisins ont un chien noir.",
      "lignes": 6,
      "consigne_parent": "Écoute avec lui, puis touche les mots ratés dans le texte.",
      "items": [
       {
-       "competence": "V-PR2",
+       "competence": "G-NB",
        "format": "P",
        "type": "P-DICT",
-       "cible": "finis",
+       "cible": "parents",
        "occurrence": 1,
        "reponses": [
-        "finis"
+        "parents"
        ],
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.IR",
        "id": "Q01-J5-B7-01"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "apprenons",
-       "occurrence": 1,
-       "reponses": [
-        "apprenons"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q01-J5-B7-02"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "préfères",
-       "occurrence": 1,
-       "reponses": [
-        "préfères"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q01-J5-B7-03"
       },
       {
        "competence": "V-PRA",
@@ -5801,37 +6118,65 @@
        "reponses": [
         "vont"
        ],
+       "noeud": "V.PRES.AUX",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
-       "id": "Q01-J5-B7-04"
+       "id": "Q01-J5-B7-02"
       },
       {
        "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "achètent",
+       "cible": "achetons",
        "occurrence": 1,
        "reponses": [
-        "achètent"
+        "achetons"
        ],
+       "noeud": "V.PRES.INST",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q01-J5-B7-05"
+       "id": "Q01-J5-B7-03"
       },
       {
        "competence": "V-PR3",
        "format": "P",
        "type": "P-DICT",
-       "cible": "habillez",
+       "cible": "réponds",
        "occurrence": 1,
        "reponses": [
-        "habillez"
+        "réponds"
        ],
+       "noeud": "V.PRES.DRE",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.PRON",
+       "id": "Q01-J5-B7-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "voisins",
+       "occurrence": 1,
+       "reponses": [
+        "voisins"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q01-J5-B7-05"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "ont",
+       "occurrence": 1,
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
        "id": "Q01-J5-B7-06"
       }
      ]

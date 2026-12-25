@@ -66,6 +66,8 @@ Classé **P3 (socle)** : prioritaire s'il est en échec, car il conditionne la s
 
 **Règle v1.7 : une dictée par jour, tous les jours** (au moins une, bloc `P-DICT` avec `audio: true`, §9.5), même les jours sans « Dictée flash » prévue. Exception : un jour déjà fait quand la règle s'applique (Q01, jour 1) n'est pas rouvert. La dictée du jour réutilise les formes travaillées ce jour-là.
 
+**Règle v1.10 (à partir du 26 décembre 2026) :** les deux dictées du jour n’utilisent **que des mots présents dans les exercices de ce jour** (énoncés, réponses, séries). Chaque jour comporte aussi un drill « piège ent » : des mots où « ent » fait partie du mot (*parent, dent, vent, serpent, moment*), à mettre au pluriel avec s, et un choix pour les distinguer du « -ent » des verbes au pluriel.
+
 **Règle v1.9 : deux dictées par jour à partir du 24 décembre 2026** (Q01, jours 3 à 5, puis toutes les semaines suivantes) : une **dictée de mots** (bloc `PHONO` avec `audio: true`, 8 mots) puis la **dictée de phrases** (`P-DICT`, règle ci-dessus). Les jours déjà commencés (Q01, jours 1 et 2) gardent leur contenu. Les mots sont de niveau 4e primaire (P4) : mots courants et mots-outils invariables (*toujours, souvent, beaucoup, pourquoi, aujourd’hui*), plus un mot par règle d’orthographe du trimestre (c/ç, g/ge, g/gu, s/ss, m devant b, m, p, lettre muette finale). Chaque mot porte le nœud de notation de sa règle (`L.CC`, `L.GGE`, `L.GGU`, `L.SSS`, `L.MBP`, `L.MUET`, `L.USU`).
 
 J7 = **séance ludique** (même durée) : défi dictée chronométrée, quiz oral, jeu de cartes de conjugaison.
