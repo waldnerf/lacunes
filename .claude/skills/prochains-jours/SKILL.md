@@ -25,8 +25,8 @@ Une ligne par jour. Chaque dimension reçoit une décision et le chiffre qui la 
 | 7 | Difficulté | Avec quelle aide ? | Exemple puis aide, puis sans aide. Viser 70 à 85 % de réussite. |
 | 8 | Mélange | Faut-il choisir la règle ? | À partir du 2e jour, au moins 3 groupes verbaux par jour et des cas proches ensemble. |
 | 9 | Reprise espacée | Quand revoir les ratés ? | Le lendemain, puis 2 à 3 jours après. Dernier jour : mélange de tous les ratés. |
-| 10 | Volume | Combien ? | Environ 45 exercices, 25 minutes. Un objectif écrit par jour. |
-| 11 | Dictées | Quels mots ? | Une dictée de mots et une de phrases, avec **seulement des mots des exercices du jour**, dont les ratés. |
+| 10 | Volume | Combien ? | Environ 45 exercices, 25 minutes. Un objectif écrit par jour, qui n’annonce ni les règles ni les mots à venir (titres compris). |
+| 11 | Dictées | Quels mots ? | Une dictée de 10 mots et une de 8 phrases, avec **seulement des mots des exercices du jour**, dont les ratés. |
 | 12 | Correction | Quel retour ? | Après chaque activité ; refaire les ratés ; noter « il a écrit ». |
 | 13 | Pièges | Quelle confusion viser ? | Un drill ciblé par jour (ex. « ent » partie du mot : parent, dent, vent). |
 

@@ -8,11 +8,11 @@
  "jours": [
   {
    "jour": 1,
-   "titre": "Appeler, jeter et le féminin en -trice",
+   "titre": "Verbes et accords",
    "themes": [
     "mix"
    ],
-   "objectif": "Doubler le l et le t au bon endroit avec appeler et jeter, former le féminin en -trice, et écrire toujours, souvent, beaucoup et question.",
+   "objectif": "Bien écouter, réfléchir à chaque terminaison et relire avant de dire « j’ai fini ».",
    "consignes_parent": [
     "Rappel (3 min, de mémoire) : Appeler et jeter : on double le l ou le t avec je, tu, il et ils, pas avec nous ni vous.",
     "Corriger après chaque activité, faire réécrire les formes ratées et noter « il a écrit »."
@@ -585,7 +585,7 @@
     {
      "id": "B6",
      "type": "C-TROU",
-     "titre": "Au pluriel : le piège « ent »",
+     "titre": "Au pluriel",
      "consigne": "Écris au pluriel.",
      "items": [
       {
@@ -797,6 +797,84 @@
        "difficulte": 2,
        "noeud": "L.USU",
        "id": "Q02-J1-B7-04"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "maîtresse",
+       "reponses": [
+        "maîtresse"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J1-B7-05"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "poubelle",
+       "reponses": [
+        "poubelle"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J1-B7-06"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "actrice",
+       "reponses": [
+        "actrice"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J1-B7-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "directrice",
+       "reponses": [
+        "directrice"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J1-B7-08"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "balle",
+       "reponses": [
+        "balle"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J1-B7-09"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "accident",
+       "reponses": [
+        "accident"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
+       "id": "Q02-J1-B7-10"
       }
      ]
     },
@@ -806,8 +884,8 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Les acteurs sont toujours contents. Tu jettes souvent le papier. Vous avez beaucoup de questions.",
-     "lignes": 6,
+     "texte": "Les acteurs sont toujours contents. Tu jettes souvent le papier. Vous avez beaucoup de questions. Nous appelons le chien dans le jardin. Les élèves appellent souvent leur maîtresse. Il jette la balle à son ami. La directrice est contente. Les enfants jettent les vieux journaux.",
+     "lignes": 12,
      "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
      "items": [
       {
@@ -879,6 +957,76 @@
        "difficulte": 2,
        "noeud": "G.NB",
        "id": "Q02-J1-B8-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "appelons",
+       "occurrence": 1,
+       "reponses": [
+        "appelons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B8-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "appellent",
+       "occurrence": 1,
+       "reponses": [
+        "appellent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B8-07"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "jette",
+       "occurrence": 1,
+       "reponses": [
+        "jette"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B8-08"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "contente",
+       "occurrence": 1,
+       "reponses": [
+        "contente"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B8-09"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "journaux",
+       "occurrence": 1,
+       "reponses": [
+        "journaux"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B8-10"
       }
      ]
     }
@@ -886,11 +1034,11 @@
   },
   {
    "jour": 2,
-   "titre": "Lever, acheter, les verbes en -dre et le féminin en -onne, -enne",
+   "titre": "Verbes, accords et mots",
    "themes": [
     "mix"
    ],
-   "objectif": "Écrire lever et acheter, passer de il à ils avec les verbes en -dre, et choisir g, ge ou gu.",
+   "objectif": "Chercher qui fait l’action avant d’écrire le verbe, puis relire.",
    "consignes_parent": [
     "Rappel (3 min, de mémoire) : Lever et acheter prennent è avec je, tu, il et ils. Avec ils, prendre double le n : ils prennent.",
     "Corriger après chaque activité, faire réécrire les formes ratées et noter « il a écrit »."
@@ -1483,7 +1631,7 @@
     {
      "id": "B6",
      "type": "C-TROU",
-     "titre": "g, ge ou gu ?",
+     "titre": "Mots à compléter",
      "consigne": "Complète et écris le mot en entier.",
      "items": [
       {
@@ -1695,6 +1843,84 @@
        "difficulte": 2,
        "noeud": "L.GGE",
        "id": "Q02-J2-B7-04"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "bague",
+       "reponses": [
+        "bague"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J2-B7-05"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "guitare",
+       "reponses": [
+        "guitare"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J2-B7-06"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "pigeon",
+       "reponses": [
+        "pigeon"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q02-J2-B7-07"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "vague",
+       "reponses": [
+        "vague"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J2-B7-08"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "lionne",
+       "reponses": [
+        "lionne"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J2-B7-09"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "gardienne",
+       "reponses": [
+        "gardienne"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J2-B7-10"
       }
      ]
     },
@@ -1704,8 +1930,8 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Les enfants prennent le bus au village. Le garçon gentil apprend le français. Nous achetons le repas froid.",
-     "lignes": 6,
+     "texte": "Les enfants prennent le bus au village. Le garçon gentil apprend le français. Nous achetons le repas froid. Mes parents entendent le bruit du vent. Ils répondent au maître. Les élèves apprennent une leçon. Tu lèves la main. La championne est gentille.",
+     "lignes": 12,
      "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
      "items": [
       {
@@ -1763,6 +1989,76 @@
        "difficulte": 2,
        "noeud": "G.NB",
        "id": "Q02-J2-B8-04"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "entendent",
+       "occurrence": 1,
+       "reponses": [
+        "entendent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B8-05"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "répondent",
+       "occurrence": 1,
+       "reponses": [
+        "répondent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B8-06"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "apprennent",
+       "occurrence": 1,
+       "reponses": [
+        "apprennent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B8-07"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "lèves",
+       "occurrence": 1,
+       "reponses": [
+        "lèves"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B8-08"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "gentille",
+       "occurrence": 1,
+       "reponses": [
+        "gentille"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J2-B8-09"
       }
      ]
     }
@@ -1770,11 +2066,11 @@
   },
   {
    "jour": 3,
-   "titre": "Préférer contre appeler, et le féminin en -ive",
+   "titre": "Verbes, accords et dictée",
    "themes": [
     "mix"
    ],
-   "objectif": "Garder é avec nous et vous pour préférer, former les féminins en -ive et les paires à part, et revoir les ratés du premier jour.",
+   "objectif": "Écrire sans se presser et vérifier chaque mot.",
    "consignes_parent": [
     "Rappel (3 min, de mémoire) : Préférer : è avec je, tu, il, ils ; é avec nous et vous. Sportif devient sportive ; roi devient reine.",
     "Corriger après chaque activité, faire réécrire les formes ratées et noter « il a écrit »."
@@ -2573,6 +2869,84 @@
        "difficulte": 2,
        "noeud": "L.USU",
        "id": "Q02-J3-B7-04"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "calme",
+       "reponses": [
+        "calme"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J3-B7-05"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "chocolat",
+       "reponses": [
+        "chocolat"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
+       "id": "Q02-J3-B7-06"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "sportive",
+       "reponses": [
+        "sportive"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J3-B7-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "reine",
+       "reponses": [
+        "reine"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J3-B7-08"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "jument",
+       "reponses": [
+        "jument"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
+       "id": "Q02-J3-B7-09"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "cheval",
+       "reponses": [
+        "cheval"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J3-B7-10"
       }
      ]
     },
@@ -2582,8 +2956,8 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Nous préférons la guitare. Les filles préfèrent un glaçon. Vous préférez travailler à la bibliothèque. Tu préfères le travail calme.",
-     "lignes": 6,
+     "texte": "Nous préférons la guitare. Les filles préfèrent un glaçon. Vous préférez travailler à la bibliothèque. Tu préfères le travail calme. La reine appelle son cheval. Le sportif joue de la guitare. Les rois préfèrent les juments noires. Tu appelles souvent ta sœur.",
+     "lignes": 12,
      "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
      "items": [
       {
@@ -2655,6 +3029,62 @@
        "difficulte": 2,
        "noeud": "G.NB",
        "id": "Q02-J3-B8-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "appelle",
+       "occurrence": 1,
+       "reponses": [
+        "appelle"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B8-06"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "joue",
+       "occurrence": 1,
+       "reponses": [
+        "joue"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
+       "id": "Q02-J3-B8-07"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "juments",
+       "occurrence": 1,
+       "reponses": [
+        "juments"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B8-08"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "appelles",
+       "occurrence": 1,
+       "reponses": [
+        "appelles"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B8-09"
       }
      ]
     }
@@ -2662,11 +3092,11 @@
   },
   {
    "jour": 4,
-   "titre": "Mélange de tout ce qui a été raté",
+   "titre": "Grande révision",
    "themes": [
     "mix"
    ],
-   "objectif": "Réussir sans aide les formes ratées cette semaine et la précédente.",
+   "objectif": "Montrer tout ce que tu sais, sans aide.",
    "consignes_parent": [
     "Rappel (3 min, de mémoire) : Avant de commencer, l’enfant explique avec ses mots les règles d’appeler, de préférer et du féminin.",
     "Corriger après chaque activité, faire réécrire les formes ratées et noter « il a écrit »."
@@ -3451,6 +3881,84 @@
        "difficulte": 2,
        "noeud": "L.MUET",
        "id": "Q02-J4-B7-04"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "téléphone",
+       "reponses": [
+        "téléphone"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J4-B7-05"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "bibliothèque",
+       "reponses": [
+        "bibliothèque"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J4-B7-06"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "chevalier",
+       "reponses": [
+        "chevalier"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J4-B7-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "escalier",
+       "reponses": [
+        "escalier"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J4-B7-08"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "boulanger",
+       "reponses": [
+        "boulanger"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q02-J4-B7-09"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "soupe",
+       "reponses": [
+        "soupe"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J4-B7-10"
       }
      ]
     },
@@ -3460,8 +3968,8 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Les élèves répondent toujours à la question. Mes parents appellent souvent un ami. Je jette beaucoup de papier.",
-     "lignes": 6,
+     "texte": "Les élèves répondent toujours à la question. Mes parents appellent souvent un ami. Je jette beaucoup de papier. Vous êtes en retard à la bibliothèque. Le chevalier lève la main. Je descends l’escalier. Les garçons entendent la cloche. Nous préférons la soupe.",
+     "lignes": 12,
      "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
      "items": [
       {
@@ -3519,6 +4027,76 @@
        "difficulte": 2,
        "noeud": "V.PRES.INST",
        "id": "Q02-J4-B8-04"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "êtes",
+       "occurrence": 1,
+       "reponses": [
+        "êtes"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q02-J4-B8-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "lève",
+       "occurrence": 1,
+       "reponses": [
+        "lève"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B8-06"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "descends",
+       "occurrence": 1,
+       "reponses": [
+        "descends"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B8-07"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "entendent",
+       "occurrence": 1,
+       "reponses": [
+        "entendent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B8-08"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "préférons",
+       "occurrence": 1,
+       "reponses": [
+        "préférons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B8-09"
       }
      ]
     }

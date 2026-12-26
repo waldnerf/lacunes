@@ -523,3 +523,11 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .tb-sem.carre tbody th { padding-right:16px; min-width:200px; }
 .tb-sem.carre td { width:42px; min-width:42px; } .tb-sem.carre thead th { text-align:center; }
 .tb-sem.carre td button, .tb-sem.carre td .case { width:40px; height:40px; font-size:11px; }
+
+/* dictées longues : deux colonnes sur tablette à l’horizontale */
+@media (min-width:1000px) {
+  .lecture .carte.dictee { display:grid; grid-template-columns:1fr 1fr; column-gap:28px; align-content:start; padding:12px 16px; }
+  .carte.dictee > .aide3, .carte.dictee > .dic-ligne.tout { grid-column:1 / -1; }
+  .carte.dictee > .aide3 { margin:0 0 6px; } .carte.dictee .dic-ligne { padding:5px 0; } .carte.dictee .dic-ligne.tout { padding:0 0 8px; }
+  .carte.dictee .dic-ligne .btn { min-height:42px; height:42px; }
+}
