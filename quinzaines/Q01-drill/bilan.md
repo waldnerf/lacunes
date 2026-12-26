@@ -35,7 +35,7 @@ Mots ratés hors cibles : leur, travail, bibliothèque, aussi, exercices, à, qu
 
 ## Limites
 - « Il a écrit » n'est jamais rempli : la cause des erreurs n'est pas connue.
-- Le 23, l'enfant a travaillé l'ancienne version des exercices ; les scores ci-dessus l'utilisent. Le site rattache encore ces réponses aux nouveaux exercices.
+- Le 23, l'enfant a travaillé l'ancienne version des exercices ; les scores ci-dessus l'utilisent.
 - Au 25, les mots de la dictée ne venaient pas des exercices du jour.
 
 ## Plan proposé, 27 au 30 décembre (semaine Q02, à approuver)
