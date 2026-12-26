@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getSemaine, idSemaine } from "@/lib/content";
 import { get, set } from "@/lib/store";
+import { estParent } from "@/lib/auth";
 import { ordreOptions, LETTRES, blocsJour, etatJour } from "@/lib/enfant";
 
 export const dynamic = "force-dynamic";
@@ -13,7 +14,7 @@ async function contexte(jour: number, bloc: string) {
   const prog = ((await get("enf:" + idSemaine(sem))) ?? {})[jour];
   const lignes = blocsJour(sem, jour), st = etatJour(prog, lignes);
   const tot = lignes.find(l => l.id === bloc)?.total ?? 0;
-  if ((st.par[bloc] ?? 0) < tot) return { err: NextResponse.json({ erreur: "termine d'abord l'activité" }, { status: 403 }) };
+  if ((st.par[bloc] ?? 0) < tot && !(await estParent())) return { err: NextResponse.json({ erreur: "termine d'abord l'activité" }, { status: 403 }) };
   return { sem, j, b };
 }
 
@@ -24,7 +25,9 @@ export async function GET(req: Request) {
   if (c.err) return c.err;
   const { sem, j, b } = c;
   const res = (await get("res:" + idSemaine(sem))) ?? { items: {}, jours: {}, blocs: {} };
-  const bb = { ...b, rang: j.blocs.indexOf(b) + 1, nb: j.blocs.length, items: b.items.map((it: any) => it.type === "R-QCM" ? { ...it, lettre: LETTRES[ordreOptions(it).indexOf(it.reponses[0])] } : it) };
+  const act = blocsJour(sem, j.jour);
+  const debut = act.slice(0, act.findIndex(l => l.id === b.id)).reduce((a, l) => a + l.total, 0);
+  const bb = { ...b, debut, rang: j.blocs.indexOf(b) + 1, nb: j.blocs.length, items: b.items.map((it: any) => it.type === "R-QCM" ? { ...it, lettre: LETTRES[ordreOptions(it).indexOf(it.reponses[0])] } : it) };
   return NextResponse.json({ semaine: { id: idSemaine(sem), titre: sem.titre, jours: [{ jour: j.jour, titre: j.titre, consignes_parent: [], blocs: [bb] }] }, res, enf: {} });
 }
 

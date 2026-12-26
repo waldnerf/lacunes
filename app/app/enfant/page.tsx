@@ -24,7 +24,9 @@ export default async function Tableau() {
       const fait = fin || (e.par[b.id] ?? 0) >= b.total;
       if (fait && !corrige(b)) aCorriger.push({ jour: j.jour, id: b.id, titre: b.titre });
     });
-    return { ...j, total: e.total, fait: fin ? e.total : e.fait, fin, corr: bl.length > 0 && bl.every(corrige) };
+    const notes = j.blocs.flatMap((b: any) => b.items).map((it: any) => res.items?.[it.id]?.etat).filter((x: any) => x === "juste" || x === "faux");
+    const score = notes.length ? Math.round((100 * notes.filter((x: any) => x === "juste").length) / notes.length) : null;
+    return { ...j, score, total: e.total, fait: fin ? e.total : e.fait, fin, corr: bl.length > 0 && bl.every(corrige) };
   });
 
   const prochain = J.find((j: any) => !j.fin && j.jour <= auj) ?? null; // le plus ancien non terminé d'abord
@@ -47,8 +49,9 @@ export default async function Tableau() {
             <Link key={j.jour} href={`/enfant/jour/${j.jour}`} className={"jr" + (j.fin ? " ok" : "") + (j.corr ? " corr" : "") + (futur ? " futur" : "") + (cur ? " cur" : "")} aria-label={`Jour ${j.jour} : ${j.fait} sur ${j.total}`}>
               <i>{j.fin ? "✓" : j.jour}</i>
               <span>{nom(j.jour).slice(0, 3)}</span>
-              <em>{j.corr ? "corrigé" : `${j.fait}/${j.total}`}</em>
+              <em>{j.fait}/{j.total} faits</em>
               <div className="mini"><span style={{ width: pc(j.fait, j.total) }} /></div>
+              <strong>{j.score === null ? "score –" : `score ${j.score} %`}</strong>
             </Link>
           );
         })}

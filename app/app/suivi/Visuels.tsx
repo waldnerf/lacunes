@@ -1,4 +1,5 @@
-import { NOMS_ETAT, court, type Etat, type Point } from "@/lib/tableau";
+import { NOMS_ETAT, court } from "@/lib/format";
+import type { Etat, Point } from "@/lib/tableau";
 
 // teinte continue : blanc à 100 %, noir à 40 % et moins
 const teinte = (p: number) => { const a = Math.min(1, (100 - p) / 60); return { background: `rgba(0,0,0,${a.toFixed(2)})`, color: a > 0.52 ? "#fff" : "#000" }; };

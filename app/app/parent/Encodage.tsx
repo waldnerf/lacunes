@@ -36,6 +36,9 @@ function decoupe(t: string) {
 }
 const phraseDe = (texte: string, off: number) => { let a = 0; for (const p of texte.split(/(?<=[.!?…])\s+/)) { const i = texte.indexOf(p, a); if (off >= i && off < i + p.length) return p; a = i + p.length; } return texte; };
 
+// même découpage que côté enfant : une série par verbe, une dictée = un exercice
+const nbEx = (b: any): number => (b.type === "P-REEC" ? b.phrases.length : b.type === "PHONO" || b.type === "P-DICT" ? 1 : b.type === "C-TAB" && b.items.some((it: any) => it.groupe) ? new Set(b.items.map((it: any) => it.verbe + "|" + it.temps)).size : b.items.length);
+
 export default function Encodage({ init, enfant = false }: { init: { jour: number; bloc: string } | null; enfant?: boolean }) {
   const [data, setData] = useState<any>(null);
   const [res, setRes] = useState<any>({ items: {}, jours: {}, blocs: {} });
@@ -152,6 +155,8 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
   const retour = () => { if (enfant) { window.location.href = `/enfant/jour/${cur}`; return; } setFocus(null); setCur(null); window.scrollTo({ top: 0 }); };
   const blocFocus = focus ? jour.blocs.find((b: any) => b.id === focus) : null;
   const rang = (b: any) => b.rang ?? jour.blocs.findIndex((x: any) => x.id === b.id) + 1, nbB = (b: any) => b.nb ?? jour.blocs.length;
+  const debutDe = (b: any): number => b.debut ?? jour.blocs.slice(0, jour.blocs.findIndex((x: any) => x.id === b.id)).reduce((a: number, x: any) => a + nbEx(x), 0);
+  const numeros = (b: any) => `n° ${debutDe(b) + 1}${nbEx(b) > 1 ? ` à ${debutDe(b) + nbEx(b)}` : ""}`;
   const errBloc = (b: any) => b.items.filter((it: any) => res.items[it.id]?.etat === "faux").length + libresDe(cur, b.id).length;
   return (
     <>
@@ -162,7 +167,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
             <div className="corr-act">
               <span className="k">Activité {rang(blocFocus)} sur {nbB(blocFocus)}</span>
               <b>{blocFocus.titre}</b>
-              <span className="m">{TYPE[blocFocus.type]} · {blocFocus.items.length} à vérifier · {errBloc(blocFocus)} erreur{errBloc(blocFocus) > 1 ? "s" : ""}{valide(cur, blocFocus.id) ? " · corrigé" : ""}</span>
+              <span className="m">{numeros(blocFocus)} · {TYPE[blocFocus.type]} · {blocFocus.items.length} à vérifier · {errBloc(blocFocus)} erreur{errBloc(blocFocus) > 1 ? "s" : ""}{valide(cur, blocFocus.id) ? " · corrigé" : ""}</span>
             </div>
           )}
         </div>
@@ -170,7 +175,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
         {(jour.consignes_parent ?? []).length > 0 && <details className="imp" style={{ margin: "0 0 4px" }}><summary>Consignes pour l’adulte</summary>{jour.consignes_parent.map((c: string, i: number) => <p key={i} style={{ margin: "6px 0" }}>{c}</p>)}</details>}
         {affiche.map((b: any) => (
           <section key={b.id}>
-            <div className={"bt" + (focus ? " bt-focus" : "")}><span className="k">Activité {rang(b)} sur {nbB(b)}</span>{b.titre}<small>{valide(cur, b.id) ? "✓ corrigé · " : ""}{errBloc(b)} erreur{errBloc(b) > 1 ? "s" : ""} · {TYPE[b.type]}</small></div>
+            <div className={"bt" + (focus ? " bt-focus" : "")}><span className="k">Activité {rang(b)} sur {nbB(b)}</span>{b.titre}<small>{valide(cur, b.id) ? "✓ corrigé · " : ""}{errBloc(b)} erreur{errBloc(b) > 1 ? "s" : ""} · {TYPE[b.type]} · {numeros(b)}</small></div>
             {b.consigne_parent && <p className="hint">{b.consigne_parent}</p>}
             {b.type === "P-DICT" ? (
               <>
@@ -196,7 +201,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
             ) : b.type === "P-REEC" ? (
               b.phrases.map((p: any, i: number) => (
                 <div className="reec" key={p.id}>
-                  <p className="reponse-mots"><b>{i + 1}.</b> {decoupe(p.reponse).map((w, q) => {
+                  <p className="reponse-mots"><b>{debutDe(b) + i + 1}.</b> {decoupe(p.reponse).map((w, q) => {
                     if (w.off === undefined) return <span key={q}>{w.t}</span>;
                     const id = idL(cur, b.id, p.id + "." + w.off), faux = res.items[id]?.etat === "faux";
                     return <button key={q} type="button" className={"mot libre" + (faux ? " err" : "")} aria-pressed={faux} onClick={() => basculerLibre(id, w.t, p.reponse)}>{w.t}</button>;
@@ -213,9 +218,9 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
                 </div>
               ))
             ) : b.items.some((it: any) => it.groupe) ? (
-              [...new Set<string>(b.items.map((it: any) => it.groupe))].map(g => (
+              [...new Set<string>(b.items.map((it: any) => it.groupe))].map((g, k) => (
                 <div key={g} className="serie">
-                  <div className="serie-t"><b>{g}</b> <small>présent</small></div>
+                  <div className="serie-t"><b>n° {debutDe(b) + k + 1} · {g}</b> <small>présent</small></div>
                   <div className="serie-g">
                     {b.items.filter((it: any) => it.groupe === g).map((it: any) => {
                       const faux = res.items[it.id]?.etat === "faux";
@@ -234,7 +239,7 @@ export default function Encodage({ init, enfant = false }: { init: { jour: numbe
                   const faux = res.items[it.id]?.etat === "faux";
                   return (
                     <button key={it.id} type="button" className={"ligne" + (faux ? " err" : "")} aria-pressed={faux} onClick={() => basculer(it.id, cur, b.id)}>
-                      <i>{i + 1}</i>
+                      <i>{b.type === "PHONO" ? i + 1 : debutDe(b) + i + 1}</i>
                       <span className="tx"><Phrase it={it} /></span>
                       <span className="etat">{it.type === "R-QCM" ? <u>{it.lettre}</u> : null}{faux ? "✕" : ""}</span>
                     </button>

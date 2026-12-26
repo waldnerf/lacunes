@@ -22,7 +22,7 @@ function etapes(b: any) {
   return b.lignes.map((l: any, i: number) => ({ ...base, kind: b.mode, n: i + 1, total: b.lignes.length, ...l }));
 }
 
-export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<string, number>; corr?: Record<string, { corrige: boolean; erreurs: number }> }) {
+export default function Exercice({ v, par, corr = {}, parent = false }: { v: any; par: Record<string, number>; corr?: Record<string, { corrige: boolean; erreurs: number; n: number }>; parent?: boolean }) {
   const r = useRouter();
   const [prog, setProg] = useState<Record<string, number>>(par);
   const [actif, setActif] = useState<string | null>(null); // activité ouverte (null = liste)
@@ -32,8 +32,10 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
   const [phr, setPhr] = useState<string[] | null>(null); // phrases de la dictée audio
   const [vocal, setVocal] = useState<"ok" | "non" | null>(null);
 
-  const E = actif ? etapes(v.blocs.find((b: any) => b.id === actif)) : [];
   const totalDe = (b: any) => etapes(b).length;
+  // numérotation continue des exercices sur la journée
+  const avant = (id: string) => v.blocs.slice(0, v.blocs.findIndex((b: any) => b.id === id)).reduce((a: number, b: any) => a + totalDe(b), 0);
+  const E = actif ? etapes(v.blocs.find((b: any) => b.id === actif)).map((e: any, k: number) => ({ ...e, no: avant(actif) + k + 1 })) : [];
   const complet = (b: any) => (prog[b.id] ?? 0) >= totalDe(b);
   const tout = v.blocs.every(complet);
   const suivante = v.blocs.find((b: any) => !complet(b));
@@ -102,10 +104,10 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
                 <div key={b.id} className="act-w">
                   <button className={"act" + (fini ? " ok" : "") + (corrige ? " corr" : "") + (b === suivante ? " next" : "")} onClick={() => ouvrir(b)}>
                     <i>{corrige ? "✓✓" : fini ? "✓" : b.num}</i>
-                    <span className="act-t"><b>{b.titre}</b><span>{corrige ? `Corrigé · ${c.erreurs} erreur${c.erreurs > 1 ? "s" : ""}` : `${f} / ${t} exercices`}</span><span className="mini"><span style={{ width: `${(100 * f) / t}%` }} /></span></span>
+                    <span className="act-t"><b>{b.titre}</b><span>{f} / {t} faits · n° {avant(b.id) + 1}{t > 1 ? ` à ${avant(b.id) + t}` : ""}</span><span className="mini"><span style={{ width: `${(100 * f) / t}%` }} /></span><span className="act-score">{corrige ? `Score ${c.n - c.erreurs} / ${c.n}` : fini ? "Score : à corriger" : "Score –"}</span></span>
                     <span className="act-go">{fini ? "Revoir" : f > 0 ? "Continuer" : "Ouvrir"} →</span>
                   </button>
-                  {fini && !corrige && <a className="corr-link" href={`/enfant/jour/${v.jour}/corriger/${b.id}`}>Corriger ma feuille →</a>}
+                  {fini || parent ? <a className="corr-link" href={`/enfant/jour/${v.jour}/corriger/${b.id}`}>{corrige ? "Voir la correction" : fini ? "Corriger ma feuille" : "Corriger"} →</a> : <span className="corr-link vide" aria-hidden="true">&nbsp;</span>}
                 </div>
               );
             })}
@@ -151,6 +153,7 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
         <div className="partie"><b>{s.partie}</b>{s.titre}</div>
         <p className={"consigne" + (i === 0 ? " grand" : "")}>{s.consigne}</p>
 
+        {s.kind === "dictee" && <p className="no-dictee">n° {s.no}</p>}
         {s.kind === "dictee" && s.mots && <div className="carte dictee mots-g">
           <p className="aide3">Écoute chaque mot, puis écris-le sur ta feuille, bien numéroté. Tu peux le réécouter autant de fois que tu veux.</p>
           {vocal === "non" ? <p className="aide3">Pas de voix sur cet appareil : demande à un adulte de lire.</p> : Array.from({ length: s.nbPhrases }, (_, k) => <div key={k} className="dic-ligne"><span><b>Mot {k + 1}</b></span>
@@ -164,19 +167,20 @@ export default function Exercice({ v, par, corr = {} }: { v: any; par: Record<st
               <div><button className="btn go" disabled={!phr} onClick={() => phr && lire(phr[k], true)}>Écouter</button><button className="btn ghost" disabled={!phr} onClick={() => phr && lire(phr[k], true, true)}>Plus lentement</button></div></div>)}
           </>}</div>}
         {s.kind === "ecoute" && <div className="carte"><p className="phrase">{s.resume}</p>{s.nb && <div className="boxes">{Array.from({ length: s.nb }, (_, k) => <span key={k}>{k + 1}</span>)}</div>}</div>}
-        {s.kind === "phrase" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><i className="cs">{s.consigneItem}</i><br />{s.enonce}</p></div>}
-        {s.kind === "tab" && <div className="carte"><span className="num">{s.n}</span><div className="tab-t"><b>{s.verbe}</b><span className="etiq">{TEMPS[s.temps]}</span></div><div className="tab6 un"><div className="tl"><span>{s.personne}</span><i className="trou" /></div></div></div>}
-        {s.kind === "tab6" && <div className="carte"><span className="num">{s.n}</span><div className="tab-t"><b>{s.verbe}</b><span className="etiq">{TEMPS[s.temps]}</span></div>
+        {s.kind === "phrase" && <div className="carte"><span className="num">{s.no}</span><p className="phrase"><i className="cs">{s.consigneItem}</i><br />{s.enonce}</p></div>}
+        {s.kind === "tab" && <div className="carte"><span className="num">{s.no}</span><div className="tab-t"><b>{s.verbe}</b><span className="etiq">{TEMPS[s.temps]}</span></div><div className="tab6 un"><div className="tl"><span>{s.personne}</span><i className="trou" /></div></div></div>}
+        {s.kind === "tab6" && <div className="carte"><span className="num">{s.no}</span><div className="tab-t"><b>{s.verbe}</b><span className="etiq">{TEMPS[s.temps]}</span></div>
           <div className="tab6">{s.personnes.map((p: string, k: number) => <div key={k} className="tl"><span>{p}</span><i className="trou" /></div>)}</div></div>}
-        {s.kind === "trou" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p>{s.aide && <p className="aide2">{s.aide}</p>}</div>}
-        {s.kind === "texte" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p></div>}
-        {s.kind === "qcm" && <div className="carte"><span className="num">{s.n}</span><p className="phrase"><Enonce t={s.enonce} /></p>
+        {s.kind === "trou" && <div className="carte"><span className="num">{s.no}</span><p className="phrase"><Enonce t={s.enonce} /></p>{s.aide && <p className="aide2">{s.aide}</p>}</div>}
+        {s.kind === "texte" && <div className="carte"><span className="num">{s.no}</span><p className="phrase"><Enonce t={s.enonce} /></p></div>}
+        {s.kind === "qcm" && <div className="carte"><span className="num">{s.no}</span><p className="phrase"><Enonce t={s.enonce} /></p>
           <div className="choix-qcm">{s.options.map((o: string, k: number) => <div key={k}><b>{"abcdefgh"[k]}</b><span>{o}</span></div>)}</div></div>}
         </div>
         <aside className="ex-nav" aria-label="Navigation de l’exercice">
           {dernier ? <button className="btn go" disabled={occ} onClick={finirActivite}>Terminer l’activité</button>
             : <button className="btn go" onClick={suivant}>Suivant</button>}
           <button className="btn ghost" disabled={i === 0} onClick={() => setI(i - 1)}>Précédent</button>
+          {(parent || complet(bloc)) && <a className="btn ghost" href={`/enfant/jour/${v.jour}/corriger/${actif}`}>Corriger</a>}
         </aside>
         </div>
       </main>

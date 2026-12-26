@@ -1,3 +1,5 @@
+import { NOMS_ETAT, court } from "./format";
+export { NOMS_ETAT, court };
 import rangees from "@/data/rangees.json";
 import { mesures, taxonomie, type Mesure } from "./mesures";
 
@@ -9,7 +11,6 @@ export const FORMATS = [["R", "Reconnaître"], ["C", "Appliquer"], ["P", "Écrir
 export const TYPES: Record<string, string> = { "C-TAB": "Séries", "C-TROU": "Phrases à trous", "R-QCM": "QCM", "R-ID": "Repérer", "P-REEC": "Réécriture", "P-DICT": "Dictée de phrases", PHONO: "Dictée de mots" };
 
 export type Etat = "bon" | "moyen" | "faible" | "peu" | "vide";
-export const NOMS_ETAT: Record<Etat, string> = { bon: "acquis", moyen: "en cours", faible: "à travailler", peu: "pas assez vu", vide: "non évalué" };
 export type Point = { date: string; p: number; n: number };
 
 // les mots ratés hors cibles n'ont pas de « réussite » correspondante : listés dans les erreurs, pas dans les pourcentages
@@ -17,7 +18,6 @@ const notee = (m: Mesure) => !m.id.startsWith("L:");
 export const notees = (m: Mesure[]) => m.filter(notee);
 export const pct = (m: Mesure[]) => (m.length ? Math.round((100 * m.filter(x => x.juste).length) / m.length) : null);
 export const dateDe = (m: Mesure) => new Date(Date.parse(m.debut) + (m.jour - 1) * 86400000).toISOString().slice(0, 10);
-export const court = (d: string) => new Intl.DateTimeFormat("fr-BE", { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(d));
 
 // état sur les 30 réponses les plus récentes, pour que les vieilles erreurs s'effacent
 export function etat(m: Mesure[]): { etat: Etat; p: number | null; n: number } {
@@ -28,9 +28,14 @@ export function serie(m: Mesure[], jours: string[]): (Point | null)[] {
   return jours.map(d => { const x = notees(m).filter(v => dateDe(v) === d); return x.length ? { date: d, p: pct(x)!, n: x.length } : null; });
 }
 
+// ligne du cadre fixe à laquelle appartient un nœud de l’arbre
+export function rangeeur() {
+  const pere = new Map(taxonomie().map(n => [n.id, n.parent]));
+  return (noeud: string | null) => { for (let k = noeud; k; k = pere.get(k) ?? null) { const r = RANGEES.find(x => x.noeuds.includes(k!)); if (r) return r.id; } return null; };
+}
+
 export async function tableau() {
-  const taxo = taxonomie(), pere = new Map(taxo.map(n => [n.id, n.parent]));
-  const rangee = (noeud: string | null) => { for (let k = noeud; k; k = pere.get(k) ?? null) { const r = RANGEES.find(x => x.noeuds.includes(k!)); if (r) return r.id; } return null; };
+  const taxo = taxonomie(), rangee = rangeeur();
   const tout = await mesures();
   const jours = [...new Set(tout.map(dateDe))].sort().slice(-14);
   const lignes = RANGEES.map(r => ({ ...r, m: tout.filter(m => rangee(m.noeud) === r.id) }));

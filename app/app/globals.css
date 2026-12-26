@@ -452,3 +452,43 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .analyse h3 { font:600 14px var(--sans); margin:14px 0 6px; }
 .analyse .point { margin-top:10px; } .analyse .point .sub { margin:2px 0 0; font-size:13px; }
 .tb .analyse ul { list-style:disc; list-style-position:outside; padding-left:18px; }
+
+.no-dictee { margin:0 0 6px; font:500 13px var(--sans); color:var(--g4); }
+.ex-nav a.btn { text-align:center; text-decoration:none; }
+
+/* suivi : vue d'ensemble, semaine, jour */
+.tb-tete { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; }
+.tb-tete h1 { font:600 24px/1.2 var(--sans); margin:0; } .tb-tete .sub { margin:2px 0 8px; }
+.tb-oiseau { display:flex; align-items:center; gap:10px; border:1px solid var(--g2); border-radius:8px; padding:8px 12px; }
+.tb-oiseau img { height:52px; width:auto; } .tb-oiseau b { display:block; font-size:18px; } .tb-oiseau span { display:block; font-size:12px; color:var(--g4); }
+.tb h2 small { font-weight:400; font-size:12px; color:var(--g4); margin-left:6px; }
+.hbar { display:grid; grid-template-columns:minmax(110px,40%) minmax(0,1fr) 48px; column-gap:10px; align-items:center; margin-bottom:8px; font-size:14px; }
+.hbar i { display:block; height:10px; background:var(--g2); border-radius:3px; } .hbar i b { display:block; height:10px; background:var(--fg); border-radius:3px; }
+.hbar em { font-style:normal; text-align:right; font-variant-numeric:tabular-nums; }
+.hbar small { grid-column:1/-1; font-size:12px; color:var(--g4); }
+.tb-sem { width:100%; border-collapse:collapse; table-layout:fixed; font-size:14px; }
+.tb-sem thead th { font-weight:400; color:var(--g4); padding:4px 2px; font-size:13px; } .tb-sem thead th:first-child { width:32%; }
+.tb-sem thead a { display:block; padding:6px 0; }
+.tb-sem tbody th { font-weight:400; text-align:left; padding:2px 6px 2px 0; }
+.tb-sem td { padding:2px; } .tb-sem td > .case, .tb-sem td .case { height:40px; }
+.tb-sem td button, .tb-sem td a { display:block; width:100%; padding:0; border:0; background:none; font:inherit; color:inherit; cursor:pointer; text-decoration:none; }
+.tb-sem td button[aria-pressed="true"] { outline:2px solid var(--fg); outline-offset:1px; border-radius:5px; }
+.detail-case { border-top:1px solid var(--g2); margin-top:10px; padding-top:10px; } .detail-case h3 { font:600 15px var(--sans); margin:0 0 8px; } .detail-case h3 small { font-weight:400; color:var(--g4); }
+.tb .mots b { display:inline-block; font-weight:400; font-size:13px; border:1px solid var(--g2); border-radius:6px; padding:1px 8px; margin:3px 4px 0 0; }
+.mots s { margin-left:6px; color:var(--g4); }
+.colonnes { display:flex; justify-content:space-around; align-items:flex-end; gap:6px; min-height:160px; }
+.colonnes a { flex:1; max-width:64px; display:flex; flex-direction:column; align-items:center; text-decoration:none; font-size:12px; }
+.colonnes em { font-style:normal; } .colonnes i { display:block; width:100%; max-width:40px; background:var(--fg); border-radius:4px 4px 0 0; }
+.colonnes span { width:100%; text-align:center; border-top:1px solid var(--g2); padding-top:4px; color:var(--g4); }
+.douleur { padding:8px 0; border-top:1px solid var(--g2); } .douleur:first-of-type { border-top:0; padding-top:0; }
+.tb .douleur .sub { font-size:12px; margin-top:4px; }
+.tb h1.maj::first-letter { text-transform:uppercase; }
+.tb details.analyse summary { cursor:pointer; font:600 15px var(--sans); }
+
+.tb-titre { font:600 24px/1.2 var(--sans); margin:0; } .tb .pan p.sub { margin:2px 0 8px; }
+.rang .rang-q { display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px 16px; margin:0 0 10px; font-size:14px; color:var(--g4); } .rang .rang-q strong { color:var(--fg); }
+.rang li span.seuil { font-size:11px; color:var(--g4); font-weight:400; text-decoration:none; }
+.jr { min-height:64px; } .jr strong { font-weight:500; font-size:13px; white-space:nowrap; }
+.acts { grid-auto-rows:1fr; } .act-w > .act { flex:1; } .act-t .act-score { font-weight:500; color:var(--fg); margin-top:4px; }
+.corr-link.vide { visibility:hidden; }
+.deux .jr { height:60px; min-height:60px; box-sizing:border-box; }

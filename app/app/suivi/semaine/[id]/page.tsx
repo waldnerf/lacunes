@@ -1,72 +1,73 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Heatmap, { type Ligne } from "../../Heatmap";
-import { historique, type Score } from "@/lib/historique";
-import { libelles, mesures, taxonomie, type Mesure } from "@/lib/mesures";
+import Barre from "../../Barre";
+import { Case, Legende } from "../../Visuels";
+import { donnees, fautes, nomSemaine } from "@/lib/semaines";
+import { court, etat, notees, pct } from "@/lib/tableau";
+import type { Mesure } from "@/lib/mesures";
 
 export const dynamic = "force-dynamic";
-const pct = (s: Score) => (s.n ? Math.round((100 * s.j) / s.n) : null);
-const date = (t: number) => new Intl.DateTimeFormat("fr-BE", { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(t));
-const JOURS: Record<string, string> = { lun: "Lundi", mar: "Mardi", mer: "Mercredi", jeu: "Jeudi", ven: "Vendredi", sam: "Samedi", dim: "Dimanche" };
-const ETAT = { fini: "fait", commence: "commencé", rien: "à faire" };
+const nomJour = (t: number) => new Intl.DateTimeFormat("fr-BE", { weekday: "short", day: "numeric", timeZone: "UTC" }).format(new Date(t));
 
 export default async function Semaine({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const { semaines } = await historique();
-  const sem = semaines.find(s => s.id === decodeURIComponent(id));
-  if (!sem) notFound();
-  const taxo = taxonomie(), lib = libelles();
-  const sous = (k: string): string[] => [k, ...taxo.filter(x => x.parent === k).flatMap(x => sous(x.id))];
-  const mm = (await mesures()).filter(m => m.semaine === sem.id);
-  const lignes: Ligne[] = taxo.filter(n => !n.parent).flatMap(d => [{ id: d.id, nom: d.nom, niveau: 0, href: `/suivi/${d.id}`, test: (m: Mesure) => !!m.noeud && sous(d.id).includes(m.noeud) }, ...taxo.filter(x => x.parent === d.id).map(t => ({ id: t.id, nom: t.nom, niveau: 1, href: `/suivi/${t.id}`, test: (m: Mesure) => !!m.noeud && sous(t.id).includes(m.noeud) }))]);
-  const t0 = Date.parse(sem.debut);
-  const idx = semaines.findIndex(s => s.id === sem.id);
-  const prec = semaines[idx - 1], suiv = semaines[idx + 1];
+  const { semaines, tout, lignes } = await donnees();
+  const i = semaines.findIndex(s => s.id === decodeURIComponent(id));
+  if (i < 0) notFound();
+  const sem = semaines[i], prec = semaines[i - 1], suiv = semaines[i + 1];
+  const mm = notees(tout).filter(m => m.semaine === sem.id);
+  const jours = sem.jours.map(j => ({ n: j.jour, nom: nomJour(Date.parse(sem.debut) + (j.jour - 1) * 86400000), m: mm.filter(m => m.jour === j.jour), lien: `/suivi/semaine/${sem.id}/jour/${j.jour}` }));
+  const revoir = lignes.map(l => ({ ...l, x: l.m.filter(m => m.semaine === sem.id) })).filter(l => l.x.length >= 3 && pct(l.x)! < 85).sort((a, b) => pct(a.x)! - pct(b.x)!);
+  const grille = [
+    ...lignes.map(l => ({ nom: l.nom, m: l.m.filter(m => m.semaine === sem.id) })),
+    { nom: "Dictée de mots", m: mm.filter((m: Mesure) => m.type === "PHONO") },
+    { nom: "Dictée de phrases", m: mm.filter((m: Mesure) => m.type === "P-DICT") },
+  ].filter(l => l.m.length);
 
   return (
-    <main className="wrap">
-      <div className="top"><h1>Semaine du {date(t0)}</h1></div>
-      <nav className="ariane"><Link href="/suivi">Progrès</Link> › {sem.titre}</nav>
+    <main className="wrap large tb">
+      <div className="top"><h1>Semaine du {court(sem.debut)}<small>{pct(mm) === null ? "pas encore corrigée" : `${pct(mm)} % · ${mm.filter(m => m.juste).length} sur ${mm.length}`}</small></h1></div>
+      <nav className="ariane"><Link href="/suivi">Mes progrès</Link> › {sem.titre}</nav>
 
-      <div className="tuiles">
-        <div><b>{pct(sem.score) ?? "–"}{sem.score.n ? " %" : ""}</b><span>de réussite</span></div>
-        <div><b>{sem.jours.filter(j => j.etat === "fini").length}/{sem.jours.length}</b><span>jours faits</span></div>
-        <div><b>{sem.score.n - sem.score.j}</b><span>erreurs</span></div>
+      <div className="tb-deux">
+        <section className="pan"><h2>Réussite par jour <small>touche un jour</small></h2>
+          <div className="colonnes">
+            {jours.map(j => { const p = pct(j.m); return (
+              <Link key={j.n} href={j.lien} aria-label={`${j.nom} : ${p === null ? "pas corrigé" : p + " %"}`}>
+                <em>{p === null ? "–" : p + " %"}</em><i style={{ height: p ?? 0 }} /><span>{j.nom}</span>
+              </Link>
+            ); })}
+          </div>
+        </section>
+        <section className="pan"><h2>À travailler</h2>
+          {revoir.length ? revoir.map(l => <Barre key={l.id} nom={l.nom} href={`/suivi/notion/${l.id}`} p={pct(l.x)!} val={`${pct(l.x)} %`} sous={fautes(l.x).slice(0, 3).join(", ")} />) : <p className="sub">{mm.length ? "Rien sous 85 %." : "Pas encore de corrections."}</p>}
+        </section>
       </div>
 
-      <h2 className="titre">Mes jours</h2>
-      <div className="jours">
-        {sem.jours.map(j => (
-          <a key={j.jour} href={`#jour-${j.jour}`} className={"jour " + j.etat}>
-            <em>{JOURS[j.nom] ?? j.nom}</em>
-            <b>{pct(j.score) === null ? "–" : pct(j.score) + " %"}</b>
-            <span>{ETAT[j.etat]}</span>
-          </a>
-        ))}
-      </div>
-
-      <h2 className="titre">Carte, jour après jour</h2>
-      <Heatmap par="jour" lignes={lignes} mesures={mm} />
-
-      <h2 className="titre">Jour par jour</h2>
-      {sem.jours.map(j => {
-        const du = mm.filter(m => m.jour === j.jour), fautes = du.filter(m => !m.juste);
-        return (
-          <section key={j.jour} id={`jour-${j.jour}`} className="jour-det">
-            <h3>{JOURS[j.nom] ?? j.nom} {date(t0 + (j.jour - 1) * 86400000)} <small>{pct(j.score) === null ? ETAT[j.etat] : `${pct(j.score)} % · ${j.score.j} sur ${j.score.n}`}</small></h3>
-            {du.length === 0 && <p className="sub">Pas encore corrigé.</p>}
-            {du.length > 0 && fautes.length === 0 && <p className="sub">Aucune erreur. Bravo !</p>}
-            {fautes.map(m => (
-              <details key={m.id} className="err"><summary><b>{m.attendu}</b><small>{lib[m.competence] ?? m.competence}</small></summary>
-                <p>{m.enonce}<br />attendu : <b>{m.attendu}</b>{m.ecrit ? <> · écrit : <b>{m.ecrit}</b></> : null}</p></details>
-            ))}
-          </section>
-        );
-      })}
+      {grille.length > 0 && (
+        <section className="pan">
+          <h2>Sujet par jour</h2>
+          <div className="defile">
+            <table className="tb-sem">
+              <thead><tr><th />{jours.map(j => <th key={j.n} scope="col"><Link href={j.lien}>{j.nom}</Link></th>)}</tr></thead>
+              <tbody>
+                {grille.map(l => (
+                  <tr key={l.nom}><th scope="row">{l.nom}</th>
+                    {jours.map(j => { const x = l.m.filter(m => m.jour === j.n), e = etat(x); return (
+                      <td key={j.n}>{x.length ? <Link href={j.lien}><Case etat={e.etat} p={e.p} n={e.n} nom={`${l.nom}, ${j.nom}`} /></Link> : <span className="case vide" />}</td>
+                    ); })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <Legende />
+        </section>
+      )}
 
       <div className="pager">
-        {prec ? <Link href={`/suivi/semaine/${prec.id}`} className="btn ghost">‹ {date(Date.parse(prec.debut))}</Link> : <span />}
-        {suiv ? <Link href={`/suivi/semaine/${suiv.id}`} className="btn ghost">{date(Date.parse(suiv.debut))} ›</Link> : <span />}
+        {prec ? <Link href={`/suivi/semaine/${prec.id}`} className="btn ghost">‹ {nomSemaine(prec)}</Link> : <span />}
+        {suiv ? <Link href={`/suivi/semaine/${suiv.id}`} className="btn ghost">{nomSemaine(suiv)} ›</Link> : <span />}
       </div>
     </main>
   );
