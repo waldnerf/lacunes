@@ -1,6 +1,8 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import Avancement, { Cle } from "../../Avancement";
+import Revoir from "./Revoir";
 
 const TEMPS: Record<string, string> = { present: "présent", imparfait: "imparfait", futur: "futur simple", conditionnel: "conditionnel", passe_compose: "passé composé", futur_proche: "futur proche", imperatif: "impératif" };
 
@@ -22,7 +24,7 @@ function etapes(b: any) {
   return b.lignes.map((l: any, i: number) => ({ ...base, kind: b.mode, n: i + 1, total: b.lignes.length, ...l }));
 }
 
-export default function Exercice({ v, par, corr = {}, parent = false }: { v: any; par: Record<string, number>; corr?: Record<string, { corrige: boolean; erreurs: number; n: number }>; parent?: boolean }) {
+export default function Exercice({ v, par, corr = {}, parent = false, mots = [] }: { v: any; par: Record<string, number>; corr?: Record<string, { corrige: boolean; erreurs: number; n: number }>; parent?: boolean; mots?: string[] }) {
   const r = useRouter();
   const [prog, setProg] = useState<Record<string, number>>(par);
   const [actif, setActif] = useState<string | null>(null); // activité ouverte (null = liste)
@@ -89,7 +91,8 @@ export default function Exercice({ v, par, corr = {}, parent = false }: { v: any
           <aside className="objectif">
             <small>Objectif de la journée</small>
             <p>{v.objectif}</p>
-            <div className="prog"><span style={{ width: `${(100 * faitTot) / (totTot || 1)}%` }} /></div>
+            <Avancement fait={faitTot} total={totTot} corrige={v.blocs.reduce((x: number, b: any) => x + ((prog[b.id] ?? 0) >= totalDe(b) && corr[b.id]?.corrige ? totalDe(b) : 0), 0)} />
+            <Cle />
             <p className="cnt">{faitTot} / {totTot} exercices · {v.blocs.length} activités</p>
             {tout ? <button className="btn ghost" onClick={() => r.push("/enfant")}>Retour à mes jours</button>
               : <button className="btn go" onClick={() => suivante && ouvrir(suivante)}>{Object.values(prog).some(x => x > 0) ? "Continuer" : "Tout enchaîner"}</button>}
@@ -101,17 +104,18 @@ export default function Exercice({ v, par, corr = {}, parent = false }: { v: any
               const t = totalDe(b), f = Math.min(prog[b.id] ?? 0, t), fini = f >= t;
               const c = corr[b.id], corrige = fini && !!c?.corrige;
               return (
-                <div key={b.id} className="act-w">
-                  <button className={"act" + (fini ? " ok" : "") + (corrige ? " corr" : "") + (b === suivante ? " next" : "")} onClick={() => ouvrir(b)}>
-                    <i>{corrige ? "✓✓" : fini ? "✓" : b.num}</i>
-                    <span className="act-t"><b>{b.titre}</b><span>{f} / {t} faits · n° {avant(b.id) + 1}{t > 1 ? ` à ${avant(b.id) + t}` : ""}</span><span className="mini"><span style={{ width: `${(100 * f) / t}%` }} /></span><span className="act-score">{corrige ? `Score ${c.n - c.erreurs} / ${c.n}` : fini ? "Score : à corriger" : "Score –"}</span></span>
-                    <span className="act-go">{fini ? "Revoir" : f > 0 ? "Continuer" : "Ouvrir"} →</span>
+                <div key={b.id} className={"act-w" + (b === suivante ? " next" : "")}>
+                  <button className="act" onClick={() => ouvrir(b)}>
+                    <i>{b.num}</i>
+                    <span className="act-t"><b>{b.titre}</b><span>{f} / {t} faits · n° {avant(b.id) + 1}{t > 1 ? ` à ${avant(b.id) + t}` : ""}</span><Avancement fait={f} total={t} corrige={corrige ? t : 0} /></span>
                   </button>
-                  {fini || parent ? <a className="corr-link" href={`/enfant/jour/${v.jour}/corriger/${b.id}`}>{corrige ? "Voir la correction" : fini ? "Corriger ma feuille" : "Corriger"} →</a> : <span className="corr-link vide" aria-hidden="true">&nbsp;</span>}
+                  {fini || parent ? <a className={"act-corr" + (fini && !corrige ? " a-faire" : "")} href={`/enfant/jour/${v.jour}/corriger/${b.id}`}>{corrige ? "Revoir la correction" : "Corriger"}</a> : <span className="act-corr" aria-hidden="true" />}
                 </div>
               );
             })}
           </div>
+          {tout && <Revoir mots={mots} />}
+          {tout && v.blocs.some((b: any) => !corr[b.id]?.corrige) && <p className="revoir-note">Corrige toutes les activités pour voir tous tes mots.</p>}
           </section>
         </main>
       </div>

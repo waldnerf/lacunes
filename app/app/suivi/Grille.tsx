@@ -5,7 +5,7 @@ import { Case } from "./Visuels";
 import Barre from "./Barre";
 import type { Etat } from "@/lib/tableau";
 
-export type Cellule = { p: number; etat: Etat; ok: number; n: number; formats: { nom: string; ok: number; n: number }[]; rates: string[]; aussi: string[]; lien: string };
+export type Cellule = { p: number; etat: Etat; ok: number; n: number; competences: { nom: string; faux: number; n: number }[]; rates: string[]; aussi: string[]; lien: string };
 export type Ligne = { nom: string; cellules: (Cellule | null)[] };
 
 // sujets × semaines ; toucher une case ouvre son détail
@@ -36,7 +36,7 @@ export default function Grille({ titre, semaines, lignes }: { titre: string; sem
       {sel && c && (
         <div className="detail-case" aria-live="polite">
           <h3>{lignes[sel[0]].nom} · {semaines[sel[1]].nom} · {c.p} % <small>{c.ok} sur {c.n}</small></h3>
-          {c.formats.map(f => <Barre key={f.nom} nom={f.nom} p={Math.round((100 * f.ok) / f.n)} val={`${f.ok}/${f.n}`} />)}
+          {c.competences.map(f => <Barre key={f.nom} nom={f.nom} p={Math.round((100 * f.faux) / f.n)} val={`${Math.round((100 * f.faux) / f.n)} %`} sous={`${f.faux} faux sur ${f.n}`} />)}
           <p>{c.rates.length ? <>À revoir : <span className="mots">{c.rates.map(m => <b key={m}>{m}</b>)}</span></> : "Aucune erreur."}</p>
           {c.aussi.length > 0 && <p>Autres mots faux : <span className="mots">{c.aussi.map(m => <b key={m}>{m}</b>)}</span></p>}
           <p><Link href={c.lien}>Voir la semaine jour par jour ›</Link></p>

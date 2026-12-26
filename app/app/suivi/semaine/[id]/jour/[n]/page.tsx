@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Barre from "../../../../Barre";
+import Onglets from "../../../../Onglets";
 import { getSemaine } from "@/lib/content";
 import { donnees } from "@/lib/semaines";
 import { notees, pct } from "@/lib/tableau";
@@ -18,12 +19,13 @@ export default async function Jour({ params }: { params: Promise<{ id: string; n
   const j = sem.jours.find((x: any) => x.jour === n);
   const activites = j.blocs.map((b: any) => { const ids = new Set(b.items.map((it: any) => it.id)); return { id: b.id, titre: b.titre, x: mm.filter(m => ids.has(m.id)) }; }).filter((a: any) => a.x.length);
   const points = lignes.map(l => { const x = l.m.filter(m => m.semaine === id && m.jour === n); return { ...l, x, faux: x.filter(m => !m.juste) }; })
-    .filter(l => l.faux.length).sort((a, b) => b.faux.length - a.faux.length);
+    .filter(l => l.faux.length); // ordre du cadre fixe
   const libres = du.filter(m => m.id.startsWith("L:"));
   const i = s.jours.findIndex(x => x.jour === n), prec = s.jours[i - 1], suiv = s.jours[i + 1];
 
   return (
     <main className="wrap large tb">
+      <Onglets vue="jour" semaines={semaines} id={id} jour={n} />
       <div className="top"><h1 className="maj">{long(Date.parse(s.debut) + (n - 1) * 86400000)}<small>{mm.length ? `${pct(mm)} % · ${mm.filter(m => m.juste).length} sur ${mm.length}` : "pas encore corrigé"}</small></h1></div>
       <nav className="ariane"><Link href="/suivi">Mes progrès</Link> › <Link href={`/suivi/semaine/${id}`}>{s.titre}</Link> › Jour {n}</nav>
 

@@ -20,5 +20,9 @@ export default async function Jour({ params }: { params: Promise<{ n: string }> 
   // état de correction par activité : { corrige, erreurs }
   const corr: Record<string, { corrige: boolean; erreurs: number; n: number }> = {};
   j.blocs.forEach((b: any) => { corr[b.id] = { corrige: parentFait || !!res.blocs?.[n + ":" + b.id], erreurs: b.items.filter((it: any) => res.items?.[it.id]?.etat === "faux").length, n: b.items.length }; });
-  return <Exercice parent={await estParent()} v={v} corr={corr} par={parentFait ? Object.fromEntries(blocsJour(sem, n).map(b => [b.id, b.total])) : e.par} />;
+  const mots = [...new Set<string>([
+    ...j.blocs.flatMap((b: any) => b.items).filter((it: any) => res.items?.[it.id]?.etat === "faux").map((it: any) => String(it.cible ?? it.reponses?.[0] ?? "")),
+    ...Object.entries<any>(res.items ?? {}).filter(([k, r]) => k.startsWith(`L:${n}:`) && r.etat === "faux").map(([, r]) => String(r.mot ?? "")),
+  ].filter(Boolean))];
+  return <Exercice mots={mots} parent={await estParent()} v={v} corr={corr} par={parentFait ? Object.fromEntries(blocsJour(sem, n).map(b => [b.id, b.total])) : e.par} />;
 }

@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Barre from "../../Barre";
+import { CadreSujets } from "../../Cadre";
+import Onglets from "../../Onglets";
 import { Case, Legende } from "../../Visuels";
-import { donnees, fautes, nomSemaine } from "@/lib/semaines";
+import { donnees, erreurs, nomSemaine, parCompetence } from "@/lib/semaines";
 import { court, etat, notees, pct } from "@/lib/tableau";
 import type { Mesure } from "@/lib/mesures";
 
@@ -17,15 +19,16 @@ export default async function Semaine({ params }: { params: Promise<{ id: string
   const sem = semaines[i], prec = semaines[i - 1], suiv = semaines[i + 1];
   const mm = notees(tout).filter(m => m.semaine === sem.id);
   const jours = sem.jours.map(j => ({ n: j.jour, nom: nomJour(Date.parse(sem.debut) + (j.jour - 1) * 86400000), m: mm.filter(m => m.jour === j.jour), lien: `/suivi/semaine/${sem.id}/jour/${j.jour}` }));
-  const revoir = lignes.map(l => ({ ...l, x: l.m.filter(m => m.semaine === sem.id) })).filter(l => l.x.length >= 3 && pct(l.x)! < 85).sort((a, b) => pct(a.x)! - pct(b.x)!);
+  const sujets = lignes.map(l => ({ ...l, m: l.m.filter(m => m.semaine === sem.id) }));
   const grille = [
     ...lignes.map(l => ({ nom: l.nom, m: l.m.filter(m => m.semaine === sem.id) })),
     { nom: "Dictée de mots", m: mm.filter((m: Mesure) => m.type === "PHONO") },
     { nom: "Dictée de phrases", m: mm.filter((m: Mesure) => m.type === "P-DICT") },
-  ].filter(l => l.m.length);
+  ];
 
   return (
     <main className="wrap large tb">
+      <Onglets vue="semaine" semaines={semaines} id={sem.id} />
       <div className="top"><h1>Semaine du {court(sem.debut)}<small>{pct(mm) === null ? "pas encore corrigée" : `${pct(mm)} % · ${mm.filter(m => m.juste).length} sur ${mm.length}`}</small></h1></div>
       <nav className="ariane"><Link href="/suivi">Mes progrès</Link> › {sem.titre}</nav>
 
@@ -33,18 +36,19 @@ export default async function Semaine({ params }: { params: Promise<{ id: string
         <section className="pan"><h2>Réussite par jour <small>touche un jour</small></h2>
           <div className="colonnes">
             {jours.map(j => { const p = pct(j.m); return (
-              <Link key={j.n} href={j.lien} aria-label={`${j.nom} : ${p === null ? "pas corrigé" : p + " %"}`}>
+              <Link key={j.n} href={j.lien} data-tip={p === null ? `${j.nom} : pas corrigé` : `${j.nom} : ${p} % de réussite, ${j.m.filter(m => m.juste).length} sur ${j.m.length}`} aria-label={`${j.nom} : ${p === null ? "pas corrigé" : p + " %"}`}>
                 <em>{p === null ? "–" : p + " %"}</em><i style={{ height: p ?? 0 }} /><span>{j.nom}</span>
               </Link>
             ); })}
           </div>
         </section>
-        <section className="pan"><h2>À travailler</h2>
-          {revoir.length ? revoir.map(l => <Barre key={l.id} nom={l.nom} href={`/suivi/notion/${l.id}`} p={pct(l.x)!} val={`${pct(l.x)} %`} sous={fautes(l.x).slice(0, 3).join(", ")} />) : <p className="sub">{mm.length ? "Rien sous 85 %." : "Pas encore de corrections."}</p>}
+        <section className="pan"><h2>Compétences travaillées <small>% d’erreurs</small></h2>
+          {parCompetence(mm).length ? parCompetence(mm).filter(c => c.faux).slice(0, 6).map(c => <Barre key={c.c} nom={c.nom} p={erreurs(c.m)} val={`${erreurs(c.m)} %`} sous={`${c.faux} faux sur ${c.n}`} />) : <p className="sub">Pas encore de corrections.</p>}
         </section>
       </div>
+      <section className="pan"><h2>Sujets <small>% d’erreurs</small></h2><CadreSujets lignes={sujets} /></section>
 
-      {grille.length > 0 && (
+      {(
         <section className="pan">
           <h2>Sujet par jour</h2>
           <div className="defile">

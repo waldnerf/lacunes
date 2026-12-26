@@ -5,7 +5,7 @@ import type { Etat, Point } from "@/lib/tableau";
 const teinte = (p: number) => { const a = Math.min(1, (100 - p) / 60); return { background: `rgba(0,0,0,${a.toFixed(2)})`, color: a > 0.52 ? "#fff" : "#000" }; };
 export function Case({ etat, p, n, nom }: { etat: Etat; p: number | null; n: number; nom: string }) {
   const t = p === null ? NOMS_ETAT.vide : `${p} % sur ${n}${etat === "peu" ? ", peu de réponses" : ""}`;
-  return <span className={`case ${p === null ? "vide" : etat === "peu" ? "peu" : ""}`} style={p === null ? undefined : teinte(p)} aria-label={`${nom}, ${t}`} title={t} role="img">{p === null ? "" : p + " %"}</span>;
+  return <span className={`case ${p === null ? "vide" : etat === "peu" ? "peu" : ""}`} style={p === null ? undefined : teinte(p)} aria-label={`${nom}, ${t}`} data-tip={`${nom} : ${t}`} role="img">{p === null ? "" : p + " %"}</span>;
 }
 export function Legende() {
   return (
@@ -27,7 +27,7 @@ export function Courbe({ points, nom, mini = false, large = 620, haut = 150 }: {
     <svg className="courbe" viewBox={`0 0 ${w} ${h}`} style={{ maxWidth: w }} role="img" aria-label={`${nom} : ${pts.map(p => `${court(p.date)} ${p.p} %`).join(", ") || "aucune donnée"}`}>
       {!mini && [0, 50, 100].map(g => <g key={g}><line x1={G} x2={w - D} y1={y(g)} y2={y(g)} className="grille" /><text x={G - 5} y={y(g) + 4} textAnchor="end">{g}</text></g>)}
       <polyline points={pts.map(p => `${p.X},${p.Y}`).join(" ")} />
-      {pts.map(p => <circle key={p.date} cx={p.X} cy={p.Y} r={mini ? 2.5 : 4}><title>{`${court(p.date)} : ${p.p} % sur ${p.n}`}</title></circle>)}
+      {pts.map(p => <g key={p.date} data-tip={`${court(p.date)} : ${p.p} % de réussite, ${p.n} réponses`}><circle cx={p.X} cy={p.Y} r={mini ? 2.5 : 4} />{!mini && <circle cx={p.X} cy={p.Y} r={16} className="zone" />}</g>)}
       {!mini && dernier && <text x={dernier.X + 8} y={dernier.Y + 4} className="val">{dernier.p} %</text>}
     </svg>
   );

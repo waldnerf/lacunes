@@ -1,12 +1,13 @@
 import Link from "next/link";
-import Barre from "./Barre";
+import { CadreCompetences, CadreSujets } from "./Cadre";
 import Grille from "./Grille";
+import Onglets from "./Onglets";
 import { Courbe, Legende } from "./Visuels";
 import { estParent } from "@/lib/auth";
 import { analyser } from "@/lib/analyse";
-import { cellule, donnees, fautes, nomSemaine } from "@/lib/semaines";
+import { cellule, donnees, nomSemaine } from "@/lib/semaines";
 import Rang from "../enfant/Rang";
-import { FORMATS, court, dateDe, notees, pct, serie, tableau } from "@/lib/tableau";
+import { court, dateDe, notees, pct, serie, tableau } from "@/lib/tableau";
 
 export const dynamic = "force-dynamic";
 
@@ -15,15 +16,13 @@ export default async function Suivi() {
   const parent = await estParent();
   const jours = [...new Set(tout.map(dateDe))].sort().slice(-14);
 
-  // « à améliorer » : la dernière semaine qui a des corrections, sous 85 %
+  // erreurs de la dernière semaine qui a des corrections, sur le cadre fixe
   const derniere = [...semaines].reverse().find(s => notees(tout).some(m => m.semaine === s.id));
   const recent = (m: typeof tout) => notees(m).filter(x => x.semaine === derniere?.id);
-  const sujets = lignes.map(l => ({ ...l, x: recent(l.m) })).filter(l => l.x.length >= 3 && pct(l.x)! < 85).sort((a, b) => pct(a.x)! - pct(b.x)!).slice(0, 4);
-  const competences = FORMATS.map(([f, nom]) => ({ nom, x: recent(tout).filter(m => m.format === f) })).filter(c => c.x.length).sort((a, b) => pct(a.x)! - pct(b.x)!);
 
   const colonnes = semaines.slice(-6).map(s => ({ id: s.id, nom: nomSemaine(s) }));
   const sems = semaines.slice(-6);
-  const competents = lignes.filter(l => l.m.length).map(l => ({ nom: l.nom, cellules: sems.map(s => cellule(l.m, s)) }));
+  const competents = lignes.map(l => ({ nom: l.nom, cellules: sems.map(s => cellule(l.m, s)) }));
   const dictees = ([["PHONO", "Dictée de mots"], ["P-DICT", "Dictée de phrases"]] as const).map(([t, nom]) => {
     const m = tout.filter(x => x.type === t);
     return { nom, cellules: sems.map(s => cellule(m, s, m.filter(x => x.id.startsWith("L:")))) };
@@ -34,6 +33,7 @@ export default async function Suivi() {
 
   return (
     <main className="wrap large tb">
+      <Onglets vue="ensemble" semaines={semaines} />
       <section className="pan">
         <div className="tb-tete">
           <div><h1 className="tb-titre">Mes progrès</h1><p className="sub">Réussite par jour</p></div>
@@ -43,14 +43,12 @@ export default async function Suivi() {
         {jours.length > 1 && <p className="axe"><span>{court(jours[0])}</span><span>{court(jours[jours.length - 1])}</span></p>}
       </section>
 
-      <div className="tb-deux">
-        <section className="pan"><h2>Sujets à améliorer</h2>
-          {sujets.length ? sujets.map(l => <Barre key={l.id} nom={l.nom} href={`/suivi/notion/${l.id}`} p={pct(l.x)!} val={`${pct(l.x)} %`} sous={fautes(l.x).slice(0, 3).join(", ")} />) : <p className="sub">Rien sous 85 %.</p>}
-        </section>
-        <section className="pan"><h2>Compétences à améliorer</h2>
-          {competences.length ? competences.map(c => <Barre key={c.nom} nom={c.nom} p={pct(c.x)!} val={`${pct(c.x)} %`} sous={`${c.x.filter(m => m.juste).length} sur ${c.x.length}${pct(c.x)! >= 85 ? " · acquis" : ""}`} />) : <p className="sub">Pas encore de corrections.</p>}
-        </section>
-      </div>
+      <section className="pan"><h2>Sujets <small>% d’erreurs{derniere ? `, ${nomSemaine(derniere)}` : ""}</small></h2>
+        <CadreSujets lignes={lignes.map(l => ({ ...l, m: recent(l.m) }))} />
+      </section>
+      <section className="pan"><h2>Compétences <small>% d’erreurs{derniere ? `, ${nomSemaine(derniere)}` : ""}</small></h2>
+        <CadreCompetences mesures={recent(tout)} />
+      </section>
 
       <Grille titre="Sujets, semaine après semaine" semaines={colonnes} lignes={competents} />
       <Grille titre="Dictées, semaine après semaine" semaines={colonnes} lignes={dictees} />

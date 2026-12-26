@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getSemaine, idSemaine, jourDuJour } from "@/lib/content";
 import { blocsJour, etatJour } from "@/lib/enfant";
 import Rang from "./Rang";
+import Avancement, { Cle } from "./Avancement";
 import { get } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -24,9 +25,8 @@ export default async function Tableau() {
       const fait = fin || (e.par[b.id] ?? 0) >= b.total;
       if (fait && !corrige(b)) aCorriger.push({ jour: j.jour, id: b.id, titre: b.titre });
     });
-    const notes = j.blocs.flatMap((b: any) => b.items).map((it: any) => res.items?.[it.id]?.etat).filter((x: any) => x === "juste" || x === "faux");
-    const score = notes.length ? Math.round((100 * notes.filter((x: any) => x === "juste").length) / notes.length) : null;
-    return { ...j, score, total: e.total, fait: fin ? e.total : e.fait, fin, corr: bl.length > 0 && bl.every(corrige) };
+    const corriges = bl.reduce((a, b) => a + (corrige(b) && (fin || (e.par[b.id] ?? 0) >= b.total) ? b.total : 0), 0);
+    return { ...j, corriges, total: e.total, fait: fin ? e.total : e.fait, fin, corr: bl.length > 0 && bl.every(corrige) };
   });
 
   const prochain = J.find((j: any) => !j.fin && j.jour <= auj) ?? null; // le plus ancien non terminé d'abord
@@ -50,12 +50,12 @@ export default async function Tableau() {
               <i>{j.fin ? "✓" : j.jour}</i>
               <span>{nom(j.jour).slice(0, 3)}</span>
               <em>{j.fait}/{j.total} faits</em>
-              <div className="mini"><span style={{ width: pc(j.fait, j.total) }} /></div>
-              <strong>{j.score === null ? "score –" : `score ${j.score} %`}</strong>
+              <Avancement fait={j.fait} corrige={j.corriges} total={j.total} />
             </Link>
           );
         })}
       </div>
+      <Cle />
       {aCorriger.length > 0 && (
         <div className="acorr">
           <small>À corriger ({aCorriger.length})</small>
@@ -75,7 +75,7 @@ export default async function Tableau() {
             </div>
             <em>{prochain.fait > 0 ? "Continuer" : "Commencer"}</em>
           </div>
-          <div className="prog petit"><span style={{ width: pc(prochain.fait, prochain.total) }} /></div>
+          <Avancement fait={prochain.fait} corrige={prochain.corriges} total={prochain.total} />
           <p className="cnt">{prochain.fait} / {prochain.total} exercices</p>
           <ul>{prochain.blocs.map((b: any) => <li key={b.id}>{b.titre}</li>)}</ul>
         </Link>
