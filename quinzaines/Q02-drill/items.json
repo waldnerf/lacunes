@@ -1,0 +1,3216 @@
+{
+ "quinzaine": "Q02",
+ "type": "drill",
+ "forme": "drill",
+ "version_items": "v1",
+ "date_debut": "2026-12-27",
+ "titre": "Radical qui change, féminin et mots à connaître",
+ "jours": [
+  {
+   "jour": 1,
+   "titre": "Appeler, jeter et le féminin en -trice",
+   "themes": [
+    "mix"
+   ],
+   "objectif": "Doubler le l et le t au bon endroit avec appeler et jeter, former le féminin en -trice, et écrire toujours, souvent, beaucoup et question.",
+   "consignes_parent": [
+    "Rappel (3 min, de mémoire) : Appeler et jeter : on double le l ou le t avec je, tu, il et ils, pas avec nous ni vous.",
+    "Corriger après chaque activité, faire réécrire les formes ratées et noter « il a écrit »."
+   ],
+   "blocs": [
+    {
+     "id": "B1",
+     "type": "C-TAB",
+     "titre": "Série : conjugue de je à ils",
+     "consigne": "Écris les 6 formes du verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "je",
+       "groupe": "appeler",
+       "reponses": [
+        "appelle"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "tu",
+       "groupe": "appeler",
+       "reponses": [
+        "appelles"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "il",
+       "groupe": "appeler",
+       "reponses": [
+        "appelle"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "nous",
+       "groupe": "appeler",
+       "reponses": [
+        "appelons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "vous",
+       "groupe": "appeler",
+       "reponses": [
+        "appelez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "ils",
+       "groupe": "appeler",
+       "reponses": [
+        "appellent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "jeter",
+       "temps": "present",
+       "personne": "je",
+       "groupe": "jeter",
+       "reponses": [
+        "jette"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-07"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "jeter",
+       "temps": "present",
+       "personne": "tu",
+       "groupe": "jeter",
+       "reponses": [
+        "jettes"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-08"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "jeter",
+       "temps": "present",
+       "personne": "il",
+       "groupe": "jeter",
+       "reponses": [
+        "jette"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-09"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "jeter",
+       "temps": "present",
+       "personne": "nous",
+       "groupe": "jeter",
+       "reponses": [
+        "jetons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-10"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "jeter",
+       "temps": "present",
+       "personne": "vous",
+       "groupe": "jeter",
+       "reponses": [
+        "jetez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-11"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "jeter",
+       "temps": "present",
+       "personne": "ils",
+       "groupe": "jeter",
+       "reponses": [
+        "jettent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B1-12"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "C-TROU",
+     "titre": "Phrases à compléter",
+     "consigne": "Écris le verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous ___ le chien dans le jardin.",
+       "reponses": [
+        "appelons"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B2-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ toujours le papier dans la poubelle.",
+       "reponses": [
+        "jettes"
+       ],
+       "aide": "jeter",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B2-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les élèves ___ souvent leur maîtresse.",
+       "reponses": [
+        "appellent"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B2-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Il ___ la balle à son ami.",
+       "reponses": [
+        "jette"
+       ],
+       "aide": "jeter",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B2-04"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les acteurs ___ contents.",
+       "reponses": [
+        "sont"
+       ],
+       "aide": "être",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q02-J1-B2-05"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Vous ___ beaucoup de questions.",
+       "reponses": [
+        "avez"
+       ],
+       "aide": "avoir",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q02-J1-B2-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Je ___ une question au maître.",
+       "reponses": [
+        "pose"
+       ],
+       "aide": "poser",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.ER",
+       "id": "Q02-J1-B2-07"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "R-QCM",
+     "titre": "Déjoue les pièges",
+     "consigne": "Une seule forme est bien écrite. Écris sa lettre.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Tu {} ton ami.",
+       "options": [
+        "appelles",
+        "appeles",
+        "appellez",
+        "appele"
+       ],
+       "reponses": [
+        "appelles"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B3-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Nous {} les vieux journaux.",
+       "options": [
+        "jetons",
+        "jettons",
+        "jettont",
+        "jetton"
+       ],
+       "reponses": [
+        "jetons"
+       ],
+       "aide": "jeter",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B3-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Ils {} le ballon.",
+       "options": [
+        "jettent",
+        "jetent",
+        "jettes",
+        "jetes"
+       ],
+       "reponses": [
+        "jettent"
+       ],
+       "aide": "jeter",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B3-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Elle {} sa sœur.",
+       "options": [
+        "appelle",
+        "appele",
+        "appelles",
+        "appel"
+       ],
+       "reponses": [
+        "appelle"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B3-04"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "C-TROU",
+     "titre": "Au féminin ou au masculin",
+     "consigne": "Écris le mot demandé, avec son déterminant.",
+     "items": [
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un acteur → ___",
+       "reponses": [
+        "une actrice"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J1-B4-01"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un directeur → ___",
+       "reponses": [
+        "une directrice"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J1-B4-02"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un instituteur → ___",
+       "reponses": [
+        "une institutrice"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J1-B4-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un conducteur → ___",
+       "reponses": [
+        "une conductrice"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J1-B4-04"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un spectateur → ___",
+       "reponses": [
+        "une spectatrice"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J1-B4-05"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une factrice → ___",
+       "reponses": [
+        "un facteur"
+       ],
+       "aide": "au masculin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J1-B4-06"
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "type": "P-REEC",
+     "titre": "Transforme la phrase",
+     "consigne": "Récris chaque phrase en suivant la consigne.",
+     "phrases": [
+      {
+       "id": "P1",
+       "consigne": "Mets au pluriel : Les …",
+       "enonce": "L’acteur appelle le maître.",
+       "reponse": "Les acteurs appellent le maître."
+      },
+      {
+       "id": "P2",
+       "consigne": "Mets au féminin : La …",
+       "enonce": "Le directeur est content.",
+       "reponse": "La directrice est contente."
+      }
+     ],
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P1",
+       "cible": "acteurs",
+       "reponses": [
+        "acteurs"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B5-01"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P1",
+       "cible": "appellent",
+       "reponses": [
+        "appellent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
+       "id": "Q02-J1-B5-02"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P2",
+       "cible": "directrice",
+       "reponses": [
+        "directrice"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J1-B5-03"
+      },
+      {
+       "competence": "G-GR",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P2",
+       "cible": "contente",
+       "reponses": [
+        "contente"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.GR",
+       "id": "Q02-J1-B5-04"
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "type": "C-TROU",
+     "titre": "Au pluriel : le piège « ent »",
+     "consigne": "Écris au pluriel. « ent » fait partie du mot : on le garde et on ajoute s.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un parent → ___",
+       "reponses": [
+        "des parents"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B6-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un accident → ___",
+       "reponses": [
+        "des accidents"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B6-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "le vent → ___",
+       "reponses": [
+        "les vents"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B6-03"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un serpent → ___",
+       "reponses": [
+        "des serpents"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B6-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un parent content → ___",
+       "reponses": [
+        "des parents contents"
+       ],
+       "aide": "garde « ent », ajoute s",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B6-05"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "toujours",
+       "reponses": [
+        "toujours"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J1-B7-01"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "souvent",
+       "reponses": [
+        "souvent"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J1-B7-02"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "beaucoup",
+       "reponses": [
+        "beaucoup"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J1-B7-03"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "question",
+       "reponses": [
+        "question"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J1-B7-04"
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les acteurs sont toujours contents. Tu jettes souvent le papier. Vous avez beaucoup de questions.",
+     "lignes": 6,
+     "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "acteurs",
+       "occurrence": 1,
+       "reponses": [
+        "acteurs"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B8-01"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "sont",
+       "occurrence": 1,
+       "reponses": [
+        "sont"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q02-J1-B8-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "jettes",
+       "occurrence": 1,
+       "reponses": [
+        "jettes"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J1-B8-03"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "avez",
+       "occurrence": 1,
+       "reponses": [
+        "avez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q02-J1-B8-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "questions",
+       "occurrence": 1,
+       "reponses": [
+        "questions"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B8-05"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Lever, acheter, les verbes en -dre et le féminin en -onne, -enne",
+   "themes": [
+    "mix"
+   ],
+   "objectif": "Écrire lever et acheter, passer de il à ils avec les verbes en -dre, et choisir g, ge ou gu.",
+   "consignes_parent": [
+    "Rappel (3 min, de mémoire) : Lever et acheter prennent è avec je, tu, il et ils. Avec ils, prendre double le n : ils prennent.",
+    "Corriger après chaque activité, faire réécrire les formes ratées et noter « il a écrit »."
+   ],
+   "blocs": [
+    {
+     "id": "B1",
+     "type": "C-TAB",
+     "titre": "Série : conjugue de je à ils",
+     "consigne": "Écris les 6 formes du verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "lever",
+       "temps": "present",
+       "personne": "je",
+       "groupe": "lever",
+       "reponses": [
+        "lève"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "lever",
+       "temps": "present",
+       "personne": "tu",
+       "groupe": "lever",
+       "reponses": [
+        "lèves"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "lever",
+       "temps": "present",
+       "personne": "il",
+       "groupe": "lever",
+       "reponses": [
+        "lève"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "lever",
+       "temps": "present",
+       "personne": "nous",
+       "groupe": "lever",
+       "reponses": [
+        "levons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "lever",
+       "temps": "present",
+       "personne": "vous",
+       "groupe": "lever",
+       "reponses": [
+        "levez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "lever",
+       "temps": "present",
+       "personne": "ils",
+       "groupe": "lever",
+       "reponses": [
+        "lèvent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "je",
+       "groupe": "acheter",
+       "reponses": [
+        "achète"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-07"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "tu",
+       "groupe": "acheter",
+       "reponses": [
+        "achètes"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-08"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "il",
+       "groupe": "acheter",
+       "reponses": [
+        "achète"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-09"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "nous",
+       "groupe": "acheter",
+       "reponses": [
+        "achetons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-10"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "vous",
+       "groupe": "acheter",
+       "reponses": [
+        "achetez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-11"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "acheter",
+       "temps": "present",
+       "personne": "ils",
+       "groupe": "acheter",
+       "reponses": [
+        "achètent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B1-12"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "C-TROU",
+     "titre": "Phrases à compléter",
+     "consigne": "Écris le verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les enfants ___ le bus au village.",
+       "reponses": [
+        "prennent"
+       ],
+       "aide": "prendre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B2-01"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Mes parents ___ le bruit du vent.",
+       "reponses": [
+        "entendent"
+       ],
+       "aide": "entendre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B2-02"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ils ___ au maître.",
+       "reponses": [
+        "répondent"
+       ],
+       "aide": "répondre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B2-03"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le garçon gentil ___ le français.",
+       "reponses": [
+        "apprend"
+       ],
+       "aide": "apprendre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B2-04"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les élèves ___ une leçon.",
+       "reponses": [
+        "apprennent"
+       ],
+       "aide": "apprendre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B2-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous ___ le repas froid au village.",
+       "reponses": [
+        "achetons"
+       ],
+       "aide": "acheter",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B2-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ la main.",
+       "reponses": [
+        "lèves"
+       ],
+       "aide": "lever",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B2-07"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "R-QCM",
+     "titre": "Déjoue les pièges",
+     "consigne": "Une seule forme est bien écrite. Écris sa lettre.",
+     "items": [
+      {
+       "competence": "V-PR3",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Ils {} le train.",
+       "options": [
+        "prennent",
+        "prenent",
+        "prendent",
+        "prennes"
+       ],
+       "reponses": [
+        "prennent"
+       ],
+       "aide": "prendre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B3-01"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Elles {} la cloche.",
+       "options": [
+        "entendent",
+        "entendes",
+        "entende",
+        "entent"
+       ],
+       "reponses": [
+        "entendent"
+       ],
+       "aide": "entendre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B3-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Tu {} le bras.",
+       "options": [
+        "lèves",
+        "leves",
+        "levez",
+        "lève"
+       ],
+       "reponses": [
+        "lèves"
+       ],
+       "aide": "lever",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B3-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Vous {} du pain.",
+       "options": [
+        "achetez",
+        "achètez",
+        "achètes",
+        "acheté"
+       ],
+       "reponses": [
+        "achetez"
+       ],
+       "aide": "acheter",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B3-04"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "C-TROU",
+     "titre": "Au féminin ou au masculin",
+     "consigne": "Écris le mot demandé, avec son déterminant.",
+     "items": [
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un patron → ___",
+       "reponses": [
+        "une patronne"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J2-B4-01"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un champion → ___",
+       "reponses": [
+        "une championne"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J2-B4-02"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un lion → ___",
+       "reponses": [
+        "une lionne"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J2-B4-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un gardien → ___",
+       "reponses": [
+        "une gardienne"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J2-B4-04"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un musicien → ___",
+       "reponses": [
+        "une musicienne"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J2-B4-05"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une chienne → ___",
+       "reponses": [
+        "un chien"
+       ],
+       "aide": "au masculin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J2-B4-06"
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "type": "P-REEC",
+     "titre": "Transforme la phrase",
+     "consigne": "Récris chaque phrase en suivant la consigne.",
+     "phrases": [
+      {
+       "id": "P1",
+       "consigne": "Mets au pluriel : Les …",
+       "enonce": "Le gardien prend le train.",
+       "reponse": "Les gardiens prennent le train."
+      },
+      {
+       "id": "P2",
+       "consigne": "Mets au féminin : La …",
+       "enonce": "Le patron répond au champion.",
+       "reponse": "La patronne répond au champion."
+      },
+      {
+       "id": "P3",
+       "consigne": "Mets au féminin : La …",
+       "enonce": "Le champion est gentil.",
+       "reponse": "La championne est gentille."
+      }
+     ],
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P1",
+       "cible": "gardiens",
+       "reponses": [
+        "gardiens"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J2-B5-01"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P1",
+       "cible": "prennent",
+       "reponses": [
+        "prennent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
+       "id": "Q02-J2-B5-02"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P2",
+       "cible": "patronne",
+       "reponses": [
+        "patronne"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J2-B5-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P3",
+       "cible": "championne",
+       "reponses": [
+        "championne"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J2-B5-04"
+      },
+      {
+       "competence": "G-GR",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P3",
+       "cible": "gentille",
+       "reponses": [
+        "gentille"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.GR",
+       "id": "Q02-J2-B5-05"
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "type": "C-TROU",
+     "titre": "g, ge ou gu ?",
+     "consigne": "Complète et écris le mot en entier.",
+     "items": [
+      {
+       "competence": "L-GGU",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une ba___e (au doigt)",
+       "reponses": [
+        "bague"
+       ],
+       "aide": "g, ge ou gu",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J2-B6-01"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un villa___ (des maisons)",
+       "reponses": [
+        "village"
+       ],
+       "aide": "g, ge ou gu",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q02-J2-B6-02"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une ___itare (pour la musique)",
+       "reponses": [
+        "guitare"
+       ],
+       "aide": "g, ge ou gu",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J2-B6-03"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un pi___on (un oiseau)",
+       "reponses": [
+        "pigeon"
+       ],
+       "aide": "g, ge ou gu",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q02-J2-B6-04"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une va___e (sur la mer)",
+       "reponses": [
+        "vague"
+       ],
+       "aide": "g, ge ou gu",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J2-B6-05"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "froid",
+       "reponses": [
+        "froid"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
+       "id": "Q02-J2-B7-01"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "repas",
+       "reponses": [
+        "repas"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
+       "id": "Q02-J2-B7-02"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "gentil",
+       "reponses": [
+        "gentil"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q02-J2-B7-03"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "village",
+       "reponses": [
+        "village"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q02-J2-B7-04"
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les enfants prennent le bus au village. Le garçon gentil apprend le français. Nous achetons le repas froid.",
+     "lignes": 6,
+     "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "prennent",
+       "occurrence": 1,
+       "reponses": [
+        "prennent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B8-01"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "apprend",
+       "occurrence": 1,
+       "reponses": [
+        "apprend"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J2-B8-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "achetons",
+       "occurrence": 1,
+       "reponses": [
+        "achetons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J2-B8-03"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "enfants",
+       "occurrence": 1,
+       "reponses": [
+        "enfants"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J2-B8-04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Préférer contre appeler, et le féminin en -ive",
+   "themes": [
+    "mix"
+   ],
+   "objectif": "Garder é avec nous et vous pour préférer, former les féminins en -ive et les paires à part, et revoir les ratés du premier jour.",
+   "consignes_parent": [
+    "Rappel (3 min, de mémoire) : Préférer : è avec je, tu, il, ils ; é avec nous et vous. Sportif devient sportive ; roi devient reine.",
+    "Corriger après chaque activité, faire réécrire les formes ratées et noter « il a écrit »."
+   ],
+   "blocs": [
+    {
+     "id": "B1",
+     "type": "C-TAB",
+     "titre": "Série : conjugue de je à ils",
+     "consigne": "Écris les 6 formes du verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "préférer",
+       "temps": "present",
+       "personne": "je",
+       "groupe": "préférer",
+       "reponses": [
+        "préfère"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "préférer",
+       "temps": "present",
+       "personne": "tu",
+       "groupe": "préférer",
+       "reponses": [
+        "préfères"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "préférer",
+       "temps": "present",
+       "personne": "il",
+       "groupe": "préférer",
+       "reponses": [
+        "préfère"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "préférer",
+       "temps": "present",
+       "personne": "nous",
+       "groupe": "préférer",
+       "reponses": [
+        "préférons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "préférer",
+       "temps": "present",
+       "personne": "vous",
+       "groupe": "préférer",
+       "reponses": [
+        "préférez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "préférer",
+       "temps": "present",
+       "personne": "ils",
+       "groupe": "préférer",
+       "reponses": [
+        "préfèrent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "je",
+       "groupe": "appeler",
+       "reponses": [
+        "appelle"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-07"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "tu",
+       "groupe": "appeler",
+       "reponses": [
+        "appelles"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-08"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "il",
+       "groupe": "appeler",
+       "reponses": [
+        "appelle"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-09"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "nous",
+       "groupe": "appeler",
+       "reponses": [
+        "appelons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-10"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "vous",
+       "groupe": "appeler",
+       "reponses": [
+        "appelez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-11"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "ils",
+       "groupe": "appeler",
+       "reponses": [
+        "appellent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B1-12"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "C-TROU",
+     "titre": "Phrases à compléter",
+     "consigne": "Écris le verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous ___ la guitare.",
+       "reponses": [
+        "préférons"
+       ],
+       "aide": "préférer",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B2-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Vous ___ travailler à la bibliothèque.",
+       "reponses": [
+        "préférez"
+       ],
+       "aide": "préférer",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B2-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les filles ___ un glaçon.",
+       "reponses": [
+        "préfèrent"
+       ],
+       "aide": "préférer",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B2-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ le travail calme.",
+       "reponses": [
+        "préfères"
+       ],
+       "aide": "préférer",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B2-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La reine ___ son cheval.",
+       "reponses": [
+        "appelle"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B2-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous ___ nos amis.",
+       "reponses": [
+        "appelons"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B2-06"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le sportif ___ de la guitare.",
+       "reponses": [
+        "joue"
+       ],
+       "aide": "jouer",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.ER",
+       "id": "Q02-J3-B2-07"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "R-QCM",
+     "titre": "Déjoue les pièges",
+     "consigne": "Une seule forme est bien écrite. Écris sa lettre.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Nous {} le chocolat.",
+       "options": [
+        "préférons",
+        "préfèrons",
+        "préfére",
+        "préférez"
+       ],
+       "reponses": [
+        "préférons"
+       ],
+       "aide": "préférer",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B3-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Vous {} votre chien.",
+       "options": [
+        "appelez",
+        "appellez",
+        "appelé",
+        "appeler"
+       ],
+       "reponses": [
+        "appelez"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B3-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Elles {} la mer.",
+       "options": [
+        "préfèrent",
+        "préférent",
+        "préfèrents",
+        "préfère"
+       ],
+       "reponses": [
+        "préfèrent"
+       ],
+       "aide": "préférer",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B3-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Je {} le maître.",
+       "options": [
+        "appelle",
+        "appele",
+        "appel",
+        "appelles"
+       ],
+       "reponses": [
+        "appelle"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B3-04"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "C-TROU",
+     "titre": "Au féminin ou au masculin",
+     "consigne": "Écris le mot demandé, avec son déterminant.",
+     "items": [
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un sportif → ___",
+       "reponses": [
+        "une sportive"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B4-01"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un veuf → ___",
+       "reponses": [
+        "une veuve"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B4-02"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un roi → ___",
+       "reponses": [
+        "une reine"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B4-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un étalon → ___",
+       "reponses": [
+        "une jument"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B4-04"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une jument → ___",
+       "reponses": [
+        "un étalon"
+       ],
+       "aide": "au masculin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B4-05"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une reine → ___",
+       "reponses": [
+        "un roi"
+       ],
+       "aide": "au masculin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B4-06"
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "type": "P-REEC",
+     "titre": "Transforme la phrase",
+     "consigne": "Récris chaque phrase en suivant la consigne.",
+     "phrases": [
+      {
+       "id": "P1",
+       "consigne": "Mets au pluriel : Les …",
+       "enonce": "Le roi préfère la jument noire.",
+       "reponse": "Les rois préfèrent les juments noires."
+      },
+      {
+       "id": "P2",
+       "consigne": "Mets au féminin : La …",
+       "enonce": "Le garçon est sportif.",
+       "reponse": "La fille est sportive."
+      }
+     ],
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P1",
+       "cible": "rois",
+       "reponses": [
+        "rois"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B5-01"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P1",
+       "cible": "préfèrent",
+       "reponses": [
+        "préfèrent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
+       "id": "Q02-J3-B5-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P1",
+       "cible": "juments",
+       "reponses": [
+        "juments"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B5-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P2",
+       "cible": "fille",
+       "reponses": [
+        "fille"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B5-04"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P2",
+       "cible": "sportive",
+       "reponses": [
+        "sportive"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B5-05"
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "type": "C-TROU",
+     "titre": "On revoit le premier jour",
+     "consigne": "Écris la réponse.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ souvent ta sœur.",
+       "reponses": [
+        "appelles"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B6-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ils ___ le papier.",
+       "reponses": [
+        "jettent"
+       ],
+       "aide": "jeter",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B6-02"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un directeur → ___",
+       "reponses": [
+        "une directrice"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B6-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un acteur → ___",
+       "reponses": [
+        "une actrice"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B6-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un accident → ___",
+       "reponses": [
+        "des accidents"
+       ],
+       "aide": "au pluriel",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B6-05"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-GGU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "guitare",
+       "reponses": [
+        "guitare"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J3-B7-01"
+      },
+      {
+       "competence": "L-CC",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "glaçon",
+       "reponses": [
+        "glaçon"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.CC",
+       "id": "Q02-J3-B7-02"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "travail",
+       "reponses": [
+        "travail"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J3-B7-03"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "bibliothèque",
+       "reponses": [
+        "bibliothèque"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J3-B7-04"
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Nous préférons la guitare. Les filles préfèrent un glaçon. Vous préférez travailler à la bibliothèque. Tu préfères le travail calme.",
+     "lignes": 6,
+     "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "préférons",
+       "occurrence": 1,
+       "reponses": [
+        "préférons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B8-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "préfèrent",
+       "occurrence": 1,
+       "reponses": [
+        "préfèrent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B8-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "préférez",
+       "occurrence": 1,
+       "reponses": [
+        "préférez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B8-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "préfères",
+       "occurrence": 1,
+       "reponses": [
+        "préfères"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B8-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "filles",
+       "occurrence": 1,
+       "reponses": [
+        "filles"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B8-05"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Mélange de tout ce qui a été raté",
+   "themes": [
+    "mix"
+   ],
+   "objectif": "Réussir sans aide les formes ratées cette semaine et la précédente.",
+   "consignes_parent": [
+    "Rappel (3 min, de mémoire) : Avant de commencer, l’enfant explique avec ses mots les règles d’appeler, de préférer et du féminin.",
+    "Corriger après chaque activité, faire réécrire les formes ratées et noter « il a écrit »."
+   ],
+   "blocs": [
+    {
+     "id": "B1",
+     "type": "C-TAB",
+     "titre": "Série : conjugue de je à ils",
+     "consigne": "Écris les 6 formes du verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "je",
+       "groupe": "appeler",
+       "reponses": [
+        "appelle"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B1-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "tu",
+       "groupe": "appeler",
+       "reponses": [
+        "appelles"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B1-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "il",
+       "groupe": "appeler",
+       "reponses": [
+        "appelle"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B1-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "nous",
+       "groupe": "appeler",
+       "reponses": [
+        "appelons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B1-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "vous",
+       "groupe": "appeler",
+       "reponses": [
+        "appelez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B1-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "appeler",
+       "temps": "present",
+       "personne": "ils",
+       "groupe": "appeler",
+       "reponses": [
+        "appellent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B1-06"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "apprendre",
+       "temps": "present",
+       "personne": "je",
+       "groupe": "apprendre",
+       "reponses": [
+        "apprends"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B1-07"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "apprendre",
+       "temps": "present",
+       "personne": "tu",
+       "groupe": "apprendre",
+       "reponses": [
+        "apprends"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B1-08"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "apprendre",
+       "temps": "present",
+       "personne": "il",
+       "groupe": "apprendre",
+       "reponses": [
+        "apprend"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B1-09"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "apprendre",
+       "temps": "present",
+       "personne": "nous",
+       "groupe": "apprendre",
+       "reponses": [
+        "apprenons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B1-10"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "apprendre",
+       "temps": "present",
+       "personne": "vous",
+       "groupe": "apprendre",
+       "reponses": [
+        "apprenez"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B1-11"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "P",
+       "type": "C-TAB",
+       "verbe": "apprendre",
+       "temps": "present",
+       "personne": "ils",
+       "groupe": "apprendre",
+       "reponses": [
+        "apprennent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B1-12"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "C-TROU",
+     "titre": "Phrases à compléter",
+     "consigne": "Écris le verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Mes parents ___ souvent un ami au téléphone.",
+       "reponses": [
+        "appellent"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B2-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Je ___ beaucoup de papier.",
+       "reponses": [
+        "jette"
+       ],
+       "aide": "jeter",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B2-02"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les élèves ___ toujours à la question.",
+       "reponses": [
+        "répondent"
+       ],
+       "aide": "répondre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B2-03"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Vous ___ en retard à la bibliothèque.",
+       "reponses": [
+        "êtes"
+       ],
+       "aide": "être",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q02-J4-B2-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le chevalier ___ la main.",
+       "reponses": [
+        "lève"
+       ],
+       "aide": "lever",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B2-05"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Toi et ton ami ___ la main.",
+       "reponses": [
+        "levez"
+       ],
+       "aide": "lever",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B2-06"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Je ___ l’escalier.",
+       "reponses": [
+        "descends"
+       ],
+       "aide": "descendre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B2-07"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "R-QCM",
+     "titre": "Déjoue les pièges",
+     "consigne": "Une seule forme est bien écrite. Écris sa lettre.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Nous {} la soupe.",
+       "options": [
+        "préférons",
+        "préfèrons",
+        "préférez",
+        "préfèrent"
+       ],
+       "reponses": [
+        "préférons"
+       ],
+       "aide": "préférer",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B3-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Tu {} le ballon.",
+       "options": [
+        "jettes",
+        "jetes",
+        "jette",
+        "jettez"
+       ],
+       "reponses": [
+        "jettes"
+       ],
+       "aide": "jeter",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B3-02"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "Ils {} le bus.",
+       "options": [
+        "prennent",
+        "prenent",
+        "prendent",
+        "prend"
+       ],
+       "reponses": [
+        "prennent"
+       ],
+       "aide": "prendre",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.DRE",
+       "id": "Q02-J4-B3-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-QCM",
+       "enonce": "J’{} le boulanger.",
+       "options": [
+        "appelle",
+        "appele",
+        "appelles",
+        "appel"
+       ],
+       "reponses": [
+        "appelle"
+       ],
+       "aide": "appeler",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B3-04"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "C-TROU",
+     "titre": "Au féminin ou au masculin",
+     "consigne": "Écris le mot demandé, avec son déterminant.",
+     "items": [
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un directeur → ___",
+       "reponses": [
+        "une directrice"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J4-B4-01"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un champion → ___",
+       "reponses": [
+        "une championne"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J4-B4-02"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un gardien → ___",
+       "reponses": [
+        "une gardienne"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J4-B4-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un patron → ___",
+       "reponses": [
+        "une patronne"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J4-B4-04"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un sportif → ___",
+       "reponses": [
+        "une sportive"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J4-B4-05"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un roi → ___",
+       "reponses": [
+        "une reine"
+       ],
+       "aide": "au féminin",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J4-B4-06"
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "type": "P-REEC",
+     "titre": "Transforme la phrase",
+     "consigne": "Récris chaque phrase en suivant la consigne.",
+     "phrases": [
+      {
+       "id": "P1",
+       "consigne": "Mets au pluriel : Les …",
+       "enonce": "Le garçon entend la cloche.",
+       "reponse": "Les garçons entendent la cloche."
+      },
+      {
+       "id": "P2",
+       "consigne": "Mets au pluriel : Les …",
+       "enonce": "L’élève répond au maître.",
+       "reponse": "Les élèves répondent au maître."
+      }
+     ],
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P1",
+       "cible": "garçons",
+       "reponses": [
+        "garçons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B5-01"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P1",
+       "cible": "entendent",
+       "reponses": [
+        "entendent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
+       "id": "Q02-J4-B5-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P2",
+       "cible": "élèves",
+       "reponses": [
+        "élèves"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B5-03"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-REEC",
+       "phrase": "P2",
+       "cible": "répondent",
+       "reponses": [
+        "répondent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
+       "id": "Q02-J4-B5-04"
+      }
+     ]
+    },
+    {
+     "id": "B6",
+     "type": "C-TROU",
+     "titre": "Dernier tour",
+     "consigne": "Écris la réponse.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "la balle ronde → ___",
+       "reponses": [
+        "les balles rondes"
+       ],
+       "aide": "au pluriel",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B6-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "l’enfant content → ___",
+       "reponses": [
+        "les enfants contents"
+       ],
+       "aide": "au pluriel",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B6-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une cave sombre → ___",
+       "reponses": [
+        "des caves sombres"
+       ],
+       "aide": "au pluriel",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B6-03"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une ___itare",
+       "reponses": [
+        "guitare"
+       ],
+       "aide": "g, ge ou gu",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J4-B6-04"
+      },
+      {
+       "competence": "L-GGE",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un villa___",
+       "reponses": [
+        "village"
+       ],
+       "aide": "g, ge ou gu",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "L.GGE",
+       "id": "Q02-J4-B6-05"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "toujours",
+       "reponses": [
+        "toujours"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J4-B7-01"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "souvent",
+       "reponses": [
+        "souvent"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J4-B7-02"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "beaucoup",
+       "reponses": [
+        "beaucoup"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J4-B7-03"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "retard",
+       "reponses": [
+        "retard"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
+       "id": "Q02-J4-B7-04"
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les élèves répondent toujours à la question. Mes parents appellent souvent un ami. Je jette beaucoup de papier.",
+     "lignes": 6,
+     "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "répondent",
+       "occurrence": 1,
+       "reponses": [
+        "répondent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
+       "id": "Q02-J4-B8-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "parents",
+       "occurrence": 1,
+       "reponses": [
+        "parents"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B8-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "appellent",
+       "occurrence": 1,
+       "reponses": [
+        "appellent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B8-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "jette",
+       "occurrence": 1,
+       "reponses": [
+        "jette"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B8-04"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "reguliers",
+  "groupe": "Conjugaison",
+  "nom": "Présent : verbes réguliers",
+  "noeuds": [
+   "V.PRES.ER",
+   "V.PRES.CG",
+   "V.PRES.YER",
+   "V.PRES.IR",
+   "V.ID"
+  ],
+  "retenir": "Cherche l’infinitif, puis ajoute la terminaison qui va avec la personne."
+ },
+ {
+  "id": "radical",
+  "groupe": "Conjugaison",
+  "nom": "Présent : radical qui change",
+  "noeuds": [
+   "V.PRES.INST"
+  ],
+  "retenir": "Appeler et jeter doublent le l ou le t, sauf avec nous et vous. Lever prend è, sauf avec nous et vous. Préférer garde é avec nous et vous."
+ },
+ {
+  "id": "groupe3",
+  "groupe": "Conjugaison",
+  "nom": "Présent : être, avoir, 3e groupe",
+  "noeuds": [
+   "V.PRES.AUX",
+   "V.PRES.DRE",
+   "V.PRES.IRR",
+   "V.PRES.PRON"
+  ],
+  "retenir": "Être, avoir et aller s’apprennent par cœur. Les verbes en -dre gardent le d au singulier : je prends, il prend ; ils prennent."
+ },
+ {
+  "id": "temps",
+  "groupe": "Conjugaison",
+  "nom": "Autres temps",
+  "noeuds": [
+   "V.TPS",
+   "V.PASSE",
+   "V.FUTUR",
+   "V.IMPV"
+  ],
+  "retenir": "Repère d’abord quand l’action se passe : avant, maintenant ou après."
+ },
+ {
+  "id": "pluriel",
+  "groupe": "Accords",
+  "nom": "Pluriel",
+  "noeuds": [
+   "G.NB",
+   "G.PLX"
+  ],
+  "retenir": "Au pluriel, le déterminant, le nom et l’adjectif changent ensemble."
+ },
+ {
+  "id": "feminin",
+  "groupe": "Accords",
+  "nom": "Féminin",
+  "noeuds": [
+   "G.GR",
+   "G.FEMX"
+  ],
+  "retenir": "Range les mots par famille : -teur / -trice, -on / -onne, -en / -enne, -if / -ive."
+ },
+ {
+  "id": "sujet-verbe",
+  "groupe": "Accords",
+  "nom": "Sujet et verbe",
+  "noeuds": [
+   "G.SVB",
+   "G.PP"
+  ],
+  "retenir": "Trouve le sujet et remplace-le par un pronom avant d’écrire le verbe."
+ },
+ {
+  "id": "homophones",
+  "groupe": "Homophones",
+  "nom": "a/à, et/est, son/sont…",
+  "noeuds": [
+   "H"
+  ],
+  "retenir": "Essaie de remplacer le petit mot par un autre pour savoir lequel écrire."
+ },
+ {
+  "id": "regles",
+  "groupe": "Orthographe",
+  "nom": "Règles (c, g, s, m)",
+  "noeuds": [
+   "L.POS"
+  ],
+  "retenir": "Devant a, o, u : ç pour le son s, gu pour le son g dur devant e et i. Devant m, b, p : on écrit m."
+ },
+ {
+  "id": "mots",
+  "groupe": "Orthographe",
+  "nom": "Mots à connaître",
+  "noeuds": [
+   "L.MOTS",
+   "S"
+  ],
+  "retenir": "Lis le mot, cache-le, écris-le, puis vérifie lettre par lettre."
+ }
+]

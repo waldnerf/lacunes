@@ -1,102 +1,106 @@
 import Link from "next/link";
+import { Fragment } from "react";
 import Rang from "../enfant/Rang";
+import { Case, Courbe, Legende } from "./Visuels";
 import { estParent } from "@/lib/auth";
-import { historique, type Score } from "@/lib/historique";
-import { mesures, taxonomie } from "@/lib/mesures";
-import Heatmap, { type Ligne } from "./Heatmap";
+import { analyser } from "@/lib/analyse";
+import { historique } from "@/lib/historique";
+import { FORMATS, GROUPES, court, etat, evolution, notees, pct, serie, tableau } from "@/lib/tableau";
 
 export const dynamic = "force-dynamic";
-const pct = (s?: Score) => (s?.n ? Math.round((100 * s.j) / s.n) : null);
-const date = (d: string) => new Intl.DateTimeFormat("fr-BE", { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(d));
-const ETAT = { fini: "fait", commence: "commencé", rien: "pas encore fait" };
 
 export default async function Suivi() {
-  const { semaines, branches } = await historique();
+  const { tout, jours, lignes } = await tableau();
+  const { semaines } = await historique();
   const parent = await estParent();
-  const justes = semaines.reduce((a, s) => a + s.score.j, 0);
-  const jours = semaines.reduce((a, s) => a + s.jours.filter(j => j.etat === "fini").length, 0);
-  const faits = semaines.reduce((a, s) => a + s.score.n, 0);
-  const recentes = [...semaines].reverse();
-  const mm = await mesures(), taxo = taxonomie();
-  const sous = (k: string): string[] => [k, ...taxo.filter(x => x.parent === k).flatMap(x => sous(x.id))];
-  const lignes: Ligne[] = taxo.filter(n => !n.parent).flatMap(d => [{ id: d.id, nom: d.nom, niveau: 0, href: `/suivi/${d.id}`, test: (m: any) => !!m.noeud && sous(d.id).includes(m.noeud) } as Ligne, ...taxo.filter(x => x.parent === d.id).map(t => ({ id: t.id, nom: t.nom, niveau: 1, href: `/suivi/${t.id}`, test: (m: any) => !!m.noeud && sous(t.id).includes(m.noeud) } as Ligne))]);
+  const debut = tout.map(m => m.debut).sort().pop();
+  const semaine = notees(tout.filter(m => m.debut === debut));
+  const avecEvo = lignes.map(l => ({ ...l, e: etat(l.m), d: evolution(l.m, tout) }));
+  const progres = avecEvo.filter(l => (l.d ?? 0) > 5).sort((a, b) => b.d! - a.d!).slice(0, 3);
+  const travail = avecEvo.filter(l => l.e.etat === "faible" || l.e.etat === "moyen").sort((a, b) => a.e.p! - b.e.p!).slice(0, 3);
 
-  // notions à retravailler : thèmes (niveau 1) les plus faibles, au moins 3 réponses
-  const faibles = taxo.filter(n => n.parent).map(t => {
-    const mm2 = mm.filter(m => !!m.noeud && sous(t.id).includes(m.noeud));
-    const j = mm2.filter(m => m.juste).length;
-    return { id: t.id, nom: t.nom, n: mm2.length, p: mm2.length ? Math.round((100 * j) / mm2.length) : 100 };
-  }).filter(x => x.n >= 3 && x.p < 100).sort((x, y) => x.p - y.p || y.n - x.n).slice(0, 4);
-  const courante = semaines[semaines.length - 1];
+  const a = analyser(tout, lignes);
 
   return (
-    <main className="wrap large dash-page">
-      <div className="top"><h1>Mes progrès</h1></div>
+    <main className="wrap large tb">
+      <div className="top"><h1>Mes progrès{debut && <small>semaine du {court(debut)}</small>}</h1></div>
 
-      <div className="dash-haut">
-        <Rang />
-        <div className="tuiles">
-          <div><b>{jours}</b><span>jours travaillés</span></div>
-          <div><b>{faits}</b><span>exercices corrigés</span></div>
-          <div><b>{justes}</b><span>bonnes réponses</span></div>
-        </div>
+      <div className="tb-haut">
+        <section className="pan"><h2>Cette semaine</h2><p className="gros">{pct(semaine) === null ? "–" : pct(semaine) + " %"}</p><p>{semaine.filter(m => m.juste).length} réussites sur {semaine.length}</p></section>
+        <section className="pan"><h2>Je progresse</h2>{progres.length ? <ul>{progres.map(l => <li key={l.id}><Link href={`/suivi/notion/${l.id}`}>↑ {l.nom}</Link></li>)}</ul> : <p className="sub">Pas encore de comparaison.</p>}</section>
+        <section className="pan fort"><h2>À travailler</h2>{travail.length ? <ol>{travail.map(l => <li key={l.id}><Link href={`/suivi/notion/${l.id}`}>{l.nom}</Link></li>)}</ol> : <p className="sub">Rien à signaler.</p>}</section>
       </div>
 
-      <div className="dash">
-        <section className="pan pan-carte">
-          <h2>Carte des progrès</h2>
-          <p className="sub">Notions en lignes, semaines en colonnes. Touche une notion pour la détailler, une semaine pour voir ses jours.</p>
-          <div className="pan-scroll"><Heatmap par="semaine" lignes={lignes} mesures={mm} /></div>
-        </section>
-
-        <div className="dash-droite">
-          {courante && (
-            <section className="pan">
-              <h2>Semaine du {date(courante.debut)}</h2>
-              <ol className="jrs">
-                {courante.jours.map(j => (
-                  <li key={j.jour} className={j.etat}>
-                    <Link href={`/suivi/semaine/${courante.id}`} title={`Jour ${j.jour} : ${ETAT[j.etat]}`}>
-                      <em>{j.nom}</em><i /><span>{j.score.n ? `${j.score.j}/${j.score.n}` : "–"}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ol>
-              <p className="legende"><i className="fini" /> fait <i className="commence" /> commencé <i /> à faire</p>
-            </section>
-          )}
-
-          <section className="pan">
-            <h2>À retravailler</h2>
-            {faibles.length ? (
-              <ul className="faibles">
-                {faibles.map(x => <li key={x.id}><Link href={`/suivi/${x.id}`}><span>{x.nom}</span><b>{x.p} %</b><i>›</i></Link></li>)}
-              </ul>
-            ) : <p className="sub">Rien à signaler pour l’instant.</p>}
-          </section>
-
-          <section className="pan">
-            <h2>Réussite par semaine</h2>
-            <div className="colonnes">
-              {semaines.map(s => (
-                <Link key={s.id} href={`/suivi/semaine/${s.id}`} title={s.score.n ? `${s.score.j} bonnes réponses sur ${s.score.n}` : "Pas encore corrigé"}>
-                  <b>{pct(s.score) === null ? "–" : pct(s.score) + " %"}</b>
-                  <span><i style={{ height: `${pct(s.score) ?? 0}%` }} /></span>
-                  <em>{date(s.debut)}</em>
-                </Link>
-              ))}
+      {a && (
+        <section className="pan analyse">
+          <h2>Analyse de la semaine</h2>
+          <p>{a.resume}</p>
+          {a.acquis.length > 0 && <p><b>Acquis :</b> {a.acquis.join(" · ")}.</p>}
+          {a.contenu.map(c => (
+            <div key={c.id} className="point">
+              <p><Link href={`/suivi/notion/${c.id}`}><b>{c.nom}</b></Link> : {c.p} %. {c.rates.length > 0 && <>À revoir : {c.rates.join(", ")}.</>}</p>
+              <p className="sub">{c.retenir}</p>
             </div>
-          </section>
-        </div>
+          ))}
+          {parent && (
+            <>
+              <h3>La forme des exercices</h3>
+              <ul>{a.forme.map(f => <li key={f}>{f}</li>)}</ul>
+              {a.plan.length > 0 && <>
+                <h3>Proposition pour les prochains jours</h3>
+                <table className="tb-erreurs"><tbody>{a.plan.map(p => <tr key={p.jour}><td>{p.jour}</td><td><b>{p.quoi}</b></td><td>{p.mots.join(", ")}</td></tr>)}</tbody></table>
+              </>}
+            </>
+          )}
+        </section>
+      )}
+
+      <section className="pan">
+        <h2>Réussite par jour</h2>
+        <Courbe points={serie(tout, jours)} nom="Toutes les matières" large={900} haut={160} />
+        {jours.length > 1 && <p className="axe"><span>{court(jours[0])}</span><span>{court(jours[jours.length - 1])}</span></p>}
+      </section>
+      <div className="tb-matieres">
+        {GROUPES.map(g => {
+          const m = lignes.filter(l => l.groupe === g).flatMap(l => l.m);
+          return <section key={g} className="pan"><h2>{g}</h2>{notees(m).length ? <Courbe points={serie(m, jours)} nom={g} large={300} haut={110} /> : <p className="sub">Pas encore travaillé.</p>}</section>;
+        })}
       </div>
+
+      <section className="pan">
+        <table className="tb-grille">
+          <thead><tr><th>Ce que j’apprends</th>{FORMATS.map(([f, n]) => <th key={f}>{n}</th>)}<th>Par jour</th></tr></thead>
+          <tbody>
+            {GROUPES.map(g => (
+              <Fragment key={g}>
+                <tr className="groupe"><th colSpan={5}>{g}</th></tr>
+                {avecEvo.filter(l => l.groupe === g).map(l => (
+                  <tr key={l.id}>
+                    <td><Link href={`/suivi/notion/${l.id}`}>{l.nom} ›</Link></td>
+                    {FORMATS.map(([f, n]) => <td key={f}><Case {...etat(l.m.filter(m => m.format === f))} nom={`${l.nom}, ${n}`} /></td>)}
+                    <td><Courbe points={serie(l.m, jours)} nom={l.nom} mini /></td>
+                  </tr>
+                ))}
+              </Fragment>
+            ))}
+          </tbody>
+        </table>
+        <Legende />
+      </section>
+
+      <section className="pan">
+        <h2>Voir une semaine jour par jour</h2>
+        <p className="semaines">{[...semaines].reverse().map(s => <Link key={s.id} href={`/suivi/semaine/${s.id}`}>Semaine du {court(s.debut)} ›</Link>)}</p>
+      </section>
+      <Rang />
 
       {parent ? (
         <section className="pan">
           <h2>Pour les parents : analyses</h2>
-          {recentes.filter(s => s.resume).map(s => (
-            <details key={s.id} className="imp"><summary>Semaine du {date(s.debut)} · {s.titre}</summary><p>{s.resume}</p></details>
+          {[...semaines].reverse().filter(s => s.resume).map(s => (
+            <details key={s.id} className="imp"><summary>Semaine du {court(s.debut)} · {s.titre}</summary><p>{s.resume}</p></details>
           ))}
-          {!recentes.some(s => s.resume) && <p className="sub">Aucune analyse importée pour l’instant.</p>}
+          {!semaines.some(s => s.resume) && <p className="sub">Aucune analyse importée pour l’instant.</p>}
         </section>
       ) : (
         <p className="sub"><Link href="/parent">Espace parent</Link> : connectez-vous pour voir les analyses ici.</p>

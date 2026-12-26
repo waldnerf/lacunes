@@ -411,3 +411,44 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .reponse-mots { line-height:2.1; }
 
 @media (min-width:760px) { .mots-g { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:0 28px; } .mots-g .aide3 { grid-column:1 / -1; } }
+
+/* Mes progrès : tableau de bord et détail d'une notion */
+.tb h1 small { display:inline-block; }
+.tb ul, .tb ol { margin:0; padding-left:0; list-style-position:inside; } .tb ul { list-style:none; }
+.tb li { padding:4px 0; } .tb li a { text-decoration:none; font-weight:600; }
+.tb .pan p { margin:0; }
+.tb .fort { border:2px solid var(--fg); }
+.tb .gros { font:600 30px/1.2 var(--sans); }
+.tb-haut { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.tb-matieres { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+.tb-deux { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+@media (max-width:760px) { .tb-haut, .tb-deux { grid-template-columns:1fr; } .tb-matieres { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+.courbe { display:block; width:100%; }
+.courbe polyline { fill:none; stroke:var(--fg); stroke-width:2; }
+.courbe circle { fill:var(--fg); }
+.courbe .grille { stroke:var(--g2); }
+.courbe text { font:11px var(--sans); fill:var(--g4); } .courbe text.val { font-size:12px; fill:var(--fg); }
+.tb .axe { display:flex; justify-content:space-between; font-size:12px; color:var(--g4); }
+.tb-grille, .tb-erreurs { width:100%; border-collapse:collapse; font-size:14px; }
+.tb-grille { table-layout:fixed; }
+.tb-grille th { font-weight:400; color:var(--g4); padding:4px; }
+.tb-grille thead th:first-child { width:34%; text-align:left; }
+.tb-grille .groupe th { text-align:left; color:var(--fg); font-weight:600; padding:10px 0 2px; }
+.tb-grille td { padding:3px; border-top:1px solid var(--g2); }
+.tb-grille td a { display:flex; align-items:center; min-height:44px; text-decoration:none; }
+.tb-grille.detail thead th:first-child { width:22%; }
+.tb-grille .nb { text-align:right; color:var(--g4); font-size:13px; }
+.case { display:flex; align-items:center; justify-content:center; height:30px; border-radius:5px; border:1px solid var(--g2); font-size:13px; font-variant-numeric:tabular-nums; }
+.cle i.degrade { width:110px; height:14px; border-radius:4px; border:1px solid var(--g2); background:linear-gradient(to right,#000,#fff); }
+.tb .cle { display:flex; flex-wrap:wrap; gap:14px; margin-top:10px; font-size:13px; color:var(--g4); }
+.cle span { display:inline-flex; align-items:center; gap:6px; } .cle i.case { display:inline-block; width:16px; height:16px; }
+.tb .semaines { display:flex; flex-wrap:wrap; gap:8px; }
+.semaines a { border:1px solid var(--g2); border-radius:var(--r); padding:10px 14px; text-decoration:none; }
+.tb-barre { margin-bottom:8px; } .tb .tb-barre p { display:flex; justify-content:space-between; font-size:14px; } .tb-barre em { font-style:normal; color:var(--g4); }
+.tb-barre > span { display:block; height:8px; background:var(--g2); border-radius:4px; } .tb-barre i { display:block; height:8px; background:var(--fg); border-radius:4px; }
+.tb-erreurs th { text-align:left; font-weight:400; color:var(--g4); }
+.tb-erreurs td, .tb-erreurs th { padding:6px 8px 6px 0; border-top:1px solid var(--g2); vertical-align:top; }
+.tb-erreurs em { font-style:normal; color:var(--g4); font-size:12px; }
+.analyse h3 { font:600 14px var(--sans); margin:14px 0 6px; }
+.analyse .point { margin-top:10px; } .analyse .point .sub { margin:2px 0 0; font-size:13px; }
+.tb .analyse ul { list-style:disc; list-style-position:outside; padding-left:18px; }

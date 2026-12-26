@@ -1,0 +1,16 @@
+{
+ "semaine": "Q01",
+ "genere_le": "2026-12-26",
+ "resume": "307 réussites sur 369 exercices (83 %), les 5 jours corrigés. Ça coince sur les verbes qui changent de radical (appeler, jeter, préférer), les féminins particuliers et les mots dictés isolés. Ce que l’enfant a écrit n’a pas été noté : le type d’erreur ne peut pas être établi, et le détail du jour 2 affiché sur le site n’est pas fiable.",
+ "noeuds": {
+  "V.PRES.INST": {"commentaire": "16 réussis sur 30. Les formes d’appeler à je, tu, il et ils sont toutes ratées au jour 5 ; reconnaître la forme va mieux (2/3) que l’écrire.", "profil": "FORMES", "action": "Chaque jour, conjuguer un verbe de ce type à voix haute puis par écrit, en disant où le radical change."},
+  "G.FEMX": {"commentaire": "23 sur 35. Ratés : acteur, directeur, patron, champion, gardien, sportif, roi, jument.", "profil": "FRAGILE", "action": "Cinq paires par jour, rangées par famille : -teur/-trice, -on/-onne, -en/-enne, -if/-ive, mots différents."},
+  "V.PRES.DRE": {"commentaire": "28 sur 36. La forme avec ils est souvent ratée : prennent, apprennent, entendent, répondent.", "action": "Passer des phrases de il à ils avec les verbes en -dre."},
+  "L.USU": {"commentaire": "1 mot-outil réussi sur 5 en dictée de mots (toujours, souvent, beaucoup, question).", "profil": "FRAGILE", "action": "Trois mots par jour : lire, cacher, écrire, vérifier."},
+  "L.GGE": {"commentaire": "2 sur 4 (village, gentil).", "profil": "FRAGILE", "action": "Trier des mots avec g dur et g doux."},
+  "L.MUET": {"commentaire": "2 sur 4 (froid, repas).", "profil": "FRAGILE", "action": "Chercher un mot de la même famille pour trouver la lettre finale."}
+ },
+ "erreurs": [],
+ "plan": {"focus": ["V.PRES.INST", "G.FEMX", "V.PRES.DRE"], "maintien": ["V.PRES.ER", "V.PRES.CG", "V.PRES.IR", "G.GR"], "notes": "Quatre jours d’environ 45 exercices, correction après chaque activité."},
+ "alertes": []
+}
