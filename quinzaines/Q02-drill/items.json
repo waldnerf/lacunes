@@ -586,7 +586,7 @@
      "id": "B6",
      "type": "C-TROU",
      "titre": "Au pluriel : le piège « ent »",
-     "consigne": "Écris au pluriel. « ent » fait partie du mot : on le garde et on ajoute s.",
+     "consigne": "Écris au pluriel.",
      "items": [
       {
        "competence": "G-NB",
@@ -657,6 +657,84 @@
        "difficulte": 2,
        "noeud": "G.NB",
        "id": "Q02-J1-B6-05"
+      }
+     ]
+    },
+    {
+     "id": "B9",
+     "type": "C-TROU",
+     "titre": "Du pluriel au singulier",
+     "consigne": "Écris au singulier.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les acteurs → ___",
+       "reponses": [
+        "l’acteur"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B9-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les élèves contents → ___",
+       "reponses": [
+        "l’élève content"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B9-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des questions → ___",
+       "reponses": [
+        "une question"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B9-03"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les balles rondes → ___",
+       "reponses": [
+        "la balle ronde"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B9-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les enfants jettent. → ___",
+       "reponses": [
+        "L’enfant jette."
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J1-B9-05"
       }
      ]
     },
@@ -1481,6 +1559,84 @@
      ]
     },
     {
+     "id": "B9",
+     "type": "C-TROU",
+     "titre": "Du pluriel au singulier",
+     "consigne": "Écris au singulier.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les gardiens → ___",
+       "reponses": [
+        "le gardien"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J2-B9-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des repas froids → ___",
+       "reponses": [
+        "un repas froid"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J2-B9-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les villages → ___",
+       "reponses": [
+        "le village"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J2-B9-03"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des championnes → ___",
+       "reponses": [
+        "une championne"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J2-B9-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les garçons descendent. → ___",
+       "reponses": [
+        "Le garçon descend."
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J2-B9-05"
+      }
+     ]
+    },
+    {
      "id": "B7",
      "type": "PHONO",
      "titre": "Dictée de mots",
@@ -2281,6 +2437,84 @@
      ]
     },
     {
+     "id": "B9",
+     "type": "C-TROU",
+     "titre": "Du pluriel au singulier",
+     "consigne": "Écris au singulier.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les rois → ___",
+       "reponses": [
+        "le roi"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B9-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des juments noires → ___",
+       "reponses": [
+        "une jument noire"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B9-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les guitares → ___",
+       "reponses": [
+        "la guitare"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B9-03"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des glaçons → ___",
+       "reponses": [
+        "un glaçon"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B9-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les élèves préfèrent. → ___",
+       "reponses": [
+        "L’élève préfère."
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B9-05"
+      }
+     ]
+    },
+    {
      "id": "B7",
      "type": "PHONO",
      "titre": "Dictée de mots",
@@ -3077,6 +3311,84 @@
        "difficulte": 2,
        "noeud": "L.GGE",
        "id": "Q02-J4-B6-05"
+      }
+     ]
+    },
+    {
+     "id": "B9",
+     "type": "C-TROU",
+     "titre": "Du pluriel au singulier",
+     "consigne": "Écris au singulier.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les directrices → ___",
+       "reponses": [
+        "la directrice"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B9-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des enfants gentils → ___",
+       "reponses": [
+        "un enfant gentil"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B9-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les balles rondes → ___",
+       "reponses": [
+        "la balle ronde"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B9-03"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "les villages → ___",
+       "reponses": [
+        "le village"
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B9-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ils appellent. → ___",
+       "reponses": [
+        "Il appelle."
+       ],
+       "aide": "au singulier",
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B9-05"
       }
      ]
     },

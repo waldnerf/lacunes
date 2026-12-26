@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getSemaine, idSemaine, jourDuJour } from "@/lib/content";
 import { blocsJour, etatJour } from "@/lib/enfant";
 import Rang from "./Rang";
-import Avancement, { Cle } from "./Avancement";
+import Avancement from "./Avancement";
 import { get } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -25,8 +25,9 @@ export default async function Tableau() {
       const fait = fin || (e.par[b.id] ?? 0) >= b.total;
       if (fait && !corrige(b)) aCorriger.push({ jour: j.jour, id: b.id, titre: b.titre });
     });
-    const corriges = bl.reduce((a, b) => a + (corrige(b) && (fin || (e.par[b.id] ?? 0) >= b.total) ? b.total : 0), 0);
-    return { ...j, corriges, total: e.total, fait: fin ? e.total : e.fait, fin, corr: bl.length > 0 && bl.every(corrige) };
+    const notes = j.blocs.flatMap((b: any) => b.items).map((it: any) => res.items?.[it.id]?.etat).filter((x: any) => x === "juste" || x === "faux");
+    const justes = notes.filter((x: any) => x === "juste").length, sur = notes.length;
+    return { ...j, justes, sur, total: e.total, fait: fin ? e.total : e.fait, fin, corr: bl.length > 0 && bl.every(corrige) };
   });
 
   const prochain = J.find((j: any) => !j.fin && j.jour <= auj) ?? null; // le plus ancien non terminé d'abord
@@ -46,16 +47,15 @@ export default async function Tableau() {
         {J.map((j: any) => {
           const futur = j.jour > auj, cur = prochain && j.jour === prochain.jour;
           return (
-            <Link key={j.jour} href={`/enfant/jour/${j.jour}`} className={"jr" + (j.fin ? " ok" : "") + (j.corr ? " corr" : "") + (futur ? " futur" : "") + (cur ? " cur" : "")} aria-label={`Jour ${j.jour} : ${j.fait} sur ${j.total}`}>
-              <i>{j.fin ? "✓" : j.jour}</i>
+            <Link key={j.jour} href={`/enfant/jour/${j.jour}`} className={"jr" + (j.corr ? " ok" : "") + (futur ? " futur" : "") + (cur ? " cur" : "")} aria-label={`Jour ${j.jour} : ${j.fait} sur ${j.total}`}>
+              <i>{j.corr ? "✓" : j.jour}</i>
               <span>{nom(j.jour).slice(0, 3)}</span>
-              <em>{j.fait}/{j.total} faits</em>
-              <Avancement fait={j.fait} corrige={j.corriges} total={j.total} />
+              <em>{j.corr ? `${j.justes}/${j.sur} justes` : `${j.fait}/${j.total} faits`}</em>
+              <Avancement fait={j.corr ? j.justes : j.fait} total={j.corr ? j.sur : j.total} corrige={j.corr} />
             </Link>
           );
         })}
       </div>
-      <Cle />
       {aCorriger.length > 0 && (
         <div className="acorr">
           <small>À corriger ({aCorriger.length})</small>
@@ -75,7 +75,7 @@ export default async function Tableau() {
             </div>
             <em>{prochain.fait > 0 ? "Continuer" : "Commencer"}</em>
           </div>
-          <Avancement fait={prochain.fait} corrige={prochain.corriges} total={prochain.total} />
+          <Avancement fait={prochain.fait} total={prochain.total} />
           <p className="cnt">{prochain.fait} / {prochain.total} exercices</p>
           <ul>{prochain.blocs.map((b: any) => <li key={b.id}>{b.titre}</li>)}</ul>
         </Link>

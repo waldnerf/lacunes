@@ -28,7 +28,7 @@ export function vueEnfant(sem: any, n: number) {
         if (b.audio === true) return { ...base, mode: "dictee", nbPhrases: phrasesDictee(b.texte).length, consigne: "Prends ta feuille et ton crayon. Écoute, puis écris ce que tu entends." };
         return { ...base, mode: "ecoute", resume: `Écoute la dictée et écris-la sur ta feuille (environ ${b.lignes ?? 8} lignes).` };
       case "P-REEC":
-        return { ...base, mode: "phrases", phrases: b.phrases.map((p: any) => ({ id: p.id, consigne: p.consigne, enonce: p.enonce })) };
+        return { ...base, mode: "phrases", phrases: b.phrases.map((p: any) => ({ id: p.id, consigne: String(p.consigne).replace(/\s*:[^:]*(…|\.\.\.)\s*$/, ""), enonce: p.enonce })) };
       case "C-TAB":
         if (b.items.some((it: any) => it.groupe)) { // série complète d'un verbe, de je à ils : un écran par verbe
           const g: any[] = [];
@@ -41,7 +41,7 @@ export function vueEnfant(sem: any, n: number) {
         }
         return { ...base, mode: "tab", lignes: b.items.map((it: any) => ({ id: it.id, verbe: it.verbe, temps: it.temps, personne: it.personne === "je" && /^[aeéèêiouh]/i.test(it.reponses[0]) ? "j’" : it.personne })) };
       case "C-TROU":
-        return { ...base, mode: "trou", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce, aide: it.aide ?? null })) };
+        return { ...base, mode: "trou", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce, aide: sansIndice(it.aide) })) };
       case "R-ID":
         return { ...base, mode: "texte", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce })) };
       case "R-QCM":
@@ -52,6 +52,9 @@ export function vueEnfant(sem: any, n: number) {
   });
   return { semaine: sem.semaine ?? sem.quinzaine, titre: sem.titre, jour: j.jour, nbJours: sem.jours.length, titreJour: j.titre, objectif: j.objectif ?? j.titre, blocs };
 }
+
+// pas d’indices : on ne garde que ce qu’il faut pour répondre (le verbe à conjuguer, la transformation demandée)
+const sansIndice = (a?: string) => (a && /^(au (féminin|masculin|pluriel|singulier)|(s’|se )?[a-zàâçéèêëîïôûù]+(er|ir|re|oir))$/i.test(a) ? a : null);
 
 const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.mode === "dictee" || b.mode === "mots" ? 1 : b.lignes.length);
 

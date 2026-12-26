@@ -510,16 +510,11 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .courbe circle.zone { fill:transparent; }
 
 .av { display:flex; width:100%; height:10px; border:1px solid var(--fg); border-radius:5px; overflow:hidden; background:var(--bg); margin-top:6px; box-sizing:border-box; }
-.av > span { display:block; height:100%; margin:0; } .av-c { background:var(--fg); } .av-f { background:#a1a1a1; }
-.av-cle { display:flex; gap:14px; font-size:12px; color:var(--g4); margin:8px 0; } .av-cle span { display:inline-flex; align-items:center; gap:5px; }
-.av-cle i { width:14px; height:10px; border:1px solid var(--fg); border-radius:3px; display:inline-block; }
-.act-w { display:grid; grid-template-columns:minmax(0,1fr) 92px; gap:0; border:1px solid var(--g2); border-radius:8px; overflow:hidden; } .act-w.next { border-color:var(--fg); }
-.act-w > .act { grid-template-columns:32px minmax(0,1fr); border:0; border-radius:0; }
-.act-t > .av { display:flex; }
-.act-corr { display:flex; align-items:center; justify-content:center; text-align:center; padding:6px; border-left:1px solid var(--g2); font-size:13px; font-weight:500; line-height:1.3; color:var(--fg); text-decoration:none; }
-.act-corr.a-faire { background:var(--fg); color:var(--bg); } span.act-corr { border-left-color:transparent; }
-.deux .jr .av { width:100%; max-width:140px; margin:0 0 0 auto; } .deux .jr em { margin-left:auto; } .deux .jr .av { margin-left:0; }
+.act-t > .av { display:flex; } .av > span { display:block; height:100%; margin:0; background:var(--fg); }
+.act-w.next { border-color:var(--fg); }
+.deux .jr .av { width:100%; max-width:140px; margin:0; } .deux .jr em { margin-left:auto; }
+.btn.lien { display:flex; align-items:center; justify-content:center; text-decoration:none; box-sizing:border-box; } .objectif .btn + .btn { margin-top:8px; }
+
 .revoir { border:1px solid var(--fg); border-radius:8px; padding:12px 14px; margin-top:14px; } .revoir h2 { font:600 16px var(--sans); margin:0 0 4px; } .revoir p { font-size:13px; color:var(--g4); margin:0 0 8px; }
 .revoir button { font:inherit; font-size:17px; border:1px solid var(--g2); border-radius:8px; background:var(--bg); color:var(--fg); padding:8px 14px; margin:0 6px 6px 0; cursor:pointer; }
 .revoir-note { font-size:13px; color:var(--g4); }
-.objectif p.av-cle, .av-cle { font-size:12px; font-weight:400; line-height:1.4; }
