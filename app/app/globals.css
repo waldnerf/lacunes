@@ -518,3 +518,8 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .revoir { border:1px solid var(--fg); border-radius:8px; padding:12px 14px; margin-top:14px; } .revoir h2 { font:600 16px var(--sans); margin:0 0 4px; } .revoir p { font-size:13px; color:var(--g4); margin:0 0 8px; }
 .revoir button { font:inherit; font-size:17px; border:1px solid var(--g2); border-radius:8px; background:var(--bg); color:var(--fg); padding:8px 14px; margin:0 6px 6px 0; cursor:pointer; }
 .revoir-note { font-size:13px; color:var(--g4); }
+
+.tb-sem.carre { width:auto; table-layout:auto; } .tb-sem.carre thead th:first-child { width:auto; text-align:left; }
+.tb-sem.carre tbody th { padding-right:16px; min-width:200px; }
+.tb-sem.carre td { width:42px; min-width:42px; } .tb-sem.carre thead th { text-align:center; }
+.tb-sem.carre td button, .tb-sem.carre td .case { width:40px; height:40px; font-size:11px; }

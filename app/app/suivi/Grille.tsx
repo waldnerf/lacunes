@@ -9,15 +9,15 @@ export type Cellule = { p: number; etat: Etat; ok: number; n: number; competence
 export type Ligne = { nom: string; cellules: (Cellule | null)[] };
 
 // sujets × semaines ; toucher une case ouvre son détail
-export default function Grille({ titre, semaines, lignes }: { titre: string; semaines: { id: string; nom: string }[]; lignes: Ligne[] }) {
+export default function Grille({ titre, semaines, lignes }: { titre: string; semaines: { id: string; nom: string; titre: string }[]; lignes: Ligne[] }) {
   const [sel, setSel] = useState<[number, number] | null>(null);
   const c = sel ? lignes[sel[0]].cellules[sel[1]] : null;
   return (
     <section className="pan">
-      <h2>{titre} <small>touche une case</small></h2>
+      <h2>{titre}</h2>
       <div className="defile">
-        <table className="tb-sem">
-          <thead><tr><th />{semaines.map(s => <th key={s.id} scope="col"><Link href={`/suivi/semaine/${s.id}`}>{s.nom} ›</Link></th>)}</tr></thead>
+        <table className="tb-sem carre">
+          <thead><tr><th>Semaine</th>{semaines.map(s => <th key={s.id} scope="col"><Link href={`/suivi/semaine/${s.id}`} data-tip={s.titre} aria-label={s.titre}>{s.nom}</Link></th>)}</tr></thead>
           <tbody>
             {lignes.map((l, i) => (
               <tr key={l.nom}>
@@ -35,7 +35,7 @@ export default function Grille({ titre, semaines, lignes }: { titre: string; sem
       </div>
       {sel && c && (
         <div className="detail-case" aria-live="polite">
-          <h3>{lignes[sel[0]].nom} · {semaines[sel[1]].nom} · {c.p} % <small>{c.ok} sur {c.n}</small></h3>
+          <h3>{lignes[sel[0]].nom} · {semaines[sel[1]].titre} · {c.p} %</h3>
           {c.competences.map(f => <Barre key={f.nom} nom={f.nom} p={Math.round((100 * f.faux) / f.n)} val={`${Math.round((100 * f.faux) / f.n)} %`} sous={`${f.faux} faux sur ${f.n}`} />)}
           <p>{c.rates.length ? <>À revoir : <span className="mots">{c.rates.map(m => <b key={m}>{m}</b>)}</span></> : "Aucune erreur."}</p>
           {c.aussi.length > 0 && <p>Autres mots faux : <span className="mots">{c.aussi.map(m => <b key={m}>{m}</b>)}</span></p>}

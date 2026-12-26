@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Barre from "../../Barre";
 import { CadreSujets } from "../../Cadre";
 import Onglets from "../../Onglets";
-import { Case, Legende } from "../../Visuels";
+import { Case } from "../../Visuels";
 import { donnees, erreurs, nomSemaine, parCompetence } from "@/lib/semaines";
 import { court, etat, notees, pct } from "@/lib/tableau";
 import type { Mesure } from "@/lib/mesures";
@@ -30,10 +30,9 @@ export default async function Semaine({ params }: { params: Promise<{ id: string
     <main className="wrap large tb">
       <Onglets vue="semaine" semaines={semaines} id={sem.id} />
       <div className="top"><h1>Semaine du {court(sem.debut)}<small>{pct(mm) === null ? "pas encore corrigée" : `${pct(mm)} % · ${mm.filter(m => m.juste).length} sur ${mm.length}`}</small></h1></div>
-      <nav className="ariane"><Link href="/suivi">Mes progrès</Link> › {sem.titre}</nav>
 
       <div className="tb-deux">
-        <section className="pan"><h2>Réussite par jour <small>touche un jour</small></h2>
+        <section className="pan"><h2>Réussite par jour</h2>
           <div className="colonnes">
             {jours.map(j => { const p = pct(j.m); return (
               <Link key={j.n} href={j.lien} data-tip={p === null ? `${j.nom} : pas corrigé` : `${j.nom} : ${p} % de réussite, ${j.m.filter(m => m.juste).length} sur ${j.m.length}`} aria-label={`${j.nom} : ${p === null ? "pas corrigé" : p + " %"}`}>
@@ -42,11 +41,11 @@ export default async function Semaine({ params }: { params: Promise<{ id: string
             ); })}
           </div>
         </section>
-        <section className="pan"><h2>Compétences travaillées <small>% d’erreurs</small></h2>
+        <section className="pan"><h2>Erreurs par compétence</h2>
           {parCompetence(mm).length ? parCompetence(mm).filter(c => c.faux).slice(0, 6).map(c => <Barre key={c.c} nom={c.nom} p={erreurs(c.m)} val={`${erreurs(c.m)} %`} sous={`${c.faux} faux sur ${c.n}`} />) : <p className="sub">Pas encore de corrections.</p>}
         </section>
       </div>
-      <section className="pan"><h2>Sujets <small>% d’erreurs</small></h2><CadreSujets lignes={sujets} /></section>
+      <section className="pan"><h2>Erreurs par sujet</h2><CadreSujets lignes={sujets} /></section>
 
       {(
         <section className="pan">
@@ -65,7 +64,6 @@ export default async function Semaine({ params }: { params: Promise<{ id: string
               </tbody>
             </table>
           </div>
-          <Legende />
         </section>
       )}
 

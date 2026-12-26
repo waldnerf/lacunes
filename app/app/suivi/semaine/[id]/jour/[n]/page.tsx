@@ -27,7 +27,6 @@ export default async function Jour({ params }: { params: Promise<{ id: string; n
     <main className="wrap large tb">
       <Onglets vue="jour" semaines={semaines} id={id} jour={n} />
       <div className="top"><h1 className="maj">{long(Date.parse(s.debut) + (n - 1) * 86400000)}<small>{mm.length ? `${pct(mm)} % · ${mm.filter(m => m.juste).length} sur ${mm.length}` : "pas encore corrigé"}</small></h1></div>
-      <nav className="ariane"><Link href="/suivi">Mes progrès</Link> › <Link href={`/suivi/semaine/${id}`}>{s.titre}</Link> › Jour {n}</nav>
 
       <div className="tb-deux">
         <section className="pan"><h2>Score par activité</h2>
@@ -38,7 +37,6 @@ export default async function Jour({ params }: { params: Promise<{ id: string; n
             <div key={l.id} className="douleur">
               <p><Link href={`/suivi/notion/${l.id}`}><b>{l.nom}</b></Link> · {l.faux.length} faux sur {l.x.length}</p>
               <p className="mots">{l.faux.slice(0, 5).map(m => <b key={m.id} title={m.enonce}>{m.attendu}{m.ecrit ? <s>{m.ecrit}</s> : null}</b>)}</p>
-              <p className="sub">{l.retenir}</p>
             </div>
           ))}
           {libres.length > 0 && <div className="douleur"><p><b>Autres mots faux en dictée</b></p><p className="mots">{libres.map(m => <b key={m.id} title={m.enonce}>{m.attendu}{m.ecrit ? <s>{m.ecrit}</s> : null}</b>)}</p></div>}
