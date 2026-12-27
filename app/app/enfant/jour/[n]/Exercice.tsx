@@ -11,6 +11,12 @@ function Enonce({ t }: { t: string }) {
   return <>{parts.map((p, i) => p === "___" ? <span key={i} className="trou" aria-label="mot à écrire" /> : p.startsWith("**") ? <mark key={i}>{p.slice(2, -2)}</mark> : <span key={i}>{p}</span>)}</>;
 }
 
+// bouton à deux touches : la première demande confirmation
+function Rembobiner({ texte, onOk }: { texte: string; onOk: () => void }) {
+  const [sur, setSur] = useState(false);
+  return <button className={"btn " + (sur ? "go" : "ghost")} onClick={() => { if (!sur) return setSur(true); setSur(false); onOk(); }} onBlur={() => setSur(false)}>{sur ? "Effacer les réponses ?" : texte}</button>;
+}
+
 // Écrans (un exercice = un écran) d'une activité
 function etapes(b: any) {
   const base = { partie: b.num, titre: b.titre, consigne: b.consigne };
@@ -58,6 +64,18 @@ export default function Exercice({ v, par, corr = {}, parent = false, mots = [] 
   function finirActivite() { setOcc(true); enregistrer(actif!, E.length); setTimeout(() => { setOcc(false); setFini(true); }, 150); }
   function quitterFin(prochain?: any) { setFini(false); setActif(null); r.refresh(); if (prochain) setTimeout(() => ouvrir(prochain), 0); }
 
+  // parent : remet à zéro une activité ou tout le jour (avancement et correction)
+  async function rembobiner(bloc?: string) {
+    const rep = await fetch("/api/parent/reset", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jour: v.jour, bloc }) });
+    if (!rep.ok) return;
+    setProg(p => (bloc ? { ...p, [bloc]: 0 } : {})); setI(0); if (!bloc) setActif(null); r.refresh();
+  }
+  // « Continuer » après une correction : ouvre directement l’activité demandée (?a=…)
+  useEffect(() => {
+    const b = v.blocs.find((x: any) => x.id === new URLSearchParams(window.location.search).get("a"));
+    if (b) { ouvrir(b); window.history.replaceState(null, "", window.location.pathname); }
+  }, []);
+
   // Dictée audio : récupère les phrases à l'ouverture, lit avec la voix française du navigateur
   const bloc = actif ? v.blocs.find((b: any) => b.id === actif) : null;
   useEffect(() => {
@@ -103,6 +121,7 @@ export default function Exercice({ v, par, corr = {}, parent = false, mots = [] 
             {aCorriger ? <a className={"btn lien " + (tout && !corrigeTout ? "go" : "ghost")} href={`/enfant/jour/${v.jour}/corriger/${aCorriger.id}`}>{corrigeTout ? "Voir les corrections" : "Tout corriger"}</a>
               : <button className="btn ghost" onClick={() => setRien(true)}>Tout corriger</button>}
             {rien && !aCorriger && <p className="cnt" role="status">Termine d’abord une activité.</p>}
+            {parent && faitTot > 0 && <Rembobiner texte="Recommencer la journée" onOk={() => rembobiner()} />}
           </aside>
           <section>
           <h2 className="titre-act">Les activités</h2>
@@ -111,8 +130,8 @@ export default function Exercice({ v, par, corr = {}, parent = false, mots = [] 
               const t = totalDe(b), f = Math.min(prog[b.id] ?? 0, t), fini = f >= t;
               const c = corr[b.id], corrige = fini && !!c?.corrige;
               return (
-                <button key={b.id} className={"act" + (corrige ? " ok" : "") + (b === suivante ? " next" : "")} onClick={() => ouvrir(b)}>
-                  <i>{corrige ? "✓" : b.num}</i>
+                <button key={b.id} className={"act" + (fini ? " ok" : "") + (b === suivante ? " next" : "")} onClick={() => ouvrir(b)}>
+                  <i>{b.num}</i>
                   <span className="act-t"><b>{b.titre}</b><span>{corrige ? `${c.n - c.erreurs} / ${c.n} justes` : `${f} / ${t} faits`} · n° {avant(b.id) + 1}{t > 1 ? ` à ${avant(b.id) + t}` : ""}</span><Avancement fait={corrige ? c.n - c.erreurs : f} total={corrige ? c.n : t} corrige={corrige} /></span>
                 </button>
               );
@@ -179,7 +198,7 @@ export default function Exercice({ v, par, corr = {}, parent = false, mots = [] 
         {s.kind === "tab" && <div className="carte"><span className="num">{s.no}</span><div className="tab-t"><b>{s.verbe}</b><span className="etiq">{TEMPS[s.temps]}</span></div><div className="tab6 un"><div className="tl"><span>{s.personne}</span><i className="trou" /></div></div></div>}
         {s.kind === "tab6" && <div className="carte"><span className="num">{s.no}</span><div className="tab-t"><b>{s.verbe}</b><span className="etiq">{TEMPS[s.temps]}</span></div>
           <div className="tab6">{s.personnes.map((p: string, k: number) => <div key={k} className="tl"><span>{p}</span><i className="trou" /></div>)}</div></div>}
-        {s.kind === "trou" && <div className="carte"><span className="num">{s.no}</span><p className="phrase"><Enonce t={s.enonce} /></p>{s.aide && <p className="aide2">{s.aide}</p>}</div>}
+        {s.kind === "trou" && <div className="carte"><span className="num">{s.no}</span><p className="phrase"><Enonce t={s.enonce} /></p></div>}
         {s.kind === "texte" && <div className="carte"><span className="num">{s.no}</span><p className="phrase"><Enonce t={s.enonce} /></p></div>}
         {s.kind === "qcm" && <div className="carte"><span className="num">{s.no}</span><p className="phrase"><Enonce t={s.enonce} /></p>
           <div className="choix-qcm">{s.options.map((o: string, k: number) => <div key={k}><b>{"abcdefgh"[k]}</b><span>{o}</span></div>)}</div></div>}
@@ -188,7 +207,7 @@ export default function Exercice({ v, par, corr = {}, parent = false, mots = [] 
           {dernier ? <button className="btn go" disabled={occ} onClick={finirActivite}>Terminer l’activité</button>
             : <button className="btn go" onClick={suivant}>Suivant</button>}
           <button className="btn ghost" disabled={i === 0} onClick={() => setI(i - 1)}>Précédent</button>
-          {(parent || complet(bloc)) && <a className="btn ghost" href={`/enfant/jour/${v.jour}/corriger/${actif}`}>Corriger</a>}
+          {parent && (prog[actif!] ?? 0) > 0 && <Rembobiner texte="Recommencer l’activité" onOk={() => rembobiner(actif!)} />}
         </aside>
         </div>
       </main>

@@ -39,7 +39,7 @@ const phraseDe = (texte: string, off: number) => { let a = 0; for (const p of te
 // même découpage que côté enfant : une série par verbe, une dictée = un exercice
 const nbEx = (b: any): number => (b.type === "P-REEC" ? b.phrases.length : b.type === "PHONO" || b.type === "P-DICT" ? 1 : b.type === "C-TAB" && b.items.some((it: any) => it.groupe) ? new Set(b.items.map((it: any) => it.verbe + "|" + it.temps)).size : b.items.length);
 
-export default function Encodage({ init, enfant = false, suivant }: { init: { jour: number; bloc: string } | null; enfant?: boolean; suivant?: string }) {
+export default function Encodage({ init, enfant = false, suite }: { init: { jour: number; bloc: string } | null; enfant?: boolean; suite?: string }) {
   const [data, setData] = useState<any>(null);
   const [res, setRes] = useState<any>({ items: {}, jours: {}, blocs: {} });
   const [enf, setEnf] = useState<any>({});
@@ -256,7 +256,7 @@ export default function Encodage({ init, enfant = false, suivant }: { init: { jo
         {focus && !enfant && <p className="hint" style={{ marginTop: 16 }}><button className="nav" style={{ width: "auto", padding: "0 12px" }} onClick={() => setFocus(null)}>Voir tout le jour {cur}</button></p>}
       </main>
       <div className="barre"><div className="wrap">
-        {enfant && suivant && blocFocus && valide(cur, blocFocus.id) ? <a className="btn go lien" href={`/enfant/jour/${cur}/corriger/${suivant}`}>Corriger l’activité suivante</a>
+        {enfant && suite && blocFocus && valide(cur, blocFocus.id) ? <a className="btn go lien" href={suite}>Continuer</a>
           : fin || (blocFocus && valide(cur, blocFocus.id)) ? <button className="btn ghost" onClick={retour}>{enfant ? "Retour à mes activités" : "Retour à la semaine"}</button>
           : blocFocus ? <button className="btn go" onClick={() => valider(jour, blocFocus)}>Valider : {blocFocus.titre}</button>
           : <button className="btn go" onClick={() => terminer(jour)}>Terminer le jour {cur}</button>}

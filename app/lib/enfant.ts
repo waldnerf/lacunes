@@ -41,7 +41,7 @@ export function vueEnfant(sem: any, n: number) {
         }
         return { ...base, mode: "tab", lignes: b.items.map((it: any) => ({ id: it.id, verbe: it.verbe, temps: it.temps, personne: it.personne === "je" && /^[aeéèêiouh]/i.test(it.reponses[0]) ? "j’" : it.personne })) };
       case "C-TROU":
-        return { ...base, mode: "trou", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce, aide: sansIndice(it.aide) })) };
+        return { ...base, consigne: String(base.consigne ?? "").replace("le mot demandé", "le mot à l’autre genre"), mode: "trou", lignes: b.items.map((it: any) => ({ id: it.id, enonce: sansIndice(it, String(b.consigne ?? "")) })) };
       case "R-ID":
         return { ...base, mode: "texte", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce })) };
       case "R-QCM":
@@ -53,8 +53,14 @@ export function vueEnfant(sem: any, n: number) {
   return { semaine: sem.semaine ?? sem.quinzaine, titre: sem.titre, jour: j.jour, nbJours: sem.jours.length, titreJour: j.titre, objectif: j.objectif ?? j.titre, blocs };
 }
 
-// pas d’indices : on ne garde que ce qu’il faut pour répondre (le verbe à conjuguer, la transformation demandée)
-const sansIndice = (a?: string) => (a && /^(au (féminin|masculin|pluriel|singulier)|(s’|se )?[a-zàâçéèêëîïôûù]+(er|ir|re|oir))$/i.test(a) ? a : null);
+// aucun indice sous l’exercice : le verbe à conjuguer (indispensable pour répondre) passe dans la phrase,
+// et une transformation n’est écrite que si la consigne de l’activité ne la dit pas déjà
+function sansIndice(it: any, consigne: string): string {
+  const e = String(it.enonce ?? ""), a = String(it.aide ?? "");
+  if (/^(s’|se )?[a-zàâçéèêëîïôûù]+(er|ir|re|oir)$/i.test(a)) return e.replace(/___|\{\}/, m => `${m} (${a})`);
+  if (/^au (féminin|masculin|pluriel|singulier)$/i.test(a) && !/mot demandé|au (singulier|pluriel)/i.test(consigne)) return `${e} (${a})`;
+  return e;
+}
 
 const totalBloc = (b: any) => (b.mode === "phrases" ? b.phrases.length : b.mode === "ecoute" ? 1 : b.mode === "dictee" || b.mode === "mots" ? 1 : b.lignes.length);
 

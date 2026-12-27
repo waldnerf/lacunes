@@ -47,8 +47,8 @@ export default async function Tableau() {
         {J.map((j: any) => {
           const futur = j.jour > auj, cur = prochain && j.jour === prochain.jour;
           return (
-            <Link key={j.jour} href={`/enfant/jour/${j.jour}`} className={"jr" + (j.corr ? " ok" : "") + (futur ? " futur" : "") + (cur ? " cur" : "")} aria-label={`Jour ${j.jour} : ${j.fait} sur ${j.total}`}>
-              <i>{j.corr ? "✓" : j.jour}</i>
+            <Link key={j.jour} href={`/enfant/jour/${j.jour}`} className={"jr" + (j.fin ? " ok" : "") + (futur ? " futur" : "") + (cur ? " cur" : "")} aria-label={`Jour ${j.jour} : ${j.fait} sur ${j.total}`}>
+              <i>{j.jour}</i>
               <span>{nom(j.jour).slice(0, 3)}</span>
               <em>{j.corr ? `${j.justes}/${j.sur} justes` : `${j.fait}/${j.total} faits`}</em>
               <Avancement fait={j.corr ? j.justes : j.fait} total={j.corr ? j.sur : j.total} corrige={j.corr} />
