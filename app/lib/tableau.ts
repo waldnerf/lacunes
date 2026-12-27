@@ -8,7 +8,7 @@ export type Rangee = { id: string; nom: string; groupe: string; noeuds: string[]
 export const GROUPES = ["Conjugaison", "Accords", "Homophones", "Orthographe"];
 export const RANGEES: Rangee[] = rangees;
 export const FORMATS = [["R", "Reconnaître"], ["C", "Appliquer"], ["P", "Écrire"]] as const;
-export const TYPES: Record<string, string> = { "C-TAB": "Séries", "C-TROU": "Phrases à trous", "R-QCM": "QCM", "R-ID": "Repérer", "P-REEC": "Réécriture", "P-DICT": "Dictée de phrases", PHONO: "Dictée de mots" };
+export const TYPES: Record<string, string> = { "C-TAB": "Séries", "C-TROU": "Phrases à trous", "R-QCM": "QCM", "R-ID": "Repérer", "R-ERR": "Trouver l’erreur", "P-REEC": "Réécriture", "P-DICT": "Dictée de phrases", PHONO: "Dictée de mots" };
 
 export type Etat = "bon" | "moyen" | "faible" | "peu" | "vide";
 export type Point = { date: string; p: number; n: number };

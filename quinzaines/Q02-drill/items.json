@@ -2457,6 +2457,92 @@
      ]
     },
     {
+     "id": "B10",
+     "type": "R-ERR",
+     "titre": "Trouve l’erreur",
+     "consigne": "Dans chaque phrase, un mot est mal écrit. Écris-le correctement.",
+     "items": [
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Nous préfèrons la natation.",
+       "reponses": [
+        "préférons"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B10-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "La princesse appele son médecin.",
+       "reponses": [
+        "appelle"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B10-02"
+      },
+      {
+       "competence": "G-SV",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les infirmières préfère le matin.",
+       "reponses": [
+        "préfèrent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
+       "id": "Q02-J3-B10-03"
+      },
+      {
+       "competence": "G-GN",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Ma tante est très sportif.",
+       "reponses": [
+        "sportive"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.FEMX",
+       "id": "Q02-J3-B10-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Le plombier jète les cailloux.",
+       "reponses": [
+        "jette"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J3-B10-05"
+      },
+      {
+       "competence": "G-NB",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les fermiers préfèrent les poule rousses.",
+       "reponses": [
+        "poules"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J3-B10-06"
+      }
+     ]
+    },
+    {
      "id": "B4",
      "type": "C-TROU",
      "titre": "Au féminin ou au masculin",
@@ -3465,6 +3551,92 @@
        "difficulte": 2,
        "noeud": "V.PRES.INST",
        "id": "Q02-J4-B3-04"
+      }
+     ]
+    },
+    {
+     "id": "B10",
+     "type": "R-ERR",
+     "titre": "Trouve l’erreur",
+     "consigne": "Dans chaque phrase, un mot est mal écrit. Écris-le correctement.",
+     "items": [
+      {
+       "competence": "G-SV",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les candidats répond à la lettre.",
+       "reponses": [
+        "répondent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
+       "id": "Q02-J4-B10-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Mon voisin appele l’électricien.",
+       "reponses": [
+        "appelle"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B10-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Le facteur léve le colis.",
+       "reponses": [
+        "lève"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B10-03"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Je jettes les pelures.",
+       "reponses": [
+        "jette"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B10-04"
+      },
+      {
+       "competence": "G-NB",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les marins entendent les sirène.",
+       "reponses": [
+        "sirènes"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.NB",
+       "id": "Q02-J4-B10-05"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Vous ête en retard à la piscine.",
+       "reponses": [
+        "êtes"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "V.PRES.AUX",
+       "id": "Q02-J4-B10-06"
       }
      ]
     },

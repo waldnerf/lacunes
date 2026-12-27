@@ -43,6 +43,7 @@ export function vueEnfant(sem: any, n: number) {
       case "C-TROU":
         return { ...base, consigne: String(base.consigne ?? "").replace("le mot demandé", "le mot à l’autre genre"), mode: "trou", lignes: b.items.map((it: any) => ({ id: it.id, enonce: sansIndice(it, String(b.consigne ?? "")) })) };
       case "R-ID":
+      case "R-ERR": // une phrase avec un mot mal écrit : l’enfant écrit le mot corrigé
         return { ...base, mode: "texte", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce })) };
       case "R-QCM":
         return { ...base, mode: "qcm", lignes: b.items.map((it: any) => ({ id: it.id, enonce: it.enonce, options: ordreOptions(it) })) };

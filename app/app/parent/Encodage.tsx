@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import Bilan from "./Bilan";
 import { Phrase } from "./Phrase";
 
-const TYPE: Record<string, string> = { PHONO: "mots dictés", "P-DICT": "dictée", "R-QCM": "choix", "R-ID": "trouver le verbe", "C-TROU": "à compléter", "C-TAB": "conjugaison", "P-REEC": "transformer" };
+const TYPE: Record<string, string> = { PHONO: "mots dictés", "P-DICT": "dictée", "R-QCM": "choix", "R-ID": "trouver le verbe", "R-ERR": "trouver l’erreur", "C-TROU": "à compléter", "C-TAB": "conjugaison", "P-REEC": "transformer" };
 
 // Dictée : le texte avec les mots notés cliquables (toucher = erreur)
 function segments(texte: string, items: any[]) {

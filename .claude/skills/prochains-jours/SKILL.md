@@ -35,7 +35,7 @@ Une ligne par jour. Chaque dimension reçoit une décision et le chiffre qui la 
 - Mettre `noeud` **dans chaque item** (un identifiant de `app/data/taxonomie.json`) : le site importé ne lit pas un fichier de nœuds séparé. Un nœud hors des lignes de `app/data/rangees.json` n'apparaît pas dans la grille.
 - Séries (C-TAB) : `verbe` et `personne` ; phrases à trous et QCM de conjugaison : `aide` = l'infinitif. Sans cela la réponse manque dans la grille verbe × personne.
 - Ne jamais modifier un jour déjà commencé : vérifier sur le site avant d'écrire.
-- Types disponibles : C-TAB, C-TROU, R-QCM, R-ID, P-REEC, P-DICT, PHONO (`audio:true`). Tout autre format demande un développement du site.
+- Types disponibles : C-TAB, C-TROU, R-QCM, R-ID, R-ERR (une phrase, un seul mot mal écrit, `reponses` = le mot corrigé), P-REEC, P-DICT, PHONO (`audio:true`). Tout autre format demande un développement du site.
 - Chaque item : `id`, `competence`, `format`, `type`, `reponses`, `noeud` ; même nœud dans `<S>.noeuds.json`. Conserver les fins de ligne et la mise en forme des JSON. Copier vers `quinzaines/<dossier>/items.json` et `items.noeuds.json`.
 - Contrôler : identifiants uniques ; mots des dictées présents dans les exercices du jour ; `npm run build` dans `app/`.
 - Pour une quinzaine complète avec PDF, utiliser `francais-quinzaine` en lui donnant le tableau approuvé.
