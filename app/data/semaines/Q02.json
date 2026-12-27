@@ -1254,7 +1254,7 @@
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les enfants ___ le bus au village.",
+       "enonce": "Les pêcheurs ___ la mer tôt le matin.",
        "reponses": [
         "prennent"
        ],
@@ -1268,7 +1268,7 @@
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Mes parents ___ le bruit du vent.",
+       "enonce": "Mes voisins ___ la musique du cirque.",
        "reponses": [
         "entendent"
        ],
@@ -1282,7 +1282,7 @@
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Ils ___ au maître.",
+       "enonce": "Les témoins ___ au policier.",
        "reponses": [
         "répondent"
        ],
@@ -1296,7 +1296,7 @@
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Le garçon gentil ___ le français.",
+       "enonce": "Le petit cuisinier ___ une recette.",
        "reponses": [
         "apprend"
        ],
@@ -1310,7 +1310,7 @@
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les élèves ___ une leçon.",
+       "enonce": "Mes cousines ___ une chanson.",
        "reponses": [
         "apprennent"
        ],
@@ -1324,7 +1324,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Nous ___ le repas froid au village.",
+       "enonce": "Nous ___ des légumes au marché.",
        "reponses": [
         "achetons"
        ],
@@ -1338,7 +1338,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Tu ___ la main.",
+       "enonce": "Tu ___ le rideau.",
        "reponses": [
         "lèves"
        ],
@@ -1360,7 +1360,7 @@
        "competence": "V-PR3",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Ils {} le train.",
+       "enonce": "Ils {} l’avion.",
        "options": [
         "prennent",
         "prenent",
@@ -1380,7 +1380,7 @@
        "competence": "V-PR3",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Elles {} la cloche.",
+       "enonce": "Elles {} le tonnerre.",
        "options": [
         "entendent",
         "entendes",
@@ -1400,7 +1400,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Tu {} le bras.",
+       "enonce": "Tu {} le couvercle.",
        "options": [
         "lèves",
         "leves",
@@ -1420,7 +1420,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Vous {} du pain.",
+       "enonce": "Vous {} des timbres.",
        "options": [
         "achetez",
         "achètez",
@@ -1539,20 +1539,20 @@
       {
        "id": "P1",
        "consigne": "Mets au pluriel : Les …",
-       "enonce": "Le gardien prend le train.",
-       "reponse": "Les gardiens prennent le train."
+       "enonce": "Le berger prend le sentier.",
+       "reponse": "Les bergers prennent le sentier."
       },
       {
        "id": "P2",
        "consigne": "Mets au féminin : La …",
-       "enonce": "Le patron répond au champion.",
-       "reponse": "La patronne répond au champion."
+       "enonce": "Le patron répond au client.",
+       "reponse": "La patronne répond au client."
       },
       {
        "id": "P3",
        "consigne": "Mets au féminin : La …",
-       "enonce": "Le champion est gentil.",
-       "reponse": "La championne est gentille."
+       "enonce": "Le gardien est prudent.",
+       "reponse": "La gardienne est prudente."
       }
      ],
      "items": [
@@ -1561,9 +1561,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P1",
-       "cible": "gardiens",
+       "cible": "bergers",
        "reponses": [
-        "gardiens"
+        "bergers"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -1603,9 +1603,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P3",
-       "cible": "championne",
+       "cible": "gardienne",
        "reponses": [
-        "championne"
+        "gardienne"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -1617,9 +1617,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P3",
-       "cible": "gentille",
+       "cible": "prudente",
        "reponses": [
-        "gentille"
+        "prudente"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -1652,9 +1652,9 @@
        "competence": "L-GGE",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un villa___ (des maisons)",
+       "enonce": "un ora___e (le ciel gronde)",
        "reponses": [
-        "village"
+        "orage"
        ],
        "aide": "g, ge ou gu",
        "theme": "mix",
@@ -1666,9 +1666,9 @@
        "competence": "L-GGU",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "une ___itare (pour la musique)",
+       "enonce": "une fi___e (un fruit)",
        "reponses": [
-        "guitare"
+        "figue"
        ],
        "aide": "g, ge ou gu",
        "theme": "mix",
@@ -1694,9 +1694,9 @@
        "competence": "L-GGU",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "une va___e (sur la mer)",
+       "enonce": "une lan___e (dans la bouche)",
        "reponses": [
-        "vague"
+        "langue"
        ],
        "aide": "g, ge ou gu",
        "theme": "mix",
@@ -1716,9 +1716,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "les gardiens → ___",
+       "enonce": "les pêcheurs → ___",
        "reponses": [
-        "le gardien"
+        "le pêcheur"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -1730,9 +1730,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "des repas froids → ___",
+       "enonce": "des légumes frais → ___",
        "reponses": [
-        "un repas froid"
+        "un légume frais"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -1744,9 +1744,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "les villages → ___",
+       "enonce": "les rideaux → ___",
        "reponses": [
-        "le village"
+        "le rideau"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -1758,9 +1758,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "des championnes → ___",
+       "enonce": "des voisines → ___",
        "reponses": [
-        "une championne"
+        "une voisine"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -1772,9 +1772,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les garçons descendent. → ___",
+       "enonce": "Les témoins répondent. → ___",
        "reponses": [
-        "Le garçon descend."
+        "Le témoin répond."
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -1793,82 +1793,108 @@
      "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
      "items": [
       {
-       "competence": "L-MUET",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "froid",
+       "cible": "légume",
        "reponses": [
-        "froid"
+        "légume"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.MUET",
+       "noeud": "L.USU",
        "id": "Q02-J2-B7-01"
       },
       {
-       "competence": "L-MUET",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "repas",
+       "cible": "marché",
        "reponses": [
-        "repas"
+        "marché"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.MUET",
+       "noeud": "L.USU",
        "id": "Q02-J2-B7-02"
       },
       {
-       "competence": "L-GGE",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "gentil",
+       "cible": "recette",
        "reponses": [
-        "gentil"
+        "recette"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.GGE",
+       "noeud": "L.USU",
        "id": "Q02-J2-B7-03"
       },
       {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "chanson",
+       "reponses": [
+        "chanson"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J2-B7-04"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "rideau",
+       "reponses": [
+        "rideau"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.USU",
+       "id": "Q02-J2-B7-05"
+      },
+      {
        "competence": "L-GGE",
        "format": "P",
        "type": "PHONO",
-       "cible": "village",
+       "cible": "orage",
        "reponses": [
-        "village"
+        "orage"
        ],
        "theme": "mots",
        "difficulte": 2,
        "noeud": "L.GGE",
-       "id": "Q02-J2-B7-04"
-      },
-      {
-       "competence": "L-GGU",
-       "format": "P",
-       "type": "PHONO",
-       "cible": "bague",
-       "reponses": [
-        "bague"
-       ],
-       "theme": "mots",
-       "difficulte": 2,
-       "noeud": "L.GGU",
-       "id": "Q02-J2-B7-05"
-      },
-      {
-       "competence": "L-GGU",
-       "format": "P",
-       "type": "PHONO",
-       "cible": "guitare",
-       "reponses": [
-        "guitare"
-       ],
-       "theme": "mots",
-       "difficulte": 2,
-       "noeud": "L.GGU",
        "id": "Q02-J2-B7-06"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "figue",
+       "reponses": [
+        "figue"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J2-B7-07"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "langue",
+       "reponses": [
+        "langue"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGU",
+       "id": "Q02-J2-B7-08"
       },
       {
        "competence": "L-GGE",
@@ -1881,41 +1907,15 @@
        "theme": "mots",
        "difficulte": 2,
        "noeud": "L.GGE",
-       "id": "Q02-J2-B7-07"
-      },
-      {
-       "competence": "L-GGU",
-       "format": "P",
-       "type": "PHONO",
-       "cible": "vague",
-       "reponses": [
-        "vague"
-       ],
-       "theme": "mots",
-       "difficulte": 2,
-       "noeud": "L.GGU",
-       "id": "Q02-J2-B7-08"
-      },
-      {
-       "competence": "L-USU",
-       "format": "P",
-       "type": "PHONO",
-       "cible": "lionne",
-       "reponses": [
-        "lionne"
-       ],
-       "theme": "mots",
-       "difficulte": 2,
-       "noeud": "L.USU",
        "id": "Q02-J2-B7-09"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "gardienne",
+       "cible": "voisine",
        "reponses": [
-        "gardienne"
+        "voisine"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -1930,7 +1930,7 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Les enfants prennent le bus au village. Le garçon gentil apprend le français. Nous achetons le repas froid. Mes parents entendent le bruit du vent. Ils répondent au maître. Les élèves apprennent une leçon. Tu lèves la main. La championne est gentille.",
+     "texte": "Les pêcheurs prennent la mer tôt le matin. Le petit cuisinier apprend une recette. Nous achetons des légumes au marché. Mes voisins entendent la musique du cirque. Les témoins répondent au policier. Mes cousines apprennent une chanson. Tu lèves le rideau. La gardienne est prudente.",
      "lignes": 12,
      "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
      "items": [
@@ -1977,20 +1977,6 @@
        "id": "Q02-J2-B8-03"
       },
       {
-       "competence": "G-NB",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "enfants",
-       "occurrence": 1,
-       "reponses": [
-        "enfants"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J2-B8-04"
-      },
-      {
        "competence": "V-PR3",
        "format": "P",
        "type": "P-DICT",
@@ -2002,7 +1988,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.DRE",
-       "id": "Q02-J2-B8-05"
+       "id": "Q02-J2-B8-04"
       },
       {
        "competence": "V-PR3",
@@ -2016,7 +2002,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.DRE",
-       "id": "Q02-J2-B8-06"
+       "id": "Q02-J2-B8-05"
       },
       {
        "competence": "V-PR3",
@@ -2030,7 +2016,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.DRE",
-       "id": "Q02-J2-B8-07"
+       "id": "Q02-J2-B8-06"
       },
       {
        "competence": "V-PR1",
@@ -2044,21 +2030,21 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q02-J2-B8-08"
+       "id": "Q02-J2-B8-07"
       },
       {
-       "competence": "G-NB",
+       "competence": "G-GN",
        "format": "P",
        "type": "P-DICT",
-       "cible": "gentille",
+       "cible": "gardienne",
        "occurrence": 1,
        "reponses": [
-        "gentille"
+        "gardienne"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J2-B8-09"
+       "noeud": "G.FEMX",
+       "id": "Q02-J2-B8-08"
       }
      ]
     }
@@ -2286,7 +2272,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Nous ___ la guitare.",
+       "enonce": "Nous ___ la natation.",
        "reponses": [
         "préférons"
        ],
@@ -2300,7 +2286,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Vous ___ travailler à la bibliothèque.",
+       "enonce": "Vous ___ dessiner dans l’atelier.",
        "reponses": [
         "préférez"
        ],
@@ -2314,7 +2300,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les filles ___ un glaçon.",
+       "enonce": "Les infirmières ___ le matin.",
        "reponses": [
         "préfèrent"
        ],
@@ -2328,7 +2314,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Tu ___ le travail calme.",
+       "enonce": "Tu ___ la confiture de fraises.",
        "reponses": [
         "préfères"
        ],
@@ -2342,7 +2328,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "La reine ___ son cheval.",
+       "enonce": "La princesse ___ son médecin.",
        "reponses": [
         "appelle"
        ],
@@ -2356,7 +2342,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Nous ___ nos amis.",
+       "enonce": "Nous ___ le plombier.",
        "reponses": [
         "appelons"
        ],
@@ -2370,7 +2356,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Le sportif ___ de la guitare.",
+       "enonce": "Le champion ___ aux échecs.",
        "reponses": [
         "joue"
        ],
@@ -2392,7 +2378,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Nous {} le chocolat.",
+       "enonce": "Nous {} le dessert.",
        "options": [
         "préférons",
         "préfèrons",
@@ -2412,7 +2398,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Vous {} votre chien.",
+       "enonce": "Vous {} les secours.",
        "options": [
         "appelez",
         "appellez",
@@ -2432,7 +2418,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Elles {} la mer.",
+       "enonce": "Elles {} la montagne.",
        "options": [
         "préfèrent",
         "préférent",
@@ -2452,7 +2438,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Je {} le maître.",
+       "enonce": "Je {} le vétérinaire.",
        "options": [
         "appelle",
         "appele",
@@ -2571,14 +2557,14 @@
       {
        "id": "P1",
        "consigne": "Mets au pluriel : Les …",
-       "enonce": "Le roi préfère la jument noire.",
-       "reponse": "Les rois préfèrent les juments noires."
+       "enonce": "Le fermier préfère la poule rousse.",
+       "reponse": "Les fermiers préfèrent les poules rousses."
       },
       {
        "id": "P2",
        "consigne": "Mets au féminin : La …",
-       "enonce": "Le garçon est sportif.",
-       "reponse": "La fille est sportive."
+       "enonce": "Le garçon est actif.",
+       "reponse": "La fille est active."
       }
      ],
      "items": [
@@ -2587,9 +2573,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P1",
-       "cible": "rois",
+       "cible": "fermiers",
        "reponses": [
-        "rois"
+        "fermiers"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -2615,9 +2601,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P1",
-       "cible": "juments",
+       "cible": "poules",
        "reponses": [
-        "juments"
+        "poules"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -2643,9 +2629,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P2",
-       "cible": "sportive",
+       "cible": "active",
        "reponses": [
-        "sportive"
+        "active"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -2664,7 +2650,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Tu ___ souvent ta sœur.",
+       "enonce": "Tu ___ souvent ta tante.",
        "reponses": [
         "appelles"
        ],
@@ -2678,7 +2664,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Ils ___ le papier.",
+       "enonce": "Ils ___ les cailloux.",
        "reponses": [
         "jettent"
        ],
@@ -2692,9 +2678,9 @@
        "competence": "G-FEMX",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un directeur → ___",
+       "enonce": "un traducteur → ___",
        "reponses": [
-        "une directrice"
+        "une traductrice"
        ],
        "aide": "au féminin",
        "theme": "mix",
@@ -2706,9 +2692,9 @@
        "competence": "G-FEMX",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un acteur → ___",
+       "enonce": "un décorateur → ___",
        "reponses": [
-        "une actrice"
+        "une décoratrice"
        ],
        "aide": "au féminin",
        "theme": "mix",
@@ -2720,9 +2706,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un accident → ___",
+       "enonce": "un moment → ___",
        "reponses": [
-        "des accidents"
+        "des moments"
        ],
        "aide": "au pluriel",
        "theme": "mix",
@@ -2742,9 +2728,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "les rois → ___",
+       "enonce": "les fermiers → ___",
        "reponses": [
-        "le roi"
+        "le fermier"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -2756,9 +2742,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "des juments noires → ___",
+       "enonce": "des poules rousses → ___",
        "reponses": [
-        "une jument noire"
+        "une poule rousse"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -2770,9 +2756,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "les guitares → ___",
+       "enonce": "les ateliers → ___",
        "reponses": [
-        "la guitare"
+        "l’atelier"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -2784,9 +2770,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "des glaçons → ___",
+       "enonce": "des infirmières → ___",
        "reponses": [
-        "un glaçon"
+        "une infirmière"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -2798,9 +2784,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les élèves préfèrent. → ___",
+       "enonce": "Les princesses préfèrent. → ___",
        "reponses": [
-        "L’élève préfère."
+        "La princesse préfère."
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -2819,38 +2805,38 @@
      "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
      "items": [
       {
-       "competence": "L-GGU",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "guitare",
+       "cible": "natation",
        "reponses": [
-        "guitare"
+        "natation"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.GGU",
+       "noeud": "L.USU",
        "id": "Q02-J3-B7-01"
       },
       {
-       "competence": "L-CC",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "glaçon",
+       "cible": "atelier",
        "reponses": [
-        "glaçon"
+        "atelier"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.CC",
+       "noeud": "L.USU",
        "id": "Q02-J3-B7-02"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "travail",
+       "cible": "confiture",
        "reponses": [
-        "travail"
+        "confiture"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -2861,9 +2847,9 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "bibliothèque",
+       "cible": "fraises",
        "reponses": [
-        "bibliothèque"
+        "fraises"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -2874,9 +2860,9 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "calme",
+       "cible": "médecin",
        "reponses": [
-        "calme"
+        "médecin"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -2887,9 +2873,9 @@
        "competence": "L-MUET",
        "format": "P",
        "type": "PHONO",
-       "cible": "chocolat",
+       "cible": "plombier",
        "reponses": [
-        "chocolat"
+        "plombier"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -2900,9 +2886,9 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "sportive",
+       "cible": "montagne",
        "reponses": [
-        "sportive"
+        "montagne"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -2913,9 +2899,9 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "reine",
+       "cible": "princesse",
        "reponses": [
-        "reine"
+        "princesse"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -2923,29 +2909,29 @@
        "id": "Q02-J3-B7-08"
       },
       {
-       "competence": "L-MUET",
-       "format": "P",
-       "type": "PHONO",
-       "cible": "jument",
-       "reponses": [
-        "jument"
-       ],
-       "theme": "mots",
-       "difficulte": 2,
-       "noeud": "L.MUET",
-       "id": "Q02-J3-B7-09"
-      },
-      {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "cheval",
+       "cible": "vétérinaire",
        "reponses": [
-        "cheval"
+        "vétérinaire"
        ],
        "theme": "mots",
        "difficulte": 2,
        "noeud": "L.USU",
+       "id": "Q02-J3-B7-09"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "dessert",
+       "reponses": [
+        "dessert"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.MUET",
        "id": "Q02-J3-B7-10"
       }
      ]
@@ -2956,7 +2942,7 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Nous préférons la guitare. Les filles préfèrent un glaçon. Vous préférez travailler à la bibliothèque. Tu préfères le travail calme. La reine appelle son cheval. Le sportif joue de la guitare. Les rois préfèrent les juments noires. Tu appelles souvent ta sœur.",
+     "texte": "Nous préférons la natation. Vous préférez dessiner dans l’atelier. Les infirmières préfèrent le matin. Tu préfères la confiture de fraises. La princesse appelle son médecin. Le champion joue aux échecs. Les fermiers préfèrent les poules rousses. Ils jettent les cailloux.",
      "lignes": 12,
      "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
      "items": [
@@ -2978,10 +2964,10 @@
        "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "préfèrent",
+       "cible": "préférez",
        "occurrence": 1,
        "reponses": [
-        "préfèrent"
+        "préférez"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -2992,10 +2978,10 @@
        "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "préférez",
+       "cible": "préfèrent",
        "occurrence": 1,
        "reponses": [
-        "préférez"
+        "préfèrent"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -3017,20 +3003,6 @@
        "id": "Q02-J3-B8-04"
       },
       {
-       "competence": "G-NB",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "filles",
-       "occurrence": 1,
-       "reponses": [
-        "filles"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J3-B8-05"
-      },
-      {
        "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
@@ -3042,10 +3014,10 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q02-J3-B8-06"
+       "id": "Q02-J3-B8-05"
       },
       {
-       "competence": "G-SV",
+       "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
        "cible": "joue",
@@ -3055,36 +3027,36 @@
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "G.SV",
-       "id": "Q02-J3-B8-07"
+       "noeud": "V.PRES.ER",
+       "id": "Q02-J3-B8-06"
       },
       {
        "competence": "G-NB",
        "format": "P",
        "type": "P-DICT",
-       "cible": "juments",
+       "cible": "poules",
        "occurrence": 1,
        "reponses": [
-        "juments"
+        "poules"
        ],
        "theme": "mix",
        "difficulte": 2,
        "noeud": "G.NB",
-       "id": "Q02-J3-B8-08"
+       "id": "Q02-J3-B8-07"
       },
       {
        "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
-       "cible": "appelles",
+       "cible": "jettent",
        "occurrence": 1,
        "reponses": [
-        "appelles"
+        "jettent"
        ],
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q02-J3-B8-09"
+       "id": "Q02-J3-B8-08"
       }
      ]
     }
@@ -3312,7 +3284,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Mes parents ___ souvent un ami au téléphone.",
+       "enonce": "Mes grands-parents ___ souvent leur voisin au téléphone.",
        "reponses": [
         "appellent"
        ],
@@ -3326,7 +3298,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Je ___ beaucoup de papier.",
+       "enonce": "Je ___ beaucoup de coquilles.",
        "reponses": [
         "jette"
        ],
@@ -3340,7 +3312,7 @@
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les élèves ___ toujours à la question.",
+       "enonce": "Les candidats ___ toujours à la lettre.",
        "reponses": [
         "répondent"
        ],
@@ -3354,7 +3326,7 @@
        "competence": "V-PRA",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Vous ___ en retard à la bibliothèque.",
+       "enonce": "Vous ___ en retard à la piscine.",
        "reponses": [
         "êtes"
        ],
@@ -3368,7 +3340,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Le chevalier ___ la main.",
+       "enonce": "Le facteur ___ le colis.",
        "reponses": [
         "lève"
        ],
@@ -3382,7 +3354,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Toi et ton ami ___ la main.",
+       "enonce": "Toi et ton frère ___ le coude.",
        "reponses": [
         "levez"
        ],
@@ -3396,7 +3368,7 @@
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Je ___ l’escalier.",
+       "enonce": "Je ___ au sous-sol.",
        "reponses": [
         "descends"
        ],
@@ -3418,7 +3390,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Nous {} la soupe.",
+       "enonce": "Nous {} la salade.",
        "options": [
         "préférons",
         "préfèrons",
@@ -3438,7 +3410,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Tu {} le ballon.",
+       "enonce": "Tu {} les pelures.",
        "options": [
         "jettes",
         "jetes",
@@ -3458,7 +3430,7 @@
        "competence": "V-PR3",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Ils {} le bus.",
+       "enonce": "Ils {} le métro.",
        "options": [
         "prennent",
         "prenent",
@@ -3478,7 +3450,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "J’{} le boulanger.",
+       "enonce": "J’{} l’électricien.",
        "options": [
         "appelle",
         "appele",
@@ -3597,14 +3569,14 @@
       {
        "id": "P1",
        "consigne": "Mets au pluriel : Les …",
-       "enonce": "Le garçon entend la cloche.",
-       "reponse": "Les garçons entendent la cloche."
+       "enonce": "Le marin entend la sirène.",
+       "reponse": "Les marins entendent la sirène."
       },
       {
        "id": "P2",
        "consigne": "Mets au pluriel : Les …",
-       "enonce": "L’élève répond au maître.",
-       "reponse": "Les élèves répondent au maître."
+       "enonce": "L’artiste répond au journaliste.",
+       "reponse": "Les artistes répondent au journaliste."
       }
      ],
      "items": [
@@ -3613,9 +3585,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P1",
-       "cible": "garçons",
+       "cible": "marins",
        "reponses": [
-        "garçons"
+        "marins"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -3641,9 +3613,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P2",
-       "cible": "élèves",
+       "cible": "artistes",
        "reponses": [
-        "élèves"
+        "artistes"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -3676,9 +3648,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "la balle ronde → ___",
+       "enonce": "la robe verte → ___",
        "reponses": [
-        "les balles rondes"
+        "les robes vertes"
        ],
        "aide": "au pluriel",
        "theme": "mix",
@@ -3690,9 +3662,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "l’enfant content → ___",
+       "enonce": "l’étudiant absent → ___",
        "reponses": [
-        "les enfants contents"
+        "les étudiants absents"
        ],
        "aide": "au pluriel",
        "theme": "mix",
@@ -3704,9 +3676,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "une cave sombre → ___",
+       "enonce": "une rue sombre → ___",
        "reponses": [
-        "des caves sombres"
+        "des rues sombres"
        ],
        "aide": "au pluriel",
        "theme": "mix",
@@ -3718,9 +3690,9 @@
        "competence": "L-GGU",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "une ___itare",
+       "enonce": "une mar___erite",
        "reponses": [
-        "guitare"
+        "marguerite"
        ],
        "aide": "g, ge ou gu",
        "theme": "mix",
@@ -3732,9 +3704,9 @@
        "competence": "L-GGE",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un villa___",
+       "enonce": "une gor___e",
        "reponses": [
-        "village"
+        "gorge"
        ],
        "aide": "g, ge ou gu",
        "theme": "mix",
@@ -3754,9 +3726,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "les directrices → ___",
+       "enonce": "les marins → ___",
        "reponses": [
-        "la directrice"
+        "le marin"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3768,9 +3740,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "des enfants gentils → ___",
+       "enonce": "des artistes célèbres → ___",
        "reponses": [
-        "un enfant gentil"
+        "un artiste célèbre"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3782,9 +3754,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "les balles rondes → ___",
+       "enonce": "les manteaux → ___",
        "reponses": [
-        "la balle ronde"
+        "le manteau"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3796,9 +3768,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "les villages → ___",
+       "enonce": "des pelures → ___",
        "reponses": [
-        "le village"
+        "une pelure"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3810,9 +3782,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Ils appellent. → ___",
+       "enonce": "Ils descendent. → ___",
        "reponses": [
-        "Il appelle."
+        "Il descend."
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3886,9 +3858,9 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "téléphone",
+       "cible": "piscine",
        "reponses": [
-        "téléphone"
+        "piscine"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -3896,25 +3868,25 @@
        "id": "Q02-J4-B7-05"
       },
       {
-       "competence": "L-USU",
+       "competence": "L-MUET",
        "format": "P",
        "type": "PHONO",
-       "cible": "bibliothèque",
+       "cible": "colis",
        "reponses": [
-        "bibliothèque"
+        "colis"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.USU",
+       "noeud": "L.MUET",
        "id": "Q02-J4-B7-06"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "chevalier",
+       "cible": "coude",
        "reponses": [
-        "chevalier"
+        "coude"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -3925,9 +3897,9 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "escalier",
+       "cible": "métro",
        "reponses": [
-        "escalier"
+        "métro"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -3935,29 +3907,29 @@
        "id": "Q02-J4-B7-08"
       },
       {
-       "competence": "L-GGE",
-       "format": "P",
-       "type": "PHONO",
-       "cible": "boulanger",
-       "reponses": [
-        "boulanger"
-       ],
-       "theme": "mots",
-       "difficulte": 2,
-       "noeud": "L.GGE",
-       "id": "Q02-J4-B7-09"
-      },
-      {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "soupe",
+       "cible": "salade",
        "reponses": [
-        "soupe"
+        "salade"
        ],
        "theme": "mots",
        "difficulte": 2,
        "noeud": "L.USU",
+       "id": "Q02-J4-B7-09"
+      },
+      {
+       "competence": "L-GGU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "marguerite",
+       "reponses": [
+        "marguerite"
+       ],
+       "theme": "mots",
+       "difficulte": 2,
+       "noeud": "L.GGU",
        "id": "Q02-J4-B7-10"
       }
      ]
@@ -3968,7 +3940,7 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Les élèves répondent toujours à la question. Mes parents appellent souvent un ami. Je jette beaucoup de papier. Vous êtes en retard à la bibliothèque. Le chevalier lève la main. Je descends l’escalier. Les garçons entendent la cloche. Nous préférons la soupe.",
+     "texte": "Les candidats répondent toujours à la lettre. Mes grands-parents appellent souvent leur voisin. Je jette beaucoup de coquilles. Vous êtes en retard à la piscine. Le facteur lève le colis. Je descends au sous-sol. Les marins entendent la sirène. Nous préférons la salade.",
      "lignes": 12,
      "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
      "items": [
@@ -3987,20 +3959,6 @@
        "id": "Q02-J4-B8-01"
       },
       {
-       "competence": "G-NB",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "parents",
-       "occurrence": 1,
-       "reponses": [
-        "parents"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B8-02"
-      },
-      {
        "competence": "V-PR1",
        "format": "P",
        "type": "P-DICT",
@@ -4012,7 +3970,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q02-J4-B8-03"
+       "id": "Q02-J4-B8-02"
       },
       {
        "competence": "V-PR1",
@@ -4026,7 +3984,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q02-J4-B8-04"
+       "id": "Q02-J4-B8-03"
       },
       {
        "competence": "V-PRA",
@@ -4040,7 +3998,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.AUX",
-       "id": "Q02-J4-B8-05"
+       "id": "Q02-J4-B8-04"
       },
       {
        "competence": "V-PR1",
@@ -4054,7 +4012,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q02-J4-B8-06"
+       "id": "Q02-J4-B8-05"
       },
       {
        "competence": "V-PR3",
@@ -4068,21 +4026,21 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.DRE",
-       "id": "Q02-J4-B8-07"
+       "id": "Q02-J4-B8-06"
       },
       {
-       "competence": "V-PR3",
+       "competence": "G-NB",
        "format": "P",
        "type": "P-DICT",
-       "cible": "entendent",
+       "cible": "marins",
        "occurrence": 1,
        "reponses": [
-        "entendent"
+        "marins"
        ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q02-J4-B8-08"
+       "noeud": "G.NB",
+       "id": "Q02-J4-B8-07"
       },
       {
        "competence": "V-PR1",
@@ -4096,7 +4054,7 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
-       "id": "Q02-J4-B8-09"
+       "id": "Q02-J4-B8-08"
       }
      ]
     }
