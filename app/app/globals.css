@@ -537,3 +537,7 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .lecture .phrase { font-size:clamp(19px,.6vw + 13px,21px); }
 .lecture .choix-qcm div { font-size:clamp(18px,.5vw + 13px,20px); }
 .lecture .tab-t b, .lecture .tab6 { font-size:20px; }
+
+/* un oiseau par porte d’entrée */
+.trois .choix { align-items:center; text-align:center; }
+.trois .choix img { width:min(100%,160px); height:auto; background:#fff; border-radius:8px; margin-bottom:8px; }
