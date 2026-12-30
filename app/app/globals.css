@@ -541,3 +541,7 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 /* un oiseau par porte d’entrée */
 .trois .choix { align-items:center; text-align:center; }
 .trois .choix img { width:min(100%,160px); height:auto; background:#fff; border-radius:8px; margin-bottom:8px; }
+
+/* séries de conjugaison : les six personnes dans une seule colonne */
+.lecture .tab6 { grid-template-columns:1fr; grid-template-rows:none; grid-auto-flow:row; max-width:420px; }
+.lecture .tab6 .tl { min-height:44px; }
