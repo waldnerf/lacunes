@@ -547,3 +547,7 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 .lecture .tab6 .tl { min-height:44px; }
 
 .serie-g { grid-template-columns:1fr; }
+/* semaine de plus de 5 jours : lignes plus basses, tous les jours tiennent à l’écran */
+.deux .semaine:has(> :nth-child(6)) { gap:5px; }
+.deux .semaine:has(> :nth-child(6)) .jr { height:44px; min-height:44px; padding:4px 12px; }
+.deux .semaine:has(> :nth-child(6)) .jr i { width:30px; max-width:30px; height:30px; }

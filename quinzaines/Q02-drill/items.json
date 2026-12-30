@@ -3150,819 +3150,402 @@
   },
   {
    "jour": 4,
-   "titre": "Grande révision",
+   "titre": "Tout ensemble",
    "themes": [
     "mix"
    ],
-   "objectif": "Montrer tout ce que tu sais, sans aide.",
+   "objectif": "Bien choisir chaque mot, puis te relire.",
    "consignes_parent": [
-    "Rappel (3 min, de mémoire) : Avant de commencer, l’enfant explique avec ses mots les règles d’appeler, de préférer et du féminin.",
-    "Corriger après chaque activité, faire réécrire les formes ratées et noter « il a écrit »."
+    "Rappel (3 min) : l’enfant explique avec ses mots comment reconnaître sont, ont, a et est.",
+    "Après la dictée, faire relire : chercher les « les, des, ces » et vérifier le s.",
+    "Corriger après chaque activité, faire réécrire les mots ratés et noter « il a écrit »."
    ],
    "blocs": [
     {
      "id": "B1",
-     "type": "C-TAB",
-     "titre": "Série : conjugue de je à ils",
-     "consigne": "Écris les 6 formes du verbe au présent.",
+     "type": "C-TROU",
+     "titre": "Les petits mots",
+     "consigne": "Choisis le bon mot. Astuces : « sont » = étaient, « ont » = avaient, « a » = avait, « est » = était.",
      "items": [
       {
-       "competence": "V-PR1",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "appeler",
-       "temps": "present",
-       "personne": "je",
-       "groupe": "appeler",
+       "competence": "H-SON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ces boulangers ___ très matinaux. (son / sont)",
        "reponses": [
-        "appelle"
+        "sont"
        ],
+       "noeud": "H.SON",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B1-01"
       },
       {
-       "competence": "V-PR1",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "appeler",
-       "temps": "present",
-       "personne": "tu",
-       "groupe": "appeler",
+       "competence": "H-SON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le boulanger prépare ___ pain. (son / sont)",
        "reponses": [
-        "appelles"
+        "son"
        ],
+       "noeud": "H.SON",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B1-02"
       },
       {
-       "competence": "V-PR1",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "appeler",
-       "temps": "present",
-       "personne": "il",
-       "groupe": "appeler",
+       "competence": "H-ON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les clients ___ faim. (on / ont)",
        "reponses": [
-        "appelle"
+        "ont"
        ],
+       "noeud": "H.ON",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B1-03"
       },
       {
-       "competence": "V-PR1",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "appeler",
-       "temps": "present",
-       "personne": "nous",
-       "groupe": "appeler",
+       "competence": "H-ON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le dimanche, ___ achète des croissants. (on / ont)",
        "reponses": [
-        "appelons"
+        "on"
        ],
+       "noeud": "H.ON",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B1-04"
       },
       {
-       "competence": "V-PR1",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "appeler",
-       "temps": "present",
-       "personne": "vous",
-       "groupe": "appeler",
+       "competence": "H-A",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ma tante ___ une nouvelle poussette. (a / à)",
        "reponses": [
-        "appelez"
+        "a"
        ],
+       "noeud": "H.A",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B1-05"
       },
       {
-       "competence": "V-PR1",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "appeler",
-       "temps": "present",
-       "personne": "ils",
-       "groupe": "appeler",
+       "competence": "H-A",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous allons ___ la plage. (a / à)",
        "reponses": [
-        "appellent"
+        "à"
        ],
+       "noeud": "H.A",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B1-06"
       },
       {
-       "competence": "V-PR3",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "apprendre",
-       "temps": "present",
-       "personne": "je",
-       "groupe": "apprendre",
+       "competence": "H-ET",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le sable ___ brûlant. (et / est)",
        "reponses": [
-        "apprends"
+        "est"
        ],
+       "noeud": "H.ET",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
        "id": "Q02-J4-B1-07"
       },
       {
-       "competence": "V-PR3",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "apprendre",
-       "temps": "present",
-       "personne": "tu",
-       "groupe": "apprendre",
+       "competence": "H-ET",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Il prend sa pelle ___ son seau. (et / est)",
        "reponses": [
-        "apprends"
+        "et"
        ],
+       "noeud": "H.ET",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
        "id": "Q02-J4-B1-08"
       },
       {
-       "competence": "V-PR3",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "apprendre",
-       "temps": "present",
-       "personne": "il",
-       "groupe": "apprendre",
+       "competence": "H-SON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les vagues ___ hautes. (son / sont)",
        "reponses": [
-        "apprend"
+        "sont"
        ],
+       "noeud": "H.SON",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
        "id": "Q02-J4-B1-09"
       },
       {
-       "competence": "V-PR3",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "apprendre",
-       "temps": "present",
-       "personne": "nous",
-       "groupe": "apprendre",
+       "competence": "H-ON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les nageurs ___ des palmes. (on / ont)",
        "reponses": [
-        "apprenons"
+        "ont"
        ],
+       "noeud": "H.ON",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
        "id": "Q02-J4-B1-10"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "apprendre",
-       "temps": "present",
-       "personne": "vous",
-       "groupe": "apprendre",
-       "reponses": [
-        "apprenez"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q02-J4-B1-11"
-      },
-      {
-       "competence": "V-PR3",
-       "format": "P",
-       "type": "C-TAB",
-       "verbe": "apprendre",
-       "temps": "present",
-       "personne": "ils",
-       "groupe": "apprendre",
-       "reponses": [
-        "apprennent"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q02-J4-B1-12"
       }
      ]
     },
     {
      "id": "B2",
      "type": "C-TROU",
-     "titre": "Phrases à compléter",
-     "consigne": "Écris le verbe au présent.",
+     "titre": "Transforme",
+     "consigne": "Écris le groupe de mots comme demandé.",
      "items": [
       {
-       "competence": "V-PR1",
+       "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les jumeaux ___ souvent leur parrain.",
+       "enonce": "la tarte sucrée → ___ (au pluriel)",
        "reponses": [
-        "appellent"
+        "les tartes sucrées"
        ],
-       "aide": "appeler",
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B2-01"
       },
       {
-       "competence": "V-PR1",
+       "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Je ___ une bouteille vide.",
+       "enonce": "un gâteau doré → ___ (au pluriel)",
        "reponses": [
-        "jette"
+        "des gâteaux dorés"
        ],
-       "aide": "jeter",
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B2-02"
       },
       {
-       "competence": "V-PR3",
+       "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les voyageurs ___ aux douaniers.",
+       "enonce": "les parasols → ___ (au singulier)",
        "reponses": [
-        "répondent"
+        "le parasol"
        ],
-       "aide": "répondre",
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q02-J4-B2-03"
-      },
-      {
-       "competence": "V-PRA",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Vous ___ épuisés après la randonnée.",
-       "reponses": [
-        "êtes"
-       ],
-       "aide": "être",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.AUX",
-       "id": "Q02-J4-B2-04"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Le maçon ___ une grosse brique.",
-       "reponses": [
-        "lève"
-       ],
-       "aide": "lever",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B2-05"
       },
       {
-       "competence": "V-PR1",
+       "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Toi et ton copain ___ le pouce.",
+       "enonce": "le petit coquillage → ___ (au pluriel)",
        "reponses": [
-        "levez"
+        "les petits coquillages"
        ],
-       "aide": "lever",
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B2-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un boulanger → ___ (au féminin)",
+       "reponses": [
+        "une boulangère"
+       ],
+       "noeud": "G.FEMX",
+       "theme": "mix",
+       "difficulte": 2,
        "id": "Q02-J4-B2-06"
       },
       {
-       "competence": "V-PR3",
+       "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Je ___ de la colline.",
+       "enonce": "une vendeuse souriante → ___ (au pluriel)",
        "reponses": [
-        "descends"
+        "des vendeuses souriantes"
        ],
-       "aide": "descendre",
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
-       "id": "Q02-J4-B2-07"
+       "id": "Q02-J4-B2-04"
       }
      ]
     },
     {
      "id": "B3",
-     "type": "R-QCM",
-     "titre": "Déjoue les pièges",
-     "consigne": "Une seule forme est bien écrite. Écris sa lettre.",
+     "type": "C-TROU",
+     "titre": "Phrases à compléter",
+     "consigne": "Écris le mot qui manque, bien accordé.",
      "items": [
       {
-       "competence": "V-PR1",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Nous {} la compote.",
-       "options": [
-        "préférons",
-        "préfèrons",
-        "préférez",
-        "préfèrent"
-       ],
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La maîtresse sourit ___ clientes. (au / aux)",
        "reponses": [
-        "préférons"
+        "aux"
        ],
-       "aide": "préférer",
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B3-01"
       },
       {
-       "competence": "V-PR1",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Tu {} tes vieilles chaussettes.",
-       "options": [
-        "jettes",
-        "jetes",
-        "jette",
-        "jettez"
-       ],
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le mitron apporte la farine ___ fournil. (au / aux)",
        "reponses": [
-        "jettes"
+        "au"
        ],
-       "aide": "jeter",
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B3-02"
       },
       {
-       "competence": "V-PR3",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "Ils {} l’autoroute.",
-       "options": [
-        "prennent",
-        "prenent",
-        "prendent",
-        "prend"
-       ],
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les mouettes ___ du pain. (voler)",
        "reponses": [
-        "prennent"
+        "volent"
        ],
-       "aide": "prendre",
+       "noeud": "G.SV",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
        "id": "Q02-J4-B3-03"
       },
       {
-       "competence": "V-PR1",
-       "format": "R",
-       "type": "R-QCM",
-       "enonce": "J’{} l’ambulance.",
-       "options": [
-        "appelle",
-        "appele",
-        "appelles",
-        "appel"
-       ],
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le maître nageur ___ la baignade. (surveiller)",
        "reponses": [
-        "appelle"
+        "surveille"
        ],
-       "aide": "appeler",
+       "noeud": "G.SV",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B3-04"
-      }
-     ]
-    },
-    {
-     "id": "B10",
-     "type": "R-ERR",
-     "titre": "Trouve l’erreur",
-     "consigne": "Dans chaque phrase, un mot est mal écrit. Écris-le correctement.",
-     "items": [
+      },
       {
        "competence": "G-SV",
-       "format": "R",
-       "type": "R-ERR",
-       "enonce": "Les chasseurs répond au forestier.",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les enfants ___ un château de sable. (bâtir)",
        "reponses": [
-        "répondent"
+        "bâtissent"
        ],
-       "theme": "mix",
-       "difficulte": 2,
        "noeud": "G.SV",
-       "id": "Q02-J4-B10-01"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "R",
-       "type": "R-ERR",
-       "enonce": "Ma marraine appele le dentiste.",
-       "reponses": [
-        "appelle"
-       ],
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q02-J4-B10-02"
+       "id": "Q02-J4-B3-05"
       },
       {
-       "competence": "V-PR1",
-       "format": "R",
-       "type": "R-ERR",
-       "enonce": "Le déménageur léve l’armoire.",
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le matin, les fours ___ fort. (chauffer)",
        "reponses": [
-        "lève"
+        "chauffent"
        ],
+       "noeud": "G.SV",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q02-J4-B10-03"
-      },
-      {
-       "competence": "V-PR1",
-       "format": "R",
-       "type": "R-ERR",
-       "enonce": "Tu jette les épluchures.",
-       "reponses": [
-        "jettes"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.INST",
-       "id": "Q02-J4-B10-04"
-      },
-      {
-       "competence": "G-NB",
-       "format": "R",
-       "type": "R-ERR",
-       "enonce": "Les campeurs montent les tente.",
-       "reponses": [
-        "tentes"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B10-05"
-      },
-      {
-       "competence": "V-PRA",
-       "format": "R",
-       "type": "R-ERR",
-       "enonce": "Vous ête dans la cuisine.",
-       "reponses": [
-        "êtes"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "V.PRES.AUX",
-       "id": "Q02-J4-B10-06"
+       "id": "Q02-J4-B3-06"
       }
      ]
     },
     {
      "id": "B4",
      "type": "C-TROU",
-     "titre": "Au féminin ou au masculin",
-     "consigne": "Écris le mot demandé, avec son déterminant.",
+     "titre": "Au présent",
+     "consigne": "Écris le verbe au présent.",
      "items": [
       {
-       "competence": "G-FEMX",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un inventeur → ___",
+       "enonce": "Nous ___ beaucoup de moules.",
        "reponses": [
-        "une inventrice"
+        "ramassons"
        ],
-       "aide": "au féminin",
+       "aide": "ramasser",
+       "noeud": "V.PRES.ER",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "G.FEMX",
        "id": "Q02-J4-B4-01"
       },
       {
-       "competence": "G-FEMX",
+       "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un espion → ___",
+       "enonce": "Tu ___ ta serviette sur le sable.",
        "reponses": [
-        "une espionne"
+        "jettes"
        ],
-       "aide": "au féminin",
+       "aide": "jeter",
+       "noeud": "V.PRES.INST",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "G.FEMX",
        "id": "Q02-J4-B4-02"
       },
       {
-       "competence": "G-FEMX",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un magicien → ___",
+       "enonce": "Vous ___ très fatigués.",
        "reponses": [
-        "une magicienne"
+        "êtes"
        ],
-       "aide": "au féminin",
+       "aide": "être",
+       "noeud": "V.PRES.AUX",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "G.FEMX",
        "id": "Q02-J4-B4-03"
       },
       {
-       "competence": "G-FEMX",
+       "competence": "V-PR2",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un comédien → ___",
+       "enonce": "Nous ___ une glace sur la digue.",
        "reponses": [
-        "une comédienne"
+        "mangeons"
        ],
-       "aide": "au féminin",
+       "aide": "manger",
+       "noeud": "V.PRES.CG",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "G.FEMX",
        "id": "Q02-J4-B4-04"
       },
       {
-       "competence": "G-FEMX",
+       "competence": "V-PRA",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un captif → ___",
+       "enonce": "J’___ un seau rouge.",
        "reponses": [
-        "une captive"
+        "ai"
        ],
-       "aide": "au féminin",
+       "aide": "avoir",
+       "noeud": "V.PRES.AUX",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "G.FEMX",
        "id": "Q02-J4-B4-05"
-      },
-      {
-       "competence": "G-FEMX",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "un cerf → ___",
-       "reponses": [
-        "une biche"
-       ],
-       "aide": "au féminin",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.FEMX",
-       "id": "Q02-J4-B4-06"
-      }
-     ]
-    },
-    {
-     "id": "B5",
-     "type": "P-REEC",
-     "titre": "Transforme la phrase",
-     "consigne": "Récris chaque phrase en suivant la consigne.",
-     "phrases": [
-      {
-       "id": "P1",
-       "consigne": "Mets au pluriel : Les …",
-       "enonce": "Le pompier entend l’alarme.",
-       "reponse": "Les pompiers entendent l’alarme."
-      },
-      {
-       "id": "P2",
-       "consigne": "Mets au pluriel : Les …",
-       "enonce": "Le pilote répond au contrôleur.",
-       "reponse": "Les pilotes répondent au contrôleur."
-      }
-     ],
-     "items": [
-      {
-       "competence": "G-NB",
-       "format": "P",
-       "type": "P-REEC",
-       "phrase": "P1",
-       "cible": "pompiers",
-       "reponses": [
-        "pompiers"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B5-01"
-      },
-      {
-       "competence": "G-SV",
-       "format": "P",
-       "type": "P-REEC",
-       "phrase": "P1",
-       "cible": "entendent",
-       "reponses": [
-        "entendent"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.SV",
-       "id": "Q02-J4-B5-02"
-      },
-      {
-       "competence": "G-NB",
-       "format": "P",
-       "type": "P-REEC",
-       "phrase": "P2",
-       "cible": "pilotes",
-       "reponses": [
-        "pilotes"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B5-03"
-      },
-      {
-       "competence": "G-SV",
-       "format": "P",
-       "type": "P-REEC",
-       "phrase": "P2",
-       "cible": "répondent",
-       "reponses": [
-        "répondent"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.SV",
-       "id": "Q02-J4-B5-04"
-      }
-     ]
-    },
-    {
-     "id": "B6",
-     "type": "C-TROU",
-     "titre": "Dernier tour",
-     "consigne": "Écris la réponse.",
-     "items": [
-      {
-       "competence": "G-NB",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "la chemise grise → ___",
-       "reponses": [
-        "les chemises grises"
-       ],
-       "aide": "au pluriel",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B6-01"
-      },
-      {
-       "competence": "G-NB",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "le voisin bruyant → ___",
-       "reponses": [
-        "les voisins bruyants"
-       ],
-       "aide": "au pluriel",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B6-02"
-      },
-      {
-       "competence": "G-NB",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "une forêt immense → ___",
-       "reponses": [
-        "des forêts immenses"
-       ],
-       "aide": "au pluriel",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B6-03"
-      },
-      {
-       "competence": "L-GGU",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "une fati___e",
-       "reponses": [
-        "fatigue"
-       ],
-       "aide": "g, ge ou gu",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "L.GGU",
-       "id": "Q02-J4-B6-04"
-      },
-      {
-       "competence": "L-GGE",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "un nua___e",
-       "reponses": [
-        "nuage"
-       ],
-       "aide": "g, ge ou gu",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "L.GGE",
-       "id": "Q02-J4-B6-05"
-      }
-     ]
-    },
-    {
-     "id": "B9",
-     "type": "C-TROU",
-     "titre": "Du pluriel au singulier",
-     "consigne": "Écris au singulier.",
-     "items": [
-      {
-       "competence": "G-NB",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "les pompiers → ___",
-       "reponses": [
-        "le pompier"
-       ],
-       "aide": "au singulier",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B9-01"
-      },
-      {
-       "competence": "G-NB",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "des châteaux anciens → ___",
-       "reponses": [
-        "un château ancien"
-       ],
-       "aide": "au singulier",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B9-02"
-      },
-      {
-       "competence": "G-NB",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "les parapluies → ___",
-       "reponses": [
-        "le parapluie"
-       ],
-       "aide": "au singulier",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B9-03"
-      },
-      {
-       "competence": "G-NB",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "des citrouilles → ___",
-       "reponses": [
-        "une citrouille"
-       ],
-       "aide": "au singulier",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B9-04"
-      },
-      {
-       "competence": "G-NB",
-       "format": "C",
-       "type": "C-TROU",
-       "enonce": "Ils remontent. → ___",
-       "reponses": [
-        "Il remonte."
-       ],
-       "aide": "au singulier",
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.NB",
-       "id": "Q02-J4-B9-05"
       }
      ]
     },
@@ -3978,131 +3561,196 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "bouteille",
+       "cible": "boulanger",
        "reponses": [
-        "bouteille"
+        "boulanger"
        ],
        "theme": "mots",
-       "difficulte": 2,
        "noeud": "L.USU",
+       "difficulte": 2,
        "id": "Q02-J4-B7-01"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "randonnée",
+       "cible": "croissant",
        "reponses": [
-        "randonnée"
+        "croissant"
        ],
        "theme": "mots",
-       "difficulte": 2,
        "noeud": "L.USU",
+       "difficulte": 2,
        "id": "Q02-J4-B7-02"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "brique",
+       "cible": "farine",
        "reponses": [
-        "brique"
+        "farine"
        ],
        "theme": "mots",
-       "difficulte": 2,
        "noeud": "L.USU",
+       "difficulte": 2,
        "id": "Q02-J4-B7-03"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "compote",
+       "cible": "serviette",
        "reponses": [
-        "compote"
+        "serviette"
        ],
        "theme": "mots",
-       "difficulte": 2,
        "noeud": "L.USU",
+       "difficulte": 2,
        "id": "Q02-J4-B7-04"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "chaussettes",
+       "cible": "coquillage",
        "reponses": [
-        "chaussettes"
+        "coquillage"
        ],
        "theme": "mots",
-       "difficulte": 2,
        "noeud": "L.USU",
+       "difficulte": 2,
        "id": "Q02-J4-B7-05"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "armoire",
+       "cible": "poussette",
        "reponses": [
-        "armoire"
+        "poussette"
        ],
        "theme": "mots",
-       "difficulte": 2,
        "noeud": "L.USU",
+       "difficulte": 2,
        "id": "Q02-J4-B7-06"
       },
       {
-       "competence": "L-GGU",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "fatigue",
+       "cible": "tante",
        "reponses": [
-        "fatigue"
+        "tante"
        ],
        "theme": "mots",
+       "noeud": "L.USU",
        "difficulte": 2,
-       "noeud": "L.GGU",
        "id": "Q02-J4-B7-07"
       },
       {
-       "competence": "L-GGE",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "nuage",
+       "cible": "vague",
        "reponses": [
-        "nuage"
+        "vague"
        ],
        "theme": "mots",
+       "noeud": "L.USU",
        "difficulte": 2,
-       "noeud": "L.GGE",
        "id": "Q02-J4-B7-08"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "parapluie",
+       "cible": "plage",
        "reponses": [
-        "parapluie"
+        "plage"
        ],
        "theme": "mots",
-       "difficulte": 2,
        "noeud": "L.USU",
+       "difficulte": 2,
        "id": "Q02-J4-B7-09"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "dimanche",
+       "reponses": [
+        "dimanche"
+       ],
+       "theme": "mots",
+       "noeud": "L.MUET",
+       "difficulte": 2,
+       "id": "Q02-J4-B7-10"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "autoroute",
+       "cible": "beaucoup",
        "reponses": [
-        "autoroute"
+        "beaucoup"
        ],
        "theme": "mots",
-       "difficulte": 2,
        "noeud": "L.USU",
-       "id": "Q02-J4-B7-10"
+       "difficulte": 2,
+       "id": "Q02-J4-B7-11"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "maîtresse",
+       "reponses": [
+        "maîtresse"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J4-B7-12"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "enfant",
+       "reponses": [
+        "enfant"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J4-B7-13"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "client",
+       "reponses": [
+        "client"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J4-B7-14"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "gâteau",
+       "reponses": [
+        "gâteau"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J4-B7-15"
       }
      ]
     },
@@ -4112,121 +3760,3399 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Les jumeaux appellent souvent leur parrain. Les voyageurs répondent aux douaniers. Je jette une bouteille vide. Vous êtes épuisés après la randonnée. Le maçon lève une grosse brique. Je descends de la colline. Les pompiers entendent l’alarme. Nous préférons la compote.",
+     "texte": "Les boulangers sont matinaux. On achète des gâteaux dorés le dimanche. Les clientes ont faim. Ma tante a une serviette. Les vagues sont hautes à la plage. La maîtresse a beaucoup de coquillages. Le sable est brûlant et les enfants volent vers la glace. Le mitron apporte la farine au fournil.",
      "lignes": 12,
      "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
      "items": [
       {
-       "competence": "V-PR1",
+       "competence": "H-SON",
        "format": "P",
        "type": "P-DICT",
-       "cible": "appellent",
+       "cible": "sont",
        "occurrence": 1,
        "reponses": [
-        "appellent"
+        "sont"
        ],
+       "noeud": "H.SON",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B8-01"
       },
       {
-       "competence": "G-SV",
+       "competence": "G-NB",
        "format": "P",
        "type": "P-DICT",
-       "cible": "répondent",
+       "cible": "gâteaux",
        "occurrence": 1,
        "reponses": [
-        "répondent"
+        "gâteaux"
        ],
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "G.SV",
        "id": "Q02-J4-B8-02"
       },
       {
-       "competence": "V-PR1",
+       "competence": "G-NB",
        "format": "P",
        "type": "P-DICT",
-       "cible": "jette",
+       "cible": "dorés",
        "occurrence": 1,
        "reponses": [
-        "jette"
+        "dorés"
        ],
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B8-03"
       },
       {
-       "competence": "V-PRA",
+       "competence": "H-ON",
        "format": "P",
        "type": "P-DICT",
-       "cible": "êtes",
+       "cible": "ont",
        "occurrence": 1,
        "reponses": [
-        "êtes"
+        "ont"
        ],
+       "noeud": "H.ON",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.AUX",
        "id": "Q02-J4-B8-04"
       },
       {
-       "competence": "V-PR1",
+       "competence": "H-A",
        "format": "P",
        "type": "P-DICT",
-       "cible": "lève",
+       "cible": "a",
        "occurrence": 1,
        "reponses": [
-        "lève"
+        "a"
        ],
+       "noeud": "H.A",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B8-05"
       },
       {
-       "competence": "V-PR3",
+       "competence": "H-A",
        "format": "P",
        "type": "P-DICT",
-       "cible": "descends",
+       "cible": "à",
        "occurrence": 1,
        "reponses": [
-        "descends"
+        "à"
        ],
+       "noeud": "H.A",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.DRE",
        "id": "Q02-J4-B8-06"
       },
       {
        "competence": "G-NB",
        "format": "P",
        "type": "P-DICT",
-       "cible": "pompiers",
+       "cible": "coquillages",
        "occurrence": 1,
        "reponses": [
-        "pompiers"
+        "coquillages"
        ],
+       "noeud": "G.NB",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "G.NB",
        "id": "Q02-J4-B8-07"
       },
       {
-       "competence": "V-PR1",
+       "competence": "H-ET",
        "format": "P",
        "type": "P-DICT",
-       "cible": "préférons",
+       "cible": "est",
        "occurrence": 1,
        "reponses": [
-        "préférons"
+        "est"
        ],
+       "noeud": "H.ET",
        "theme": "mix",
        "difficulte": 2,
-       "noeud": "V.PRES.INST",
        "id": "Q02-J4-B8-08"
+      },
+      {
+       "competence": "H-ET",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "et",
+       "occurrence": 1,
+       "reponses": [
+        "et"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J4-B8-09"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "volent",
+       "occurrence": 1,
+       "reponses": [
+        "volent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J4-B8-10"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "au",
+       "occurrence": 1,
+       "reponses": [
+        "au"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J4-B8-11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Phrases et mots",
+   "themes": [
+    "mix"
+   ],
+   "objectif": "Trouver tout seul le bon mot.",
+   "consignes_parent": [
+    "Rappel (3 min) : l’enfant cite de mémoire un mot raté la veille et l’écrit.",
+    "Après la dictée, faire relire : chercher les « les, des, ces » et vérifier le s.",
+    "Corriger après chaque activité, faire réécrire les mots ratés et noter « il a écrit »."
+   ],
+   "blocs": [
+    {
+     "id": "B1",
+     "type": "C-TROU",
+     "titre": "Les petits mots",
+     "consigne": "Complète avec : son, sont, on, ont, a, à, et, est.",
+     "items": [
+      {
+       "competence": "H-ON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les bûcherons ___ de grosses haches.",
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-01"
+      },
+      {
+       "competence": "H-SON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le renard cache ___ butin.",
+       "reponses": [
+        "son"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-02"
+      },
+      {
+       "competence": "H-SON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les sentiers ___ boueux.",
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-03"
+      },
+      {
+       "competence": "H-ON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "En forêt, ___ entend le hibou.",
+       "reponses": [
+        "on"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-04"
+      },
+      {
+       "competence": "H-A",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le train arrive ___ midi.",
+       "reponses": [
+        "à"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-05"
+      },
+      {
+       "competence": "H-A",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La contrôleuse ___ un sifflet.",
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-06"
+      },
+      {
+       "competence": "H-ET",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le quai ___ désert.",
+       "reponses": [
+        "est"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-07"
+      },
+      {
+       "competence": "H-ET",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Elle porte une valise ___ un sac.",
+       "reponses": [
+        "et"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-08"
+      },
+      {
+       "competence": "H-ON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Mes voisines ___ deux billets.",
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-09"
+      },
+      {
+       "competence": "H-SON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les wagons ___ complets.",
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B1-10"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "C-TROU",
+     "titre": "Transforme",
+     "consigne": "Écris le groupe de mots comme demandé.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un bateau neuf → ___ (au pluriel)",
+       "reponses": [
+        "des bateaux neufs"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B2-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "le feu rouge → ___ (au pluriel)",
+       "reponses": [
+        "les feux rouges"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B2-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des oiseaux → ___ (au singulier)",
+       "reponses": [
+        "un oiseau"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B2-05"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un long tuyau → ___ (au pluriel)",
+       "reponses": [
+        "de longs tuyaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B2-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un voyageur → ___ (au féminin)",
+       "reponses": [
+        "une voyageuse"
+       ],
+       "noeud": "G.FEMX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B2-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "le gros caillou → ___ (au pluriel)",
+       "reponses": [
+        "les gros cailloux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B2-04"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "C-TROU",
+     "titre": "Phrases à compléter",
+     "consigne": "Écris le mot qui manque, bien accordé.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le guide explique la recette ___ voyageurs.",
+       "reponses": [
+        "aux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B3-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous pique-niquons ___ bord du ruisseau.",
+       "reponses": [
+        "au"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B3-02"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les écureuils ___ des noisettes. (cacher)",
+       "reponses": [
+        "cachent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B3-03"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le chef de gare ___ le départ. (annoncer)",
+       "reponses": [
+        "annonce"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B3-04"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les feuilles ___ en automne. (rougir)",
+       "reponses": [
+        "rougissent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B3-05"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Des cerfs ___ la route. (traverser)",
+       "reponses": [
+        "traversent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B3-06"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "C-TROU",
+     "titre": "Au présent",
+     "consigne": "Écris le verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous ___ nos sacs à dos.",
+       "reponses": [
+        "rangeons"
+       ],
+       "aide": "ranger",
+       "noeud": "V.PRES.CG",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B4-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Elle ___ le panier de champignons.",
+       "reponses": [
+        "lève"
+       ],
+       "aide": "lever",
+       "noeud": "V.PRES.INST",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B4-02"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ le train de la montagne.",
+       "reponses": [
+        "attends"
+       ],
+       "aide": "attendre",
+       "noeud": "V.PRES.DRE",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B4-03"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Vous ___ au guichet.",
+       "reponses": [
+        "allez"
+       ],
+       "aide": "aller",
+       "noeud": "V.PRES.AUX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B4-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Je ___ mon billet.",
+       "reponses": [
+        "cherche"
+       ],
+       "aide": "chercher",
+       "noeud": "V.PRES.ER",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B4-05"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "renard",
+       "reponses": [
+        "renard"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-01"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "sentier",
+       "reponses": [
+        "sentier"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-02"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "champignon",
+       "reponses": [
+        "champignon"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-03"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "noisette",
+       "reponses": [
+        "noisette"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-04"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "valise",
+       "reponses": [
+        "valise"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-05"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "guichet",
+       "reponses": [
+        "guichet"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-06"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "sifflet",
+       "reponses": [
+        "sifflet"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "automne",
+       "reponses": [
+        "automne"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-08"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "ruisseau",
+       "reponses": [
+        "ruisseau"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-09"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "caillou",
+       "reponses": [
+        "caillou"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-10"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "recette",
+       "reponses": [
+        "recette"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-11"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "montagne",
+       "reponses": [
+        "montagne"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-12"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "écureuil",
+       "reponses": [
+        "écureuil"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-13"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "billet",
+       "reponses": [
+        "billet"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-14"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "voyageur",
+       "reponses": [
+        "voyageur"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J5-B7-15"
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les sentiers sont boueux en automne. On entend le renard au bord du ruisseau. Les écureuils ont des noisettes. La voyageuse a une valise et un billet. Les gros cailloux sont sur la route. Le guide explique la recette aux voyageurs. Le quai est désert à midi. Des cerfs traversent le sentier de la montagne.",
+     "lignes": 12,
+     "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "H-SON",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "sont",
+       "occurrence": 1,
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "au",
+       "occurrence": 1,
+       "reponses": [
+        "au"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-02"
+      },
+      {
+       "competence": "H-ON",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "ont",
+       "occurrence": 1,
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "voyageuse",
+       "occurrence": 1,
+       "reponses": [
+        "voyageuse"
+       ],
+       "noeud": "G.FEMX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-04"
+      },
+      {
+       "competence": "H-A",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "a",
+       "occurrence": 1,
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-05"
+      },
+      {
+       "competence": "H-ET",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "et",
+       "occurrence": 1,
+       "reponses": [
+        "et"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "gros",
+       "occurrence": 1,
+       "reponses": [
+        "gros"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-07"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "cailloux",
+       "occurrence": 1,
+       "reponses": [
+        "cailloux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-08"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "aux",
+       "occurrence": 1,
+       "reponses": [
+        "aux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-09"
+      },
+      {
+       "competence": "H-ET",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "est",
+       "occurrence": 1,
+       "reponses": [
+        "est"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-10"
+      },
+      {
+       "competence": "H-A",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "à",
+       "occurrence": 1,
+       "reponses": [
+        "à"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-11"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "traversent",
+       "occurrence": 1,
+       "reponses": [
+        "traversent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J5-B8-12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "On continue",
+   "themes": [
+    "mix"
+   ],
+   "objectif": "Écrire juste du premier coup.",
+   "consignes_parent": [
+    "Rappel (3 min) : l’enfant cite de mémoire un mot raté la veille et l’écrit.",
+    "Après la dictée, faire relire : chercher les « les, des, ces » et vérifier le s.",
+    "Corriger après chaque activité, faire réécrire les mots ratés et noter « il a écrit »."
+   ],
+   "blocs": [
+    {
+     "id": "B1",
+     "type": "C-TROU",
+     "titre": "Les petits mots",
+     "consigne": "Complète avec : son, sont, on, ont, a, à, et, est.",
+     "items": [
+      {
+       "competence": "H-ON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les peintres ___ des pinceaux fins.",
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-01"
+      },
+      {
+       "competence": "H-ET",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La sculpture ___ immense.",
+       "reponses": [
+        "est"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-02"
+      },
+      {
+       "competence": "H-SON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le gardien ferme ___ bureau.",
+       "reponses": [
+        "son"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-03"
+      },
+      {
+       "competence": "H-ON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Au musée, ___ parle doucement.",
+       "reponses": [
+        "on"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-04"
+      },
+      {
+       "competence": "H-SON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les tableaux ___ anciens.",
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-05"
+      },
+      {
+       "competence": "H-A",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le directeur ___ une grande clé.",
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-06"
+      },
+      {
+       "competence": "H-A",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Je dessine ___ la craie.",
+       "reponses": [
+        "à"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-07"
+      },
+      {
+       "competence": "H-ET",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Il mélange le bleu ___ le jaune.",
+       "reponses": [
+        "et"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-08"
+      },
+      {
+       "competence": "H-ET",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La cantine ___ ouverte à midi.",
+       "reponses": [
+        "est"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-09"
+      },
+      {
+       "competence": "H-ON",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Mes camarades ___ des cahiers neufs.",
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B1-10"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "C-TROU",
+     "titre": "Transforme",
+     "consigne": "Écris le groupe de mots comme demandé.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un journal local → ___ (au pluriel)",
+       "reponses": [
+        "des journaux locaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B2-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un animal sauvage → ___ (au pluriel)",
+       "reponses": [
+        "des animaux sauvages"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B2-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des bocaux → ___ (au singulier)",
+       "reponses": [
+        "un bocal"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B2-05"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "le cheveu blanc → ___ (au pluriel)",
+       "reponses": [
+        "les cheveux blancs"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B2-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un instituteur → ___ (au féminin)",
+       "reponses": [
+        "une institutrice"
+       ],
+       "noeud": "G.FEMX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B2-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une souris grise → ___ (au pluriel)",
+       "reponses": [
+        "des souris grises"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B2-04"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "C-TROU",
+     "titre": "Phrases à compléter",
+     "consigne": "Écris le mot qui manque, bien accordé.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La bibliothécaire prête un album ___ écoliers.",
+       "reponses": [
+        "aux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B3-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le vétérinaire pense ___ dessert.",
+       "reponses": [
+        "au"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B3-02"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les visiteurs ___ les statues. (admirer)",
+       "reponses": [
+        "admirent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B3-03"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La cloche ___ la récréation. (sonner)",
+       "reponses": [
+        "sonne"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B3-04"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les écoliers ___ leur exercice. (finir)",
+       "reponses": [
+        "finissent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B3-05"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Mes camarades ___ aux échecs et à la marelle. (jouer)",
+       "reponses": [
+        "jouent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B3-06"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "C-TROU",
+     "titre": "Au présent",
+     "consigne": "Écris le verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous ___ un nouveau chapitre.",
+       "reponses": [
+        "commençons"
+       ],
+       "aide": "commencer",
+       "noeud": "V.PRES.CG",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B4-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Vous ___ votre cartable.",
+       "reponses": [
+        "préparez"
+       ],
+       "aide": "préparer",
+       "noeud": "V.PRES.ER",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B4-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ la couleur verte.",
+       "reponses": [
+        "préfères"
+       ],
+       "aide": "préférer",
+       "noeud": "V.PRES.INST",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B4-03"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ils ___ une poésie.",
+       "reponses": [
+        "apprennent"
+       ],
+       "aide": "apprendre",
+       "noeud": "V.PRES.DRE",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B4-04"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Je ___ de bonne humeur.",
+       "reponses": [
+        "suis"
+       ],
+       "aide": "être",
+       "noeud": "V.PRES.AUX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B4-05"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "musée",
+       "reponses": [
+        "musée"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-01"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "pinceau",
+       "reponses": [
+        "pinceau"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-02"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "cartable",
+       "reponses": [
+        "cartable"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-03"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "marelle",
+       "reponses": [
+        "marelle"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-04"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "récréation",
+       "reponses": [
+        "récréation"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-05"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "bibliothécaire",
+       "reponses": [
+        "bibliothécaire"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-06"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "journal",
+       "reponses": [
+        "journal"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "animal",
+       "reponses": [
+        "animal"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-08"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "tableau",
+       "reponses": [
+        "tableau"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-09"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "cantine",
+       "reponses": [
+        "cantine"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-10"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "vétérinaire",
+       "reponses": [
+        "vétérinaire"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-11"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "dessert",
+       "reponses": [
+        "dessert"
+       ],
+       "theme": "mots",
+       "noeud": "L.MUET",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-12"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "cheveux",
+       "reponses": [
+        "cheveux"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-13"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "souris",
+       "reponses": [
+        "souris"
+       ],
+       "theme": "mots",
+       "noeud": "L.MUET",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-14"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "échecs",
+       "reponses": [
+        "échecs"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J6-B7-15"
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les tableaux du musée sont anciens. Les visiteurs admirent des animaux sauvages. Les écoliers ont des cartables neufs. La cantine est ouverte à midi. Le vétérinaire a des journaux locaux. Mes camarades jouent aux échecs et à la marelle. La bibliothécaire prête des albums aux écoliers. Le vétérinaire pense au dessert.",
+     "lignes": 12,
+     "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "H-SON",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "sont",
+       "occurrence": 1,
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-01"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "admirent",
+       "occurrence": 1,
+       "reponses": [
+        "admirent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "animaux",
+       "occurrence": 1,
+       "reponses": [
+        "animaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-03"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "sauvages",
+       "occurrence": 1,
+       "reponses": [
+        "sauvages"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-04"
+      },
+      {
+       "competence": "H-ON",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "ont",
+       "occurrence": 1,
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-05"
+      },
+      {
+       "competence": "H-ET",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "est",
+       "occurrence": 1,
+       "reponses": [
+        "est"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-06"
+      },
+      {
+       "competence": "H-A",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "à",
+       "occurrence": 1,
+       "reponses": [
+        "à"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-07"
+      },
+      {
+       "competence": "H-A",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "a",
+       "occurrence": 1,
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-08"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "journaux",
+       "occurrence": 1,
+       "reponses": [
+        "journaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-09"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "locaux",
+       "occurrence": 1,
+       "reponses": [
+        "locaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-10"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "jouent",
+       "occurrence": 1,
+       "reponses": [
+        "jouent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-11"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "aux",
+       "occurrence": 1,
+       "reponses": [
+        "aux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-12"
+      },
+      {
+       "competence": "H-ET",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "et",
+       "occurrence": 1,
+       "reponses": [
+        "et"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-13"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "au",
+       "occurrence": 1,
+       "reponses": [
+        "au"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J6-B8-14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Œil de faucon",
+   "themes": [
+    "mix"
+   ],
+   "objectif": "Repérer ce qui cloche et le corriger.",
+   "consignes_parent": [
+    "Rappel (3 min) : l’enfant cite de mémoire un mot raté la veille et l’écrit.",
+    "Après la dictée, faire relire : chercher les « les, des, ces » et vérifier le s.",
+    "Corriger après chaque activité, faire réécrire les mots ratés et noter « il a écrit »."
+   ],
+   "blocs": [
+    {
+     "id": "B1",
+     "type": "R-ERR",
+     "titre": "Trouve l’erreur",
+     "consigne": "Dans chaque phrase, un mot est mal écrit. Écris-le correctement.",
+     "items": [
+      {
+       "competence": "H-SON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les jongleurs son adroits.",
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-01"
+      },
+      {
+       "competence": "H-SON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Le clown range sont nez rouge.",
+       "reponses": [
+        "son"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-02"
+      },
+      {
+       "competence": "H-ON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les acrobates on le vertige.",
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-03"
+      },
+      {
+       "competence": "H-ON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Sous le chapiteau, ont applaudit.",
+       "reponses": [
+        "on"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-04"
+      },
+      {
+       "competence": "H-A",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "La dompteuse à trois tigres.",
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-05"
+      },
+      {
+       "competence": "H-A",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Nous rentrons a pied.",
+       "reponses": [
+        "à"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-06"
+      },
+      {
+       "competence": "H-ET",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "La neige et épaisse à la montagne.",
+       "reponses": [
+        "est"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-07"
+      },
+      {
+       "competence": "H-ET",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Il met son bonnet est ses moufles.",
+       "reponses": [
+        "et"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-08"
+      },
+      {
+       "competence": "H-SON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les traîneaux son rapides.",
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-09"
+      },
+      {
+       "competence": "H-ON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les luges on des patins.",
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B1-10"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "C-TROU",
+     "titre": "Transforme",
+     "consigne": "Écris le groupe de mots comme demandé.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un cheval noir → ___ (au pluriel)",
+       "reponses": [
+        "des chevaux noirs"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B2-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une actrice célèbre → ___ (au pluriel)",
+       "reponses": [
+        "des actrices célèbres"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B2-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des spectacles joyeux → ___ (au singulier)",
+       "reponses": [
+        "un spectacle joyeux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B2-05"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un jeu nouveau → ___ (au pluriel)",
+       "reponses": [
+        "des jeux nouveaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B2-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un magicien → ___ (au féminin)",
+       "reponses": [
+        "une magicienne"
+       ],
+       "noeud": "G.FEMX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B2-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "le flocon léger → ___ (au pluriel)",
+       "reponses": [
+        "les flocons légers"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B2-04"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "C-TROU",
+     "titre": "Phrases à compléter",
+     "consigne": "Écris le mot qui manque, bien accordé.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le magicien montre un tour ___ spectateurs.",
+       "reponses": [
+        "aux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B3-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le traîneau glisse ___ milieu des sapins.",
+       "reponses": [
+        "au"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B3-02"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les clowns ___ des grimaces. (inventer)",
+       "reponses": [
+        "inventent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B3-03"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La fanfare ___ sous la neige. (défiler)",
+       "reponses": [
+        "défile"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B3-04"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les tigres ___ très fort. (rugir)",
+       "reponses": [
+        "rugissent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B3-05"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Mes cousins ___ un bonhomme de neige. (rouler)",
+       "reponses": [
+        "roulent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B3-06"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "C-TROU",
+     "titre": "Au présent",
+     "consigne": "Écris le verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous ___ la piste gelée.",
+       "reponses": [
+        "avançons"
+       ],
+       "aide": "avancer",
+       "noeud": "V.PRES.CG",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B4-01"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Vous ___ une boule de neige.",
+       "reponses": [
+        "lancez"
+       ],
+       "aide": "lancer",
+       "noeud": "V.PRES.ER",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B4-02"
+      },
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Elle ___ son écharpe.",
+       "reponses": [
+        "nettoie"
+       ],
+       "aide": "nettoyer",
+       "noeud": "V.PRES.YER",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B4-03"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ la cloche.",
+       "reponses": [
+        "entends"
+       ],
+       "aide": "entendre",
+       "noeud": "V.PRES.DRE",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B4-04"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Après le dessert, ils ___ des gants chauds.",
+       "reponses": [
+        "ont"
+       ],
+       "aide": "avoir",
+       "noeud": "V.PRES.AUX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B4-05"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "chapiteau",
+       "reponses": [
+        "chapiteau"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-01"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "acrobate",
+       "reponses": [
+        "acrobate"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-02"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "spectacle",
+       "reponses": [
+        "spectacle"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-03"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "magicien",
+       "reponses": [
+        "magicien"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-04"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "traîneau",
+       "reponses": [
+        "traîneau"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-05"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "flocon",
+       "reponses": [
+        "flocon"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-06"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "moufle",
+       "reponses": [
+        "moufle"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "bonnet",
+       "reponses": [
+        "bonnet"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-08"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "écharpe",
+       "reponses": [
+        "écharpe"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-09"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "grimace",
+       "reponses": [
+        "grimace"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-10"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "montagne",
+       "reponses": [
+        "montagne"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-11"
+      },
+      {
+       "competence": "L-MUET",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "dessert",
+       "reponses": [
+        "dessert"
+       ],
+       "theme": "mots",
+       "noeud": "L.MUET",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-12"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "chevaux",
+       "reponses": [
+        "chevaux"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-13"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "spectateur",
+       "reponses": [
+        "spectateur"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-14"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "neige",
+       "reponses": [
+        "neige"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J7-B7-15"
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les acrobates sont adroits sous le chapiteau. On applaudit le magicien. Les spectateurs ont des bonnets et des moufles. La neige est épaisse à la montagne. Les chevaux noirs ont des patins. La dompteuse a une écharpe. Les flocons légers sont sur les sapins. Le magicien montre des jeux nouveaux aux spectateurs. Les clowns inventent des grimaces. Nous rentrons à pied après le dessert.",
+     "lignes": 14,
+     "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "H-SON",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "sont",
+       "occurrence": 1,
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-01"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "ont",
+       "occurrence": 1,
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "V.PRES.AUX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-02"
+      },
+      {
+       "competence": "H-ET",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "et",
+       "occurrence": 1,
+       "reponses": [
+        "et"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-03"
+      },
+      {
+       "competence": "H-ET",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "est",
+       "occurrence": 1,
+       "reponses": [
+        "est"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-04"
+      },
+      {
+       "competence": "H-A",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "à",
+       "occurrence": 1,
+       "reponses": [
+        "à"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-05"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "chevaux",
+       "occurrence": 1,
+       "reponses": [
+        "chevaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "noirs",
+       "occurrence": 1,
+       "reponses": [
+        "noirs"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-07"
+      },
+      {
+       "competence": "H-A",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "a",
+       "occurrence": 1,
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-08"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "flocons",
+       "occurrence": 1,
+       "reponses": [
+        "flocons"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-09"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "légers",
+       "occurrence": 1,
+       "reponses": [
+        "légers"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-10"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "jeux",
+       "occurrence": 1,
+       "reponses": [
+        "jeux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-11"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "nouveaux",
+       "occurrence": 1,
+       "reponses": [
+        "nouveaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-12"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "aux",
+       "occurrence": 1,
+       "reponses": [
+        "aux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-13"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "inventent",
+       "occurrence": 1,
+       "reponses": [
+        "inventent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J7-B8-14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jour": 8,
+   "titre": "Grand final",
+   "themes": [
+    "mix"
+   ],
+   "objectif": "Montrer tout ce que tu sais, sans aide.",
+   "consignes_parent": [
+    "Rappel (3 min) : l’enfant cite de mémoire un mot raté la veille et l’écrit.",
+    "Après la dictée, faire relire : chercher les « les, des, ces » et vérifier le s.",
+    "Corriger après chaque activité, faire réécrire les mots ratés et noter « il a écrit »."
+   ],
+   "blocs": [
+    {
+     "id": "B1",
+     "type": "R-ERR",
+     "titre": "Trouve l’erreur",
+     "consigne": "Dans chaque phrase, un mot est mal écrit. Écris-le correctement.",
+     "items": [
+      {
+       "competence": "H-SON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les marins son courageux.",
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-01"
+      },
+      {
+       "competence": "H-SON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Le capitaine consulte sont registre.",
+       "reponses": [
+        "son"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-02"
+      },
+      {
+       "competence": "H-ON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Les pêcheurs on des filets troués.",
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-03"
+      },
+      {
+       "competence": "H-ON",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Depuis le phare, ont aperçoit le large.",
+       "reponses": [
+        "on"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-04"
+      },
+      {
+       "competence": "H-A",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "La reine à une couronne.",
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-05"
+      },
+      {
+       "competence": "H-A",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Le chevalier monte a cheval.",
+       "reponses": [
+        "à"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-06"
+      },
+      {
+       "competence": "H-ET",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Le donjon et solide.",
+       "reponses": [
+        "est"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-07"
+      },
+      {
+       "competence": "H-ET",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "Le roi mange une poire juteuse est une prune.",
+       "reponses": [
+        "et"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-08"
+      },
+      {
+       "competence": "H-A",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "La maîtresse à une recette.",
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-09"
+      },
+      {
+       "competence": "H-A",
+       "format": "R",
+       "type": "R-ERR",
+       "enonce": "La tempête à cessé brusquement.",
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B1-10"
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "C-TROU",
+     "titre": "Transforme",
+     "consigne": "Écris le groupe de mots comme demandé.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un vaisseau royal → ___ (au pluriel)",
+       "reponses": [
+        "des vaisseaux royaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B2-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "le joyau précieux → ___ (au pluriel)",
+       "reponses": [
+        "les joyaux précieux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B2-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "des chevaliers loyaux → ___ (au singulier)",
+       "reponses": [
+        "un chevalier loyal"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B2-05"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "une ancre lourde → ___ (au pluriel)",
+       "reponses": [
+        "des ancres lourdes"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B2-03"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un prince → ___ (au féminin)",
+       "reponses": [
+        "une princesse"
+       ],
+       "noeud": "G.FEMX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B2-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "un métal brillant → ___ (au pluriel)",
+       "reponses": [
+        "des métaux brillants"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B2-04"
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "C-TROU",
+     "titre": "Phrases à compléter",
+     "consigne": "Écris le mot qui manque, bien accordé.",
+     "items": [
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "La princesse écrit beaucoup ___ marins.",
+       "reponses": [
+        "aux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B3-01"
+      },
+      {
+       "competence": "G-NB",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le navire accoste ___ port.",
+       "reponses": [
+        "au"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B3-02"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les vigies ___ l’horizon. (guetter)",
+       "reponses": [
+        "guettent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B3-03"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le forgeron ___ une épée. (réparer)",
+       "reponses": [
+        "répare"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B3-04"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Les voiles ___ avec le vent. (gonfler)",
+       "reponses": [
+        "gonflent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B3-05"
+      },
+      {
+       "competence": "G-SV",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le vétérinaire et le roi ___ aux échecs. (jouer)",
+       "reponses": [
+        "jouent"
+       ],
+       "noeud": "G.SV",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B3-06"
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "C-TROU",
+     "titre": "Au présent",
+     "consigne": "Écris le verbe au présent.",
+     "items": [
+      {
+       "competence": "V-PR2",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Nous ___ dans la baie.",
+       "reponses": [
+        "plongeons"
+       ],
+       "aide": "plonger",
+       "noeud": "V.PRES.CG",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B4-01"
+      },
+      {
+       "competence": "V-PR3",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Vous ___ le grand escalier.",
+       "reponses": [
+        "descendez"
+       ],
+       "aide": "descendre",
+       "noeud": "V.PRES.DRE",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B4-02"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Le mousse ___ la voile.",
+       "reponses": [
+        "jette"
+       ],
+       "aide": "jeter",
+       "noeud": "V.PRES.INST",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B4-03"
+      },
+      {
+       "competence": "V-PRA",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Tu ___ visiter la tour.",
+       "reponses": [
+        "vas"
+       ],
+       "aide": "aller",
+       "noeud": "V.PRES.AUX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B4-04"
+      },
+      {
+       "competence": "V-PR1",
+       "format": "C",
+       "type": "C-TROU",
+       "enonce": "Ils ___ leur butin.",
+       "reponses": [
+        "partagent"
+       ],
+       "aide": "partager",
+       "noeud": "V.PRES.ER",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B4-05"
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "type": "PHONO",
+     "titre": "Dictée de mots",
+     "consigne": "Écris les mots que tu entends.",
+     "audio": true,
+     "consigne_parent": "Touche les mots mal écrits et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "capitaine",
+       "reponses": [
+        "capitaine"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-01"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "navire",
+       "reponses": [
+        "navire"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-02"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "phare",
+       "reponses": [
+        "phare"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-03"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "tempête",
+       "reponses": [
+        "tempête"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-04"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "couronne",
+       "reponses": [
+        "couronne"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-05"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "chevalier",
+       "reponses": [
+        "chevalier"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-06"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "donjon",
+       "reponses": [
+        "donjon"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-07"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "forgeron",
+       "reponses": [
+        "forgeron"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-08"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "escalier",
+       "reponses": [
+        "escalier"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-09"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "princesse",
+       "reponses": [
+        "princesse"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-10"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "vétérinaire",
+       "reponses": [
+        "vétérinaire"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-11"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "maîtresse",
+       "reponses": [
+        "maîtresse"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-12"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "recette",
+       "reponses": [
+        "recette"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-13"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "échecs",
+       "reponses": [
+        "échecs"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-14"
+      },
+      {
+       "competence": "L-USU",
+       "format": "P",
+       "type": "PHONO",
+       "cible": "beaucoup",
+       "reponses": [
+        "beaucoup"
+       ],
+       "theme": "mots",
+       "noeud": "L.USU",
+       "difficulte": 2,
+       "id": "Q02-J8-B7-15"
+      }
+     ]
+    },
+    {
+     "id": "B8",
+     "type": "P-DICT",
+     "titre": "Dictée du jour",
+     "consigne": "Écris la dictée.",
+     "audio": true,
+     "texte": "Les marins sont courageux pendant la tempête. On aperçoit le phare depuis le port. Les pêcheurs ont des ancres lourdes. La princesse a des joyaux précieux. Le donjon est solide. Le chevalier monte à cheval avec son épée. Les vaisseaux royaux sont au port. Le capitaine écrit beaucoup aux marins. La maîtresse a une recette. Les vigies guettent les navires.",
+     "lignes": 14,
+     "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
+     "items": [
+      {
+       "competence": "H-SON",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "sont",
+       "occurrence": 1,
+       "reponses": [
+        "sont"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-01"
+      },
+      {
+       "competence": "H-ON",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "ont",
+       "occurrence": 1,
+       "reponses": [
+        "ont"
+       ],
+       "noeud": "H.ON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-02"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "ancres",
+       "occurrence": 1,
+       "reponses": [
+        "ancres"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-03"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "lourdes",
+       "occurrence": 1,
+       "reponses": [
+        "lourdes"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-04"
+      },
+      {
+       "competence": "G-FEMX",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "princesse",
+       "occurrence": 1,
+       "reponses": [
+        "princesse"
+       ],
+       "noeud": "G.FEMX",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-05"
+      },
+      {
+       "competence": "H-A",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "a",
+       "occurrence": 1,
+       "reponses": [
+        "a"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-06"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "joyaux",
+       "occurrence": 1,
+       "reponses": [
+        "joyaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-07"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "précieux",
+       "occurrence": 1,
+       "reponses": [
+        "précieux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-08"
+      },
+      {
+       "competence": "H-ET",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "est",
+       "occurrence": 1,
+       "reponses": [
+        "est"
+       ],
+       "noeud": "H.ET",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-09"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "chevalier",
+       "occurrence": 1,
+       "reponses": [
+        "chevalier"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-10"
+      },
+      {
+       "competence": "H-A",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "à",
+       "occurrence": 1,
+       "reponses": [
+        "à"
+       ],
+       "noeud": "H.A",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-11"
+      },
+      {
+       "competence": "H-SON",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "son",
+       "occurrence": 1,
+       "reponses": [
+        "son"
+       ],
+       "noeud": "H.SON",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-12"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "vaisseaux",
+       "occurrence": 1,
+       "reponses": [
+        "vaisseaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-13"
+      },
+      {
+       "competence": "G-NB",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "royaux",
+       "occurrence": 1,
+       "reponses": [
+        "royaux"
+       ],
+       "noeud": "G.NB",
+       "theme": "mix",
+       "difficulte": 2,
+       "id": "Q02-J8-B8-14"
       }
      ]
     }
