@@ -545,3 +545,5 @@ details.imp { margin:40px 0 0; font-size:13px; color:var(--g4); } details.imp su
 /* séries de conjugaison : les six personnes dans une seule colonne */
 .lecture .tab6 { grid-template-columns:1fr; grid-template-rows:none; grid-auto-flow:row; max-width:420px; }
 .lecture .tab6 .tl { min-height:44px; }
+
+.serie-g { grid-template-columns:1fr; }
