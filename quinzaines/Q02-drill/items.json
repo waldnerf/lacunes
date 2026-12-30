@@ -3370,7 +3370,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Mes grands-parents ___ souvent leur voisin au téléphone.",
+       "enonce": "Les jumeaux ___ souvent leur parrain.",
        "reponses": [
         "appellent"
        ],
@@ -3384,7 +3384,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Je ___ beaucoup de coquilles.",
+       "enonce": "Je ___ une bouteille vide.",
        "reponses": [
         "jette"
        ],
@@ -3398,7 +3398,7 @@
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Les candidats ___ toujours à la lettre.",
+       "enonce": "Les voyageurs ___ aux douaniers.",
        "reponses": [
         "répondent"
        ],
@@ -3412,7 +3412,7 @@
        "competence": "V-PRA",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Vous ___ en retard à la piscine.",
+       "enonce": "Vous ___ épuisés après la randonnée.",
        "reponses": [
         "êtes"
        ],
@@ -3426,7 +3426,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Le facteur ___ le colis.",
+       "enonce": "Le maçon ___ une grosse brique.",
        "reponses": [
         "lève"
        ],
@@ -3440,7 +3440,7 @@
        "competence": "V-PR1",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Toi et ton frère ___ le coude.",
+       "enonce": "Toi et ton copain ___ le pouce.",
        "reponses": [
         "levez"
        ],
@@ -3454,7 +3454,7 @@
        "competence": "V-PR3",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Je ___ au sous-sol.",
+       "enonce": "Je ___ de la colline.",
        "reponses": [
         "descends"
        ],
@@ -3476,7 +3476,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Nous {} la salade.",
+       "enonce": "Nous {} la compote.",
        "options": [
         "préférons",
         "préfèrons",
@@ -3496,7 +3496,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Tu {} les pelures.",
+       "enonce": "Tu {} tes vieilles chaussettes.",
        "options": [
         "jettes",
         "jetes",
@@ -3516,7 +3516,7 @@
        "competence": "V-PR3",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "Ils {} le métro.",
+       "enonce": "Ils {} l’autoroute.",
        "options": [
         "prennent",
         "prenent",
@@ -3536,7 +3536,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-QCM",
-       "enonce": "J’{} l’électricien.",
+       "enonce": "J’{} l’ambulance.",
        "options": [
         "appelle",
         "appele",
@@ -3564,7 +3564,7 @@
        "competence": "G-SV",
        "format": "R",
        "type": "R-ERR",
-       "enonce": "Les candidats répond à la lettre.",
+       "enonce": "Les chasseurs répond au forestier.",
        "reponses": [
         "répondent"
        ],
@@ -3577,7 +3577,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-ERR",
-       "enonce": "Mon voisin appele l’électricien.",
+       "enonce": "Ma marraine appele le dentiste.",
        "reponses": [
         "appelle"
        ],
@@ -3590,7 +3590,7 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-ERR",
-       "enonce": "Le facteur léve le colis.",
+       "enonce": "Le déménageur léve l’armoire.",
        "reponses": [
         "lève"
        ],
@@ -3603,9 +3603,9 @@
        "competence": "V-PR1",
        "format": "R",
        "type": "R-ERR",
-       "enonce": "Je jettes les pelures.",
+       "enonce": "Tu jette les épluchures.",
        "reponses": [
-        "jette"
+        "jettes"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -3616,9 +3616,9 @@
        "competence": "G-NB",
        "format": "R",
        "type": "R-ERR",
-       "enonce": "Les marins entendent les sirène.",
+       "enonce": "Les campeurs montent les tente.",
        "reponses": [
-        "sirènes"
+        "tentes"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -3629,7 +3629,7 @@
        "competence": "V-PRA",
        "format": "R",
        "type": "R-ERR",
-       "enonce": "Vous ête en retard à la piscine.",
+       "enonce": "Vous ête dans la cuisine.",
        "reponses": [
         "êtes"
        ],
@@ -3650,9 +3650,9 @@
        "competence": "G-FEMX",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un directeur → ___",
+       "enonce": "un inventeur → ___",
        "reponses": [
-        "une directrice"
+        "une inventrice"
        ],
        "aide": "au féminin",
        "theme": "mix",
@@ -3664,9 +3664,9 @@
        "competence": "G-FEMX",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un champion → ___",
+       "enonce": "un espion → ___",
        "reponses": [
-        "une championne"
+        "une espionne"
        ],
        "aide": "au féminin",
        "theme": "mix",
@@ -3678,9 +3678,9 @@
        "competence": "G-FEMX",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un gardien → ___",
+       "enonce": "un magicien → ___",
        "reponses": [
-        "une gardienne"
+        "une magicienne"
        ],
        "aide": "au féminin",
        "theme": "mix",
@@ -3692,9 +3692,9 @@
        "competence": "G-FEMX",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un patron → ___",
+       "enonce": "un comédien → ___",
        "reponses": [
-        "une patronne"
+        "une comédienne"
        ],
        "aide": "au féminin",
        "theme": "mix",
@@ -3706,9 +3706,9 @@
        "competence": "G-FEMX",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un sportif → ___",
+       "enonce": "un captif → ___",
        "reponses": [
-        "une sportive"
+        "une captive"
        ],
        "aide": "au féminin",
        "theme": "mix",
@@ -3720,9 +3720,9 @@
        "competence": "G-FEMX",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "un roi → ___",
+       "enonce": "un cerf → ___",
        "reponses": [
-        "une reine"
+        "une biche"
        ],
        "aide": "au féminin",
        "theme": "mix",
@@ -3741,14 +3741,14 @@
       {
        "id": "P1",
        "consigne": "Mets au pluriel : Les …",
-       "enonce": "Le marin entend la sirène.",
-       "reponse": "Les marins entendent la sirène."
+       "enonce": "Le pompier entend l’alarme.",
+       "reponse": "Les pompiers entendent l’alarme."
       },
       {
        "id": "P2",
        "consigne": "Mets au pluriel : Les …",
-       "enonce": "L’artiste répond au journaliste.",
-       "reponse": "Les artistes répondent au journaliste."
+       "enonce": "Le pilote répond au contrôleur.",
+       "reponse": "Les pilotes répondent au contrôleur."
       }
      ],
      "items": [
@@ -3757,9 +3757,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P1",
-       "cible": "marins",
+       "cible": "pompiers",
        "reponses": [
-        "marins"
+        "pompiers"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -3785,9 +3785,9 @@
        "format": "P",
        "type": "P-REEC",
        "phrase": "P2",
-       "cible": "artistes",
+       "cible": "pilotes",
        "reponses": [
-        "artistes"
+        "pilotes"
        ],
        "theme": "mix",
        "difficulte": 2,
@@ -3820,9 +3820,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "la robe verte → ___",
+       "enonce": "la chemise grise → ___",
        "reponses": [
-        "les robes vertes"
+        "les chemises grises"
        ],
        "aide": "au pluriel",
        "theme": "mix",
@@ -3834,9 +3834,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "l’étudiant absent → ___",
+       "enonce": "le voisin bruyant → ___",
        "reponses": [
-        "les étudiants absents"
+        "les voisins bruyants"
        ],
        "aide": "au pluriel",
        "theme": "mix",
@@ -3848,9 +3848,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "une rue sombre → ___",
+       "enonce": "une forêt immense → ___",
        "reponses": [
-        "des rues sombres"
+        "des forêts immenses"
        ],
        "aide": "au pluriel",
        "theme": "mix",
@@ -3862,9 +3862,9 @@
        "competence": "L-GGU",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "une mar___erite",
+       "enonce": "une fati___e",
        "reponses": [
-        "marguerite"
+        "fatigue"
        ],
        "aide": "g, ge ou gu",
        "theme": "mix",
@@ -3876,9 +3876,9 @@
        "competence": "L-GGE",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "une gor___e",
+       "enonce": "un nua___e",
        "reponses": [
-        "gorge"
+        "nuage"
        ],
        "aide": "g, ge ou gu",
        "theme": "mix",
@@ -3898,9 +3898,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "les marins → ___",
+       "enonce": "les pompiers → ___",
        "reponses": [
-        "le marin"
+        "le pompier"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3912,9 +3912,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "des artistes célèbres → ___",
+       "enonce": "des châteaux anciens → ___",
        "reponses": [
-        "un artiste célèbre"
+        "un château ancien"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3926,9 +3926,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "les manteaux → ___",
+       "enonce": "les parapluies → ___",
        "reponses": [
-        "le manteau"
+        "le parapluie"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3940,9 +3940,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "des pelures → ___",
+       "enonce": "des citrouilles → ___",
        "reponses": [
-        "une pelure"
+        "une citrouille"
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3954,9 +3954,9 @@
        "competence": "G-NB",
        "format": "C",
        "type": "C-TROU",
-       "enonce": "Ils descendent. → ___",
+       "enonce": "Ils remontent. → ___",
        "reponses": [
-        "Il descend."
+        "Il remonte."
        ],
        "aide": "au singulier",
        "theme": "mix",
@@ -3978,9 +3978,9 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "toujours",
+       "cible": "bouteille",
        "reponses": [
-        "toujours"
+        "bouteille"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -3991,9 +3991,9 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "souvent",
+       "cible": "randonnée",
        "reponses": [
-        "souvent"
+        "randonnée"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -4004,9 +4004,9 @@
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "beaucoup",
+       "cible": "brique",
        "reponses": [
-        "beaucoup"
+        "brique"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -4014,25 +4014,25 @@
        "id": "Q02-J4-B7-03"
       },
       {
-       "competence": "L-MUET",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "retard",
+       "cible": "compote",
        "reponses": [
-        "retard"
+        "compote"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.MUET",
+       "noeud": "L.USU",
        "id": "Q02-J4-B7-04"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "piscine",
+       "cible": "chaussettes",
        "reponses": [
-        "piscine"
+        "chaussettes"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -4040,51 +4040,51 @@
        "id": "Q02-J4-B7-05"
       },
       {
-       "competence": "L-MUET",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "colis",
+       "cible": "armoire",
        "reponses": [
-        "colis"
+        "armoire"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.MUET",
+       "noeud": "L.USU",
        "id": "Q02-J4-B7-06"
       },
       {
-       "competence": "L-USU",
+       "competence": "L-GGU",
        "format": "P",
        "type": "PHONO",
-       "cible": "coude",
+       "cible": "fatigue",
        "reponses": [
-        "coude"
+        "fatigue"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.USU",
+       "noeud": "L.GGU",
        "id": "Q02-J4-B7-07"
       },
       {
-       "competence": "L-USU",
+       "competence": "L-GGE",
        "format": "P",
        "type": "PHONO",
-       "cible": "métro",
+       "cible": "nuage",
        "reponses": [
-        "métro"
+        "nuage"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.USU",
+       "noeud": "L.GGE",
        "id": "Q02-J4-B7-08"
       },
       {
        "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "salade",
+       "cible": "parapluie",
        "reponses": [
-        "salade"
+        "parapluie"
        ],
        "theme": "mots",
        "difficulte": 2,
@@ -4092,16 +4092,16 @@
        "id": "Q02-J4-B7-09"
       },
       {
-       "competence": "L-GGU",
+       "competence": "L-USU",
        "format": "P",
        "type": "PHONO",
-       "cible": "marguerite",
+       "cible": "autoroute",
        "reponses": [
-        "marguerite"
+        "autoroute"
        ],
        "theme": "mots",
        "difficulte": 2,
-       "noeud": "L.GGU",
+       "noeud": "L.USU",
        "id": "Q02-J4-B7-10"
       }
      ]
@@ -4112,24 +4112,10 @@
      "titre": "Dictée du jour",
      "consigne": "Écris la dictée.",
      "audio": true,
-     "texte": "Les candidats répondent toujours à la lettre. Mes grands-parents appellent souvent leur voisin. Je jette beaucoup de coquilles. Vous êtes en retard à la piscine. Le facteur lève le colis. Je descends au sous-sol. Les marins entendent la sirène. Nous préférons la salade.",
+     "texte": "Les jumeaux appellent souvent leur parrain. Les voyageurs répondent aux douaniers. Je jette une bouteille vide. Vous êtes épuisés après la randonnée. Le maçon lève une grosse brique. Je descends de la colline. Les pompiers entendent l’alarme. Nous préférons la compote.",
      "lignes": 12,
      "consigne_parent": "Touche les mots ratés dans le texte et note ce que l’enfant a écrit.",
      "items": [
-      {
-       "competence": "G-SV",
-       "format": "P",
-       "type": "P-DICT",
-       "cible": "répondent",
-       "occurrence": 1,
-       "reponses": [
-        "répondent"
-       ],
-       "theme": "mix",
-       "difficulte": 2,
-       "noeud": "G.SV",
-       "id": "Q02-J4-B8-01"
-      },
       {
        "competence": "V-PR1",
        "format": "P",
@@ -4142,6 +4128,20 @@
        "theme": "mix",
        "difficulte": 2,
        "noeud": "V.PRES.INST",
+       "id": "Q02-J4-B8-01"
+      },
+      {
+       "competence": "G-SV",
+       "format": "P",
+       "type": "P-DICT",
+       "cible": "répondent",
+       "occurrence": 1,
+       "reponses": [
+        "répondent"
+       ],
+       "theme": "mix",
+       "difficulte": 2,
+       "noeud": "G.SV",
        "id": "Q02-J4-B8-02"
       },
       {
@@ -4204,10 +4204,10 @@
        "competence": "G-NB",
        "format": "P",
        "type": "P-DICT",
-       "cible": "marins",
+       "cible": "pompiers",
        "occurrence": 1,
        "reponses": [
-        "marins"
+        "pompiers"
        ],
        "theme": "mix",
        "difficulte": 2,

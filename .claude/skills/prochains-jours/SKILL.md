@@ -27,6 +27,7 @@ Une ligne par jour. Chaque dimension reçoit une décision et le chiffre qui la 
 | 9 | Reprise espacée | Quand revoir les ratés ? | Le lendemain, puis 2 à 3 jours après. Dernier jour : mélange de tous les ratés. |
 | 10 | Volume | Combien ? | Environ 45 exercices, 25 minutes. Un objectif écrit par jour, qui n’annonce ni les règles ni les mots à venir (titres compris). |
 | 11 | Dictées | Quels mots ? | Une dictée de 10 mots et une de 8 phrases, avec **seulement des mots des exercices du jour**, dont les ratés. |
+| 14 | Variété | Les mots changent-ils d’un jour à l’autre ? | Au moins 60 % de mots jamais vus (jours et semaines d’avant) chaque jour ; les verbes et les règles peuvent revenir, pas les phrases. |
 | 12 | Correction | Quel retour ? | Après chaque activité ; refaire les ratés ; noter « il a écrit ». |
 | 13 | Pièges | Quelle confusion viser ? | Un drill ciblé par jour (ex. « ent » partie du mot : parent, dent, vent). |
 
@@ -37,7 +38,7 @@ Une ligne par jour. Chaque dimension reçoit une décision et le chiffre qui la 
 - Ne jamais modifier un jour déjà commencé : vérifier sur le site avant d'écrire.
 - Types disponibles : C-TAB, C-TROU, R-QCM, R-ID, R-ERR (une phrase, un seul mot mal écrit, `reponses` = le mot corrigé), P-REEC, P-DICT, PHONO (`audio:true`). Tout autre format demande un développement du site.
 - Chaque item : `id`, `competence`, `format`, `type`, `reponses`, `noeud` ; même nœud dans `<S>.noeuds.json`. Conserver les fins de ligne et la mise en forme des JSON. Copier vers `quinzaines/<dossier>/items.json` et `items.noeuds.json`.
-- Contrôler : identifiants uniques ; mots des dictées présents dans les exercices du jour ; `npm run build` dans `app/`.
+- Contrôler : identifiants uniques ; mots des dictées présents dans les exercices du jour ; `node .claude/skills/prochains-jours/mots.mjs <nouvelle semaine> <semaines précédentes>` sans alerte ; `npm run build` dans `app/`.
 - Pour une quinzaine complète avec PDF, utiliser `francais-quinzaine` en lui donnant le tableau approuvé.
 - Interface : noir et blanc, aucun emoji.
 - Demander avant de pousser sur `main` et d'importer (`/parent` › « Importer la semaine suivante » ; le code est saisi par le parent).
